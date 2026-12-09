@@ -1,0 +1,19 @@
+Ece: Herkese merhabası, özel güvenlik eğitim podcastimize hoş geldin Mert, bugün kurumsal muhafaza alanlarında yetkisiz erişimin önlenmesini konuşacağız.
+
+Mert: Harika bir konu Ece, özellikle günlük devriyelerde sıkça karşılaşıyoruz. Diyelim ki bir çalışan kapalı muhafaza alanına girmek istiyor ve kurum kartını gösteriyor, görevli karttan kim olduğunu anlıyor ama erişim kaydında güncel bir yetki göremiyor, ne yapacağız?
+
+Ece: Çok kritik bir nokta Mert. Birini tanımak her alana erişebileceği anlamına gelmez. Karar, ilgili görevlendirme doğrulandıktan sonra verilir. Unutma, Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’in yirmi beşinci maddesi, kurumsal muhafaza sorumluluğunu özel güvenlik izni verilen kişi veya kuruluş yetkililerine yükler.
+
+Mert: Anladım, yani üç temel unsura dikkat edeceğiz değil mi? Kimlik, yani talebi kim yapıyor? Yetki, yani bu kişi ilgili işlem için güncel olarak yetkili mi? Ve onay, yani yetki belirsizse hangi sorumlu birim teyit edecek?
+
+Ece: Kesinlikle öyle Mert. Mesela örnek senaryomuzda önceki vardiyada geçici bir görevlendirme yapılmış olsun. Yeni görevli sürenin dolup dolmadığını kayıttan anlayamıyorsa, erişime izin vermeden önce sorumlu amirle iletişim kurmalı. Amir durumu doğruladığında görevli, teyit saatini ve teyidin kimden geldiğini kaydetmeli. Geçici görevlendirme sona ermişse erişim kaydının güncellenmesi için ilgili birime haber vermeli.
+
+Mert: Peki hocam, çok önemli uyarılarımız var mı bu konuda?
+
+Ece: Olmaz mı! Erişim talebi beklenmedik bir saatte gelirse ilgili bilgiyi kendi kurumunun belirlediği kanaldan kontrol etmelisin. Sözlü bir talep ile güncel kayıt çelişirse sorumluya uyuşmazlığı açıkça bildir. Talepte bulunan kişiyi suçlayan yorumlar yerine saat, yer ve gözlenen davranışı yaz. Ayrıca erişim bilgilerini yalnız görev gereği bu bilgiye ihtiyacı olan kişilerle paylaşmalısın.
+
+Mert: Sınav için de bir ipucu alabilir miyiz o zaman?
+
+Ece: Tabii ki, sınavda kartın geçerli olduğu fakat görev yetkisinin belirsiz kaldığı söylenebilir. Kartın hangi bilgiyi doğruladığını kontrol etmelisin. Yetki kaydı eskiyse güncel teyit sağlayan seçenek, erişim kararını belirlemek için gereken bilgiyi verir.
+
+Mert: Harika özetledin Ece. O halde ders özetimiz şöyle: Kimliği belirle ve yetkiyi güncel kayıttan doğrula, belirsizliği sorumlu birime bildir ve sonucu vardiya kaydına işle. Ağzına sağlık!

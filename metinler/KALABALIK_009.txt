@@ -1,0 +1,25 @@
+Duyuru ve Bilgi Doğrulama.
+
+Bir program değişikliğini yayımlamadan önce kaynağını, kapsamını ve sürümünü kontrol etmeyi; yanlış duyuruyu düzeltmeyi öğren.
+
+Bir film festivalinde danışmaya “Gösterim yarım saat ertelendi” mesajı geliyor. Programda aynı filmin hem öğleden sonra hem akşam gösterimi var. Mesajı hemen anons etmek, doğru bir saat değişikliğini yanlış izleyici grubuna duyurabilir. Görevli önce program sorumlusuna hangi tarih, salon ve seans için karar alındığını sorar.
+
+Duyuruyu dinleyenin vereceği karara göre yaz.
+
+Yetkili birim yalnızca bugünkü saat 15.00 gösteriminin 15.30’a alındığını, salonun aynı kaldığını doğruluyor. Görevlinin kullanabileceği metin şöyledir. “Bugün Salon 2’deki 15.00 gösterimi saat 15.30’da başlayacak. Biletinizdeki salon geçerlidir.” Eski saatin belirtilmesi, biletine bakan kişinin değişikliğin kendisini ilgilendirip ilgilendirmediğini anlamasını sağlar. Akşam gösterimi hakkında yeni bir karar açıklanmadığı için bu duyurunun kapsamı öğleden sonraki seansla sınırlıdır.
+
+Kaynak: Bu değişikliği onaylayan program sorumlusu kim?
+
+Kapsam: Karar hangi güne, salona ve seansa ait?
+
+Güncellik: Elimizdeki metin son onaylanan sürüm mü?
+
+Yayın: Panoda ve sesli duyuruda aynı seans ile aynı yeni saat mi belirtiliyor?
+
+Örnek senaryo. Panoya yanlışlıkla 15.50 yazıldığını bir ziyaretçi fark ediyor. Görevli bildirimi alır ve saati program sorumlusundan kontrol eder. Doğru saat 15.30 ise yetkili ekip eski metni değiştirir. Yanlış bilgi sesli olarak da duyurulduysa aynı dinleyicilere düzeltme yapılır. “Salon 2’deki öğleden sonraki gösterimin başlangıç saati 15.30’dur. Panodaki 15.50 bilgisi düzeltilmiştir.” Ardından görevli, panoda gerçekten hangi saatin göründüğünü kontrol eder.
+
+Önemli uyarı. İki kanal aynı eski metni kopyalamış olabilir. Ekranın ve anonsun birbirini tutması yararlıdır; doğruluğu kontrol ederken ikisini de son onaylanan bilgiyle karşılaştır. Yeni saat henüz belirlenmemişse ziyaretçiye bilinen değişikliği ve sonraki açıklamayı nerede bulacağını söyle.
+
+Sınav ipucu. Sınav sorusunda “düzeltme gönderildi” ifadesini gördüğünde son adımı ara. Yayında doğru metnin bulunduğunu gösteren gözlem, düzeltme talebinin iletilmesinden farklı bir bilgidir.
+
+Ders özeti. Kaynağı, oturumu ve son sürümü eşleştir. Duyuruda ziyaretçinin bilmesi gereken değişikliği açıkça belirt ve yayımlanan sonucu kontrol et.

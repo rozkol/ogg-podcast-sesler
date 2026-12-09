@@ -1,0 +1,45 @@
+Faaliyet İzni, Şirketler ve Alarm İzleme Merkezleri.
+
+Şirket faaliyet izni, alarm merkezi yeterlilik belgesi, yönetici ve güvenlik sorumlusu ayrımı ile bildirim yükümlülükleri.
+
+İzin hangi kurum için, hangi amaçla?
+
+Bir alışveriş merkezinin güvenlik şirketinden hizmet almak istemesi ile o şirketin sektörde faaliyet gösterebilmesi iki farklı hukuki işlemdir. İlkinde koruma ihtiyacı için özel güvenlik izni, ikincisinde şirketin hizmet sunabilmesi için faaliyet izni gündeme gelir. Alarm izleme merkezi ise farklı bir belgeye tabidir.
+
+Şirketin faaliyet izni.
+
+5188 sayılı Kanun madde 5 uyarınca özel güvenlik şirketinin faaliyet izni İçişleri Bakanlığından alınır. Hisseler nama yazılı olmalı ve faaliyet konusu yalnızca koruma ve güvenlik hizmeti olmalıdır. Yabancı şirketler veya yabancı kurucular bakımından karşılıklılık (mütekabiliyet) esası uygulanır.
+
+Şirketin ayrıca alarm izleme merkezi veya özel güvenlik eğitim kurumu açmak istemesi, mevcut belgenin kapsamını kendiliğinden genişletmez. Uygulama Yönetmeliği madde 10 ve 31–32 gereğince her faaliyet için ayrı izin alınır.
+
+Özel güvenlik şirketi faaliyet izni: İçişleri Bakanlığı.
+
+Özel güvenlik eğitim kurumu faaliyet izni: İçişleri Bakanlığı.
+
+Alarm izleme merkezi kurma ve işletme yeterlilik belgesi: Valilik.
+
+Özel güvenlik izni (olağan usul): Komisyon kararı üzerine vali.
+
+Yönetici ile güvenlik sorumlusu.
+
+Kanun madde 5 kapsamında şirket yöneticileri için lisans mezuniyeti ve temel eğitimi başarıyla tamamlama şartı vardır; kanuni muafiyetler saklıdır. Yöneticinin unvanı yalnız bir faaliyet izin belgesinde yer alabilir. Özel güvenlik birimlerinde, şirket şubelerinde veya en az 15 görevlinin istihdam edildiği yerlerde en az bir güvenlik sorumlusu belirlenir. Güvenlik sorumlusu için madde 10 şartlarına ek olarak en az ön lisans mezuniyeti aranır.
+
+Bildirim süreleri.
+
+Şube açılışı: bir ay içinde Bakanlığa ve ilgili valiliğe; hisse devri: bir ay içinde Bakanlığa (madde 5).
+
+Üçüncü kişiye sunulan güvenlik hizmeti: başlangıç günü mesai bitimine kadar valiliğe; acil ve geçici hizmetlerde süre kaydı aranmaz (madde 5).
+
+Hizmette çalıştırılacak görevlilerin çalışma izin belgesi suretleri bir ay içinde hizmet alan tarafa bildirilir (madde 5).
+
+Kurucu, temsilci veya yöneticinin şart kaybında: iki ay içinde eksikliği giderme ya da kişiyi değiştirme; aksi durumda faaliyet izni iptal edilir (madde 5).
+
+Alarm merkezi ne yapar?
+
+Yönetmelik madde 23 kapsamında merkez, aldığı alarm bildirimlerini değerlendirir; teknik olarak doğrulanan ihbarları gecikmeden sorumlu genel kolluğa bildirir. Merkez, genel kolluğun yerine geçmez.
+
+Örnek senaryo. Faaliyet izinli bir şirket, abonelerine alarm izleme hizmeti de sunmak istiyor. Şirketin mevcut izni yeterli değildir; valilikten ayrı yeterlilik belgesi almalıdır.
+
+Sınav ipucu. Bakanlık: şirket ve eğitim kurumu. Valilik: alarm merkezi. Komisyon ve vali: koruma hizmetinin olağan özel güvenlik izni.
+
+Ders özeti. İzin türünü, yetkili makamı ve işlemin süresini birlikte öğren. Şirket faaliyet izni, hizmet verilen tesisin özel güvenlik izni veya alarm merkezi belgesi yerine geçmez.

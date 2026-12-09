@@ -1,0 +1,21 @@
+Genel Kolluk Birimleri ve Sorumluluk Alanları.
+
+Polis, jandarma ve Sahil Güvenliğin sorumluluk alanlarını tanıma ve olay yerini doğru bildirme.
+
+Bir tesisin ana girişi şehir yoluna, arka çıkışı iskeleye açılıyor. Vardiya sırasında iskele açıklarında bir teknenin yardım istediğini görüyorsun. Her iki kapı aynı tesise ait olsa da yardım gereken yer karadaki girişten farklıdır. Çağrıda tesisin adını, iskelenin yerini ve teknenin iskeleye göre konumunu açıkça belirtmek gerekir.
+
+2803 sayılı Kanun’un 10. maddesine göre jandarmanın sorumluluk alanı genel olarak polis görev sahası dışındadır. Hizmet gereklerine göre belediye sınırları içindeki bazı yerler de jandarma sorumluluğunda belirlenebilir. Bu nedenle belediye sınırları tek başına bir adresin bağlı olduğu kolluk birimini kesinleştirmez. Tesisin olağan irtibatı için yerel sorumluluk bilgisi esas alınır.
+
+Polis: Olay adresinin polis görev sahasında olup olmadığı.
+
+Jandarma: Olay adresinin jandarma görev sahasında olup olmadığı.
+
+Sahil Güvenlik: Olayın 2692 sayılı Kanun’un 1. maddesindeki sahil ve deniz alanlarıyla ilişkisi.
+
+Örnek senaryo. Bir ziyaretçi tesisin dış yolunda kaza olduğunu, ancak yolun adını bilmediğini söylüyor. Görevli acil yardım için 112’yi arar. Tesisin açık adresini, kazanın görüldüğü çıkışı ve yol üzerindeki ayırt edici noktayı aktarır. Kaza yerini bizzat görmediyse bilginin ziyaretçiden geldiğini de söyler.
+
+Önemli uyarı. 112, polis, jandarma ve Sahil Güvenlik dâhil acil hizmetlere erişim sağlayan ortak numaradır. Acil bir olayda yerel sorumluluk sınırını araştırmak için çağrıyı geciktirme. Olay karada mı, iskele üzerinde mi, denizde mi? Görevlinin sorularına bu ayrımı yapacak kadar açık yanıt ver.
+
+Sınav ipucu. Yetki alanı sorularında köy, mahalle veya belediye sınırı ifadesini görürsen sorunun yerel sorumluluğu açıkça belirtip belirtmediğine bak. Bir adresin belediye sınırında bulunması, jandarma görev sahasında belirlenmiş olma ihtimalini ortadan kaldırmaz.
+
+Ders özeti. Olayın gerçekleştiği yeri doğru tarif et. Olağan irtibatta yerel görev sahasını esas al. Acil durumda 112’ye konumu, olay türünü ve bilginin kaynağını aktar.

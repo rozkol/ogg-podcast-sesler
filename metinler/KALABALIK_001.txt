@@ -1,0 +1,21 @@
+Kalabalık Yönetimine Giriş.
+
+Bir etkinlikte kişi sayısı, yerel yoğunluk ve hareket arasındaki farkı gözlem üzerinden öğren.
+
+Bir kitap fuarında öğleden önce ve sonra aynı sayıda ziyaretçi bulunabilir. Sabah ziyaretçiler stantlara dağılmışken öğleden sonra bir imza etkinliği için aynı yerde bekleyebilirler. Girişteki sayaç aynı değeri gösterse bile içeride yürüyen bir ziyaretçinin karşılaştığı koşullar değişmiştir. Kalabalık yönetiminde görevli bu değişikliği fark eder, anlaşılır biçimde bildirir ve verilen bilginin işe yarayıp yaramadığını izler.
+
+Kalabalık, belirli bir yerde aynı zamanda bulunan insan topluluğudur. Aralarında aynı amacı paylaşan küçük gruplar bulunabilir. Fuara birlikte gelen bir okul grubu ortak bir programa uyarken salondaki diğer ziyaretçiler kendi ilgi alanlarına göre hareket edebilir. Aynı yerde bulunmak, herkesin aynı kararı vereceğini göstermez.
+
+Kişi sayısı: Alanda kaç kişi var?, Giriş ve çıkış kayıtlarından elde edilen toplam.
+
+Yerel yoğunluk: Belirli bir bölümde insanlar ne ölçüde bir arada?, Danışma önünde birbirine yakın bekleyen ziyaretçiler.
+
+Akış: İnsanların hareketi zamanla nasıl değişiyor?, Daha önce ilerleyen sıranın durması.
+
+Gözlemi etkinliğin evresine göre yorumla. İlk ziyaretçiler gelirken giriş bilgisini arayabilir. Etkinlik sırasında salonlar arasında dolaşırlar. Program bittiğinde aynı anda ayrılmak isteyenlerin sayısı artabilir. Bir evrede işe yarayan duyurunun başka bir evrede yeterli olup olmadığını ziyaretçilerin davranışından ve sordukları sorulardan kontrol et.
+
+Örnek senaryo. Bir görevli, imza sırasındaki ziyaretçilerin nereye gideceklerini birbirlerine sorduklarını ve sıranın ilerlemediğini görüyor. Sorumluya bulunduğu yeri, ne gördüğünü ve önceki gözlemden bu yana neyin değiştiğini söylüyor. Yetkili birim doğru salonu duyurduktan sonra sıranın yeniden ilerleyip ilerlemediğini gözlüyor. Böylece sonraki bildiriminde duyurunun etkisini de aktarabiliyor.
+
+Sınav ipucu. Sınav sorusunda toplam katılımcı sayısı sabit verilmişse alanın her bölümünde yoğunluğun sabit kaldığı sonucunu çıkarma. İnsanların nerede toplandığına ve hareketin sürüp sürmediğine bak.
+
+Ders özeti. Sayı, dağılım ve hareket farklı soruları yanıtlar. Gözlemi aktarırken yer, değişiklik ve varsa alınan önlemin gözlenebilir sonucunu birlikte belirt.

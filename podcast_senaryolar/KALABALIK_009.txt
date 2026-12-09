@@ -1,0 +1,19 @@
+Ece: Herkese merhaba ÖGG Dostları podcastine hoş geldiniz Mert, bugün güvenlik görevlilerinin etkinliklerde dikkat etmesi gereken duyuru ve bilgi doğrulama kurallarını konuşacağız.
+
+Mert: Harika Ece, özellikle kargaşaya açık kalabalık yerlerde yanlış bir anonsun ne kadar büyük sorun yaratacağını tahmin edebiliyorum. Mesela bir film festivalindeyiz diyelim.
+
+Ece: Aynen öyle Mert. Düşünsene danışmaya gösterimin yarım saat ertelendiği bilgisi geliyor. Programda hem öğleden sonra hem akşam seansı var. Hemen anons yaparsan yanlış izleyiciyi panikletirsin. Önce program sorumlusuna gidip tarih, salon ve seans detaylarını doğrulamalısın.
+
+Mert: Yani kaynağı, kapsamı ve sürümü kontrol edeceğiz, değil mi? Sorumlu kim, karar hangi güne ait, elimizdeki metin son sürüm mü bakacağız.
+
+Ece: Kesinlikle. Yetkili birim sadece bugün saat on beş sıfır sıfırdaki gösterimin on beş otuza alındığını onaylarsa, metnimiz şöyle olmalı: Bugün Salon ikideki on beş sıfır sıfır gösterimi on beş otuzda başlayacak, biletinizdeki salon geçerlidir.
+
+Mert: Bak bu çok akıllıca, eski saati de ekliyoruz ki izleyici kendi biletini kontrol edip karar bizzat onu ilgilendiriyor mu anlasın. Peki ya panoda yanlışlıkla on beş elli yazarsa?
+
+Ece: Ziyaretçi bunu fark edip bize bildirirse hemen sorumludan doğruluyoruz. Yanlış bilgi sesli duyurulduysa hemen düzeltme yapıyoruz. Salon ikideki öğleden sonraki gösterimin başlangıç saati on beş otuzdur, panodaki on beş elli bilgisi düzeltilmiştir diyoruz.
+
+Mert: Unutmayalım ki iki kanal aynı eski metni kopyalamış olabilir. Ekran ve anons birbirini tutmalı. Yeni saat henüz belli değilse de ziyaretçiye bilineni ve sonraki açıklamayı nerede bulacağını söylemeliyiz.
+
+Ece: Ağzına sağlık Mert. Sınav ipucumuzu da verelim dostlar. Sınav sorusunda düzeltme gönderildi ifadesini gördüğün an, son adımı yani yayında doğru metnin bulunduğunu gösteren gözlemi ara. Bu, düzeltme talebinin iletilmesinden farklı bir bilgidir.
+
+Mert: Özetle; kaynağı, oturumu ve son sürümü eşleştiriyoruz, duyuruda değişikliği açıkça belirtip yayımlanan sonucu kontrol ediyoruz. Bir sonraki bölümde görüşmek üzere!

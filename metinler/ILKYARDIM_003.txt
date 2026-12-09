@@ -1,0 +1,27 @@
+112 Acil Çağrı ve Hayat Kurtarma Zinciri.
+
+112’ye işe yarar bilgileri ilet, yönlendirmeyi izle ve hayat kurtarma zincirinin halkalarını tanı.
+
+İyi bir çağrı, ekibi doğru yere ulaştırır.
+
+Bir alışveriş merkezinde birden fazla otopark girişi bulunuyor. ‘Otoparkta düşen biri var’ cümlesi tek başına doğru konumu göstermez. 112’ye ilçe, açık adres, giriş ve kat bilgisi ver. Bilinen bir referans ekle. Çağrıyı güvenli noktadan yap ve operatörün sorularını dinle.
+
+Konum ve ulaşım: İlçe, sokak, bina numarası, B araç girişi, eksi birinci kat.
+
+Olay ve kişi sayısı: Bir kişi merdivende düştü. Olayı gören kişi şu anda yanımda.
+
+Gözlenen durum: Seslenince yanıt veriyor. Kalkmaya çalıştığında ağrı bildirdi.
+
+Devam eden tehlike: Araç girişi açık. Güvenli bekleme noktası B kapısının yanında.
+
+İletişim: Operatörün sorduğu geri arama numarasını bildir. Görüşmeyi operatör söyleyene kadar sürdür.
+
+Sağlık Bakanlığının eğitim anlatımında hayat kurtarma zincirinin dört halkası yardımın bildirilmesi, olay yerinde temel yaşam desteği, ambulans ekibinin müdahalesi ve hastane acil servis müdahalesidir. Son iki halka sağlık ekiplerinin görev alanındadır.
+
+Örnek senaryo. Görevli, çağrı sırasında kişinin seslenmeye yanıt verdiğini aktarır. Durum değişirse operatöre yeni gözlemini söyler. Bir başka görevli ambulansı doğru girişte karşılar. Güvenlik merkezine yapılan dahili bildirim, acil çağrının gecikmesine yol açmaz.
+
+Önemli uyarı. Acil durumda mümkünse 112’yi ara. Konuşarak arama yapılamıyorsa 112’ye SMS gönderilebilir. İlk mesajda konumu, olayın ne olduğunu ve gerekli ayrıntıları yaz. 112’den ek soru gelirse yanıtla. İlk bildirime sonradan eklenen bilgiler, ekip sahaya ulaşmadan önce durumu doğru anlamasına yardım eder.
+
+Çağrıyı bir başkasına devrediyorsan ‘Siz 112’yi arayın ve sonucu bana bildirin’ gibi açık bir görev ver. Çağrının yapıldığını teyit et. İş yeri birden fazla binadan oluşuyorsa kapı adını bina ve kat bilgisiyle birlikte ver.
+
+Ders özeti. Açık yer bilgisi ver, olayı gördüğün kadarıyla anlat ve operatörün yönlendirmesini izle. Ekip geldiğinde konumu ve gözlenen değişiklikleri kısa biçimde devret.

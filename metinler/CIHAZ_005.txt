@@ -1,0 +1,53 @@
+kapalı devre kamera sistemi Kamera Sistemleri.
+
+kapalı devre kamera sistemi sisteminin işlevleri, temel bileşenleri ve kişisel verilerin korunması.
+
+kapalı devre kamera sistemi nedir?
+
+Bir tesiste aynı anda birden fazla alanın izlenmesi gerekebilir. Güvenlik kameraları, operatörün farklı alanlardaki görüntüleri bir izleme merkezinde değerlendirmesine yardımcı olur. Sistemin sağladığı bilgiler olayların fark edilmesini, gerektiğinde bildirilmesini ve yetkili incelemeyi destekler.
+
+kapalı devre kamera sistemi (Closed-Circuit Television), kapalı devre televizyon sistemidir. Kamera görüntülerinin belirli ve yetkili izleme noktalarına iletilmesini sağlar; yapılandırmaya bağlı olarak kayıt ve geçmiş görüntü incelemesi de sunar.
+
+Sistemin temel bileşenleri.
+
+Kamera ve lens: Ortam görüntüsünü elde eder.
+
+İletim altyapısı: Görüntüyü ilgili sisteme ulaştırır; analog veya ağ tabanlı olabilir.
+
+Monitör: Canlı ya da kayıtlı görüntüyü gösterir.
+
+Kayıt birimi ve depolama: Yapılandırılmış sistemde görüntülerin saklanmasını sağlar.
+
+Yönetim yazılımı (VMS): Uygun sistemlerde izleme, kayıt arama ve yetkili erişimi yönetir.
+
+Canlı izleme ve kayıt arasındaki fark.
+
+Canlı izleme: O anda iletilen görüntülerin değerlendirilmesi.
+
+Kayıt: Görüntülerin belirlenen koşullarda saklanması.
+
+Geçmiş görüntü inceleme: Yetkili kullanıcının ilgili tarih ve saatten kayıt araması.
+
+kapalı devre kamera sistemi sistemlerinin caydırıcılık, olay fark etme ve sonradan inceleme gibi faydaları bulunur. Bununla birlikte her olayın görüleceği veya önleneceği garanti edilemez. Sistemin çalışması, görüntünün kalitesi ve eğitimli personelin değerlendirmesi önemlidir.
+
+Görevlinin sorumlulukları.
+
+Göreve başlamadan izleme sisteminin çalışır durumunu kurum prosedürüne göre kontrol et.
+
+Olay gördüğünde zamanı ve gözlemini doğru biçimde bildir; görüntüden kanıtsız kesin sonuç çıkarma.
+
+Kayıtları yalnızca yetki ve belirlenmiş işlem prosedürü kapsamında incele.
+
+Arıza veya görüntü kaybını sorumluya bildir; yetkisiz erişim, silme ve paylaşım yapma.
+
+6698 sayılı Kanun madde 4 ve madde 5 uyarınca kişisel veri niteliğindeki görüntüler belirli, meşru ve ölçülü amaçlarla, hukuki işleme şartına dayanarak işlenmelidir. M.10 aydınlatma, madde 12 veri güvenliği yükümlülüklerini düzenler.
+
+Önemli uyarı. Kayıtlar kişisel amaçla kopyalanmaz ve yetkisiz kişilere verilmez. Saklama süresi ilgili mevzuat ve amaçla uyumlu belirlenir; her tesis için tek bir evrensel gün sayısı yoktur. Ses kaydı ayrıca hukuki değerlendirme gerektirir.
+
+Örnek senaryo. Bir ziyaretçi, başka bir kişinin kamera görüntüsünü telefonuna göndermenizi istiyor. Görüntüyü kendiliğinden paylaşmak yerine talebi kurumun yetkili birimine yönlendirirsiniz.
+
+Sınav ipucu. kapalı devre kamera sistemi görüntü izleme sistemidir. DVR/NVR kayıt cihazı, monitör görüntüleme aracı, kamera görüntü elde eden bileşendir; bu ayrıntılar sonraki derste ele alınacaktır.
+
+Akılda tutma notu. Kamera görür, sistem iletir, yetkili kişi değerlendirir.
+
+Ders özeti. kapalı devre kamera sistemi canlı izlemeyi ve uygun yapılandırmada kayıt incelemeyi destekler. Görüntülerin amaca uygun kullanılması, güvenli saklanması ve mahremiyetin korunması en az teknik işlevler kadar önemlidir.

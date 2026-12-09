@@ -1,0 +1,23 @@
+Acil Durumda Yardım Çağrısı ve Sağlık Ekibine Devir.
+
+Acil sağlık çağrısında açık konum vermeyi, gözlenen değişiklikleri aktarmayı ve ekibe kısa bir devir yapmayı öğren.
+
+Bir etkinlikte görev yaparken fuayede yere yığılan bir ziyaretçi görüyorsun. Yanındaki kişi onun adını biliyor ama kimse neden yere yığıldığını bilmiyor. Acil çağrıyı başlatmak için ziyaretçinin kimliğini, hastalık geçmişini veya kesin tanısını öğrenmeyi bekleme. Önce çevrenin güvenliğini gözet ve gecikmeden 112’yi ara.
+
+Ekibin kişiyi bulabileceği bir adres ver.
+
+Alanın adını söylemek tek başına yeterli olmayabilir. İlçe, cadde, bina, giriş ve kat gibi ayırt edici bilgileri ver. Örneğin aynı caddede iki kültür merkezi varsa bina adını ve numarasını birlikte söyle. Başka bir görevli varsa onu ekibi tarif edilen girişte karşılamakla görevlendir. Böylece konumu bilen bir kişi yol gösterirken sen çağrı görevlisinin sorularını yanıtlayabilirsin.
+
+Neredesiniz?: Açık adresi ve kişinin bina içindeki yerini söyle.
+
+Kaç kişi etkilendi?: Gördüğün sayıyı bildir. Sayı belirsizse bunu belirt.
+
+Şu anda durumu nasıl?: Kişinin seslenmeye verdiği yanıt gibi gözleyebildiğin bilgiyi aktar. Sorulan bir bilgiyi bilmiyorsan açıkça söyle.
+
+Önemli uyarı. Çağrı görevlisinin yönlendirmelerini izle ve görüşmeyi onun talimatıyla bitir. Görüşme bittikten sonra geri aranabileceğin telefonu ulaşılabilir tut. Ekip ulaşmadan kişinin durumunda değişiklik olursa güncel bilgiyi 112’ye ilet.
+
+Örnek senaryo. Sağlık ekibi geldiğinde görevli şöyle aktarıyor. “Saat 14.20’de seslendiğimde yanıt vermedi. 112’yi aradık. Yaklaşık iki dakika sonra adını söyledi. Düştüğü sırada yanında bulunan kişi burada.” Bu devir, ekibe değişikliğin yönünü ve zamanını anlatır. Yardım uygulandıysa ne yapıldığını, kimin yaptığını ve biliniyorsa zamanını da söyle. Yaklaşık süreyi kesin saat gibi aktarma.
+
+Sınav ipucu. Tanığın “merdivenden düştü” sözü ile görevlinin “yerde otururken gördüm” gözlemi aynı kaynaktan gelmez. İkisini ayrı aktarmak, sağlık ekibinin hangi bilgiyi kimden tamamlayabileceğini gösterir.
+
+Ders özeti. Çağrıda konumu ve mevcut durumu anlaşılır kıl. Devirde ilk gözlemi, aradaki değişikliği ve yapılan yardımı zaman sırasıyla aktar.

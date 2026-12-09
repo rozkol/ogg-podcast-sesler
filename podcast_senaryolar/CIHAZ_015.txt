@@ -1,0 +1,21 @@
+Ece: Herkese merhaba ÖGG Dostu podcastine hoş geldiniz Mert, bugün güvenlik cihazları, sınavda en çok karıştırılan kavramlar ve yetkiler üzerine harika bir genel tekrar yapacağız hazır mısın?
+
+Mert: Hazırım Ece, özellikle sınavda kafamı karıştırması muhtemel o teknik detayları sabırsızlıkla bekliyorum, başlayalım bence!
+
+Ece: Harika! Önce şunu bilelim; bir tesiste kapı tipi metal dedektörü, bagaj kontrolü için iks rey, kamera, kart okuyucu ve alarm bir arada bulunabilir. Sınavda cihazların adına değil, ne işe yaradığına bakacağız. Mesela kapı tipi metal dedektörü kişi üzerindeki metali uyarırken, el tipi metal dedektörü nesnenin yerini belirlemeye yardımcı olur. İks rey ise eşya içeriğine ilişkin görüntü üretir.
+
+Mert: Kapalı devre kamera sistemi görüntü izler ve uygun donanımla kaydeder. CACS yani kartlı geçiş ise tanımlı erişim haklarını değerlendirip geçişi yönetir, alarm da olay bildirimi üretir, doğru mu anladım?
+
+Ece: Kesinlikle doğru! Şimdi sınavda en çok karıştırılan kavramlara gelelim. DVR genellikle analog kameraları kaydederken, NVR ağ üzerinden gelen IP kamera görüntülerini kaydeder. Dome bir kamera gövde biçimidir, PTZ ise yatay, dikey hareket ve yakınlaştırma özelliklerini ifade eder. Kart okuyucu kimliği okur, kontrol ünitesi erişim kararını işler, turnike ise fiziksel geçişi düzenler.
+
+Mert: Biyometrik doğrulamayı da unutmayalım değil mi? Kişiye özgü özellikleri kullanır ve altı bin altı yüz doksan sekiz sayılı kanun madde altı kapsamında biyometrik veri, özel nitelikli kişisel veridir.
+
+Ece: Ağzına sağlık Mert. PIR hareketle ilişkili kızılötesi ışınım değişimlerini algılar, siren uyarı verir. Çit fiziksel engeldir, çit sensörü ise elektronik algılama aracıdır. EDS patlayıcı tespit sistemi, ETD ise patlayıcı iz tespit cihazıdır. Sınav ipucu olarak da şunu ekleyelim; video analitiği görüntüyü yazılımla değerlendirir ama nesne sınıflandırması kimlik tespiti değildir. Akıllı cihazın uyarısı tek başına suçun kanıtı sayılmaz!
+
+Mert: Peki yetki ve güvenlik kısmı nasıl Ece? Beş bin yüz seksen sekiz sayılı kanun madde yedi slash a, korunan alana girişte duyarlı kapı, dedektör ve iks rey ile kontrolü düzenler. Madde dokuz ise yetkilerin görev süresi ve görev alanıyla sınırlı olduğunu söyler. Yani genel ve sınırsız arama yetkimiz yok.
+
+Ece: Kesinlikle. Bir cihaz uyarı verdiğinde görevli önce durumu değerlendirir, kişinin suçlu olduğunu varsaymadan görev planına uygun hareket eder. Asla şüpheli veya tehlikeli nesneye kendi başına müdahale etmez. Unutmayalım, bagaj tipi iks rey cihazı asla insan veya hayvan kontrolü için kullanılmaz! Ciddi tehlike veya arızada güvenli durdurma ve bildirim esastır. Koruyucu donanımı etkisizleştirmeyiz, onarımı yetkili teknik personele bırakırız.
+
+Mert: Ve kişisel veriler! Altı bin altı yüz doksan sekiz sayılı kanun madde on iki gereğince veri sorumlusu tedbir almakla yükümlüdür. Biz de görüntüleri, geçiş kayıtlarını ve biyometrik verileri yetkisiz kişilerle asla paylaşmamalıyız.
+
+Ece: Ağzına sağlık Mert. Özetle; metal için dedektör, eşya görüntüsü için iks rey, alan görüntüsü için kapalı devre kamera sistemi, yetki için geçiş kontrolü ve olay için alarm. Cihaz algılar ve bilgi üretir, biz ise değerlendirir ve yetkimiz dahilinde hareket ederiz. Bir sonraki bölümde görüşmek üzere!

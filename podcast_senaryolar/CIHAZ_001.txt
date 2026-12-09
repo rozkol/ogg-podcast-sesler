@@ -1,0 +1,15 @@
+Mert: Merhaba hocam, ÖGG eğitim serimizin bu bölümünde güvenlik sistemleri ve cihazlarına giriş yapacağız galiba, değil mi?
+
+Ece: Kesinlikle Mert. Güvenlik sistemi; kişileri, tesisleri ve varlıkları korumak için fiziksel önlemlerin, elektronik cihazların, eğitilmiş personelin ve iş süreçlerinin birlikte çalışmasıdır. Temel altı işlevimiz caydırma, algılama, izleme, geçiş kontrolü, uyarı ve kayıttır.
+
+Mert: Cihazları görevleriyle eşleştirmek sınavda sık sorulur sanırım. Nasıl ayırt edeceğiz?
+
+Ece: Çok basit. Kapı tipi metal dedektörü kişi üzerindeki metalleri algılar, el tipi ise yerini belirler. İks rey eşya tarayıcısı çanta ve paketlerin görüntüsünü üretir. Kapalı devre kamera sistemi alanı izler, kartlı geçiş turnike ile erişim yetkisini kontrol eder, alarm ve sensör ise uyarı verir. Sınav ipucu olarak bunu unutma, metal dedektörü metal, iks rey ise eşya içeriği içindir.
+
+Mert: Peki hukuki sınırlarımız ne? İstediğimiz gibi arama yapabilir miyiz?
+
+Ece: Asla! Beş bin yüz seksen sekiz sayılı Özel Güvenlik Hizmetlerine Dair Kanun madde yedi slash a, korunan alana girmek isteyenlerin duyarlı kapı, dedektör ve iks rey ile kontrolü yetkisini düzenler ama bu tek başına sınırsız üst araması yetkisi vermez. Ziyaretçi dedektörde öterse sakin olacağız, hemen suçlu kabul etmeyeceğiz. Unutma akılda tutma notunu: Cihaz algılar, görevli değerlendirir.
+
+Mert: Çok netmiş. Başka uyarı var mı?
+
+Ece: Var. Cihaz alarmı tek başına suç kanıtı değildir. Asla ama asla eşya için tasarlanmış iks rey cihazında insan veya hayvan taranmaz! Arızaları bildir, yetkin dışı teknik müdahale yapma ve görüntüleri yetkisiz kişilerle paylaşma. Özetle, güvenlik sistemleri görevlinin yerine geçmez; doğru cihaz, eğitimli personel ve hukuka uygunluk esastır.

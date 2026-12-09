@@ -1,0 +1,43 @@
+Zor Kullanmanın Hukuki Şartları ve Ölçülülük.
+
+Zor kullanma yetkisinin kanuni dayanakları, zorunluluk, ölçülülük ve bildirim sorumluluğu.
+
+Zor kullanma bir ceza verme yetkisi değildir.
+
+Bir görevli, güvenlik sorunuyla karşılaştığında öncelikle sakin iletişim, yardım çağrısı ve hukuka uygun güvenlik önlemlerini değerlendirir. Zor kullanma ancak kanuni şartlar gerçekleştiğinde söz konusu olabilir. Özel güvenlik görevlisinin görevi kişiyi cezalandırmak veya öfkesini gidermek değildir.
+
+5188 madde 7/k: Dört hukuki dayanak.
+
+TMK madde 981: Zilyetliğin saldırı ve gasptan korunması; haklı ölçüyü aşmama.
+
+Eski BK madde 52 (güncel TBK madde 64): Haklı savunma, zorunluluk ve hakkını kendi gücüyle korumaya ilişkin sorumluluk.
+
+Türk Ceza Kanunu madde 24: Kanun hükmü ve amirin emri.
+
+Türk Ceza Kanunu madde 25: Meşru savunma ve zorunluluk hali.
+
+Sınavda madde metni sorulursa 5188 madde 7/k’da Borçlar Kanunu madde 52 yazdığını hatırla. Bu eski 818 sayılı Kanun hükmüdür. 6101 madde 8 uyarınca yürürlükten kaldırılmış maddelere yapılan yollamalar, bunları karşılayan yeni hükümlere yapılmış sayılır; ilgili güncel hüküm 6098 sayılı TBK madde 64’tür.
+
+Meşru savunma ve zorunluluk hali.
+
+Türk Ceza Kanunu madde 25/1, kendisine veya başkasına ait bir hakka yönelik gerçekleşen ya da gerçekleşmesi veya tekrarı kesin olan haksız saldırının, o anda ve saldırıyla orantılı biçimde önlenmesine ilişkin ceza sorumluluğu kuralıdır.
+
+Türk Ceza Kanunu madde 25/2 ise bilerek sebep olunmamış, başka türlü korunmanın mümkün olmadığı ağır ve kesin tehlikeden kendisini veya başkasını kurtarmaya ilişkindir. Kullanılan araç ile tehlikenin ağırlığı arasında orantı aranır.
+
+Ölçülülüğün üç sorusu.
+
+Elverişlilik: Önlem hukuki amaca ulaşmaya uygun mu?
+
+Gereklilik: Daha az sınırlayıcı, etkili bir seçenek var mı?
+
+Orantılılık: Müdahalenin ağırlığı ile korunmak istenen hak ve tehlike dengeli mi?
+
+Önemli uyarı. Saldırı veya zor kullanmayı gerektiren sebep sona erdiğinde müdahaleyi sürdürmek hukuki risk doğurur. Türk Ceza Kanunu madde 24/3 uyarınca konusu suç olan emir yerine getirilemez. Amir talimatı, yetki aşımını meşru hale getirmez.
+
+Örnek senaryo. Bir tartışma sakinleşmiş, mevcut saldırı ve tehlike ortadan kalkmıştır. Görevli cezalandırma amacıyla zor kullanmaya devam edemez. Olayın koşullarına göre gerekli yardım, bildirim ve kayıt işlemlerine yönelir.
+
+Önemli uyarı. M.9 gereği zor kullanma veya yakalama yetkisi gerektiren olaylar en seri vasıtayla yetkili genel kolluğa bildirilir. M.7 yetkileri görev alanı ve görev süresiyle bağlıdır.
+
+Sınav ipucu. Zor kullanma: yasal neden + gerekli müdahale + ölçü + sebep sona erdiğinde durma. Yetki, ceza verme veya intikam alma hakkı değildir.
+
+Ders özeti. Zor kullanmanın varlığı tek başına hukuka uygunluğu göstermez. Kanuni dayanak, olayın koşulları, ölçülülük ve bildirim yükümlülüğü birlikte incelenir.

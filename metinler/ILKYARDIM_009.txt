@@ -1,0 +1,25 @@
+Otomatik Eksternal Defibrilatör (otomatik eksternal defibrilatör).
+
+otomatik eksternal defibrilatör’nin kalp ritmini nasıl değerlendirdiğini, erişkin elektrot konumlarını ve güvenli kullanım sırasını öğren.
+
+Cihaz hazır olduğunda aç ve komutunu izle.
+
+Otomatik eksternal defibrilatör (otomatik eksternal defibrilatör), ani kalp durmasında kalp ritmini analiz eden ve uygun ritimde elektrik şoku uygulayan ya da uygulamayı öneren taşınabilir bir cihazdır. Yanıtsız ve normal solumayan kişide 112 çağrısı ve temel yaşam desteği, otomatik eksternal defibrilatör’nin getirilmesini beklemeden başlar.
+
+Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik madde 7/1’e göre cihazı sağlık meslek mensubu, ilk yardımcı ve halktan kurtarıcı kullanabilir. Aynı Yönetmeliğin madde 6/2 hükümleri, cihazın kolay erişilecek ve işaretle gösterilecek konumda bulundurulmasını düzenler.
+
+Aç ve dinle: Cihaz açılınca sesli veya görsel komutlarını izle. Bir yardımcı varsa elektrotlar hazırlanırken basıdaki kesintiyi kısa tut.
+
+Elektrotları yerleştir: Çıplak göğse cihazdaki çizime göre yapıştır. Tipik konumlar sağ köprücük kemiğinin altı ile göğsün sol yanı, koltuk altının aşağısıdır.
+
+Analiz ve şok: Analiz sırasında kimse kişiye dokunmasın. Şok komutu gelirse teması tekrar kontrol et. Yarı otomatik modelde komutla düğmeye basılır, tam otomatik model şoku kendisi verir.
+
+temel yaşam desteği’ye dön: Şok verildiğinde veya cihaz şoku önermediğinde, cihazın komutuyla göğüs basısına hemen dön. Elektrotları yerinde bırak.
+
+Önemli uyarı. Küçük çocuk ve bebekte cihazın çocuk modu veya uygun elektrotları varsa talimatını izle. ERC 2025, 25 kg altı çocuklarda çocuk modu varsa kullanılmasını önerir. Elektrotlar birbirine değmemelidir. Cihaz komutlarını ve 112 yönlendirmesini izle.
+
+Örnek senaryo. Bir iş merkezinde otomatik eksternal defibrilatör geldiğinde görevli cihazı açıyor. Ekip arkadaşı analiz komutu verilene kadar basıya devam ediyor. Analizde herkes geri çekiliyor. Cihaz şok önermeyince görevli, cihazın sonraki komutuyla basıya hemen dönüyor.
+
+Sınav ipucu. Şok önerilmedi uyarısı, temel yaşam desteği’nin sona ermesi gerektiğini göstermez. Sonraki komutu izle ve göğüs basısına dön.
+
+Ders özeti. otomatik eksternal defibrilatör’yi aç, elektrotları şemaya göre yerleştir, analiz ve şokta teması kes, komutla temel yaşam desteği’ye dön.

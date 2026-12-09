@@ -1,0 +1,23 @@
+Telefon, Telsiz ve Kısa Mesaj Disiplini.
+
+Kritik bilgi için doğru haberleşme kanalı, kısa ve teyitli mesaj, 112 araması ve SMS farkı.
+
+Mesaj kısa olsa da kritik bilgi eksik kalmasın.
+
+Bir görevli ortak alanda acil sağlık desteği gerektiğini görüyor. Kurumun ekip haberleşme kanalında konumu ve gözlenen ihtiyacı kısa biçimde bildiriyor. Acil yardım için güvenli noktadan 112’yi arıyor. Yazılı görev kaydını ise yardım çağrısını geciktirmeden sonradan tamamlıyor.
+
+Telefon: 112 gibi acil yardım kanalıyla doğrudan görüşmek veya açıklama gerektiren bir konuyu yetkili birime aktarmak.
+
+Telsiz: Kurum usulüne göre kısa görev koordinasyonu ve kritik konum veya zaman bilgisi.
+
+Kısa mesaj: Yetkili kanalda yazılı takip gerektiren, hemen sesli yanıt gerektirmeyen kurum içi bilgi. 112’ye SMS, konuşamayacak durumda ayrı bir acil seçenek.
+
+Kısa iletide çağırdığın birimi ve kendi görev noktanı belirt. Ardından konum, gözlenen durum ve gereken desteği söyle. Yetkili alıcının kritik ayrıntıyı geri aktarmasını iste. Bir konum veya saat yanlış anlaşılmışsa düzeltmeyi baştan açık biçimde söyle. Telsiz kesintisinde duyulmayan kısmı tahmin etme. Sonraki işlemi etkileyen bir kelime eksik kaldıysa yeniden sor. Sonuç alınamazsa görev talimatındaki alternatif kanalı kullan.
+
+Örnek senaryo. İç haberleşmede ‘avlu, kuzey kapı yanında ilk yardım desteği gerekiyor’ mesajı veriliyor. Alıcı yanlışlıkla güney kapıyı tekrar ediyor. Görevli konumu ‘avlu kuzey kapı’ olarak düzeltiyor ve yeni teyidi alıyor. Böylece ekip, ilk yanlış anlaşılma düzeltilerek yönlendiriliyor.
+
+Önemli uyarı. 112 Acil Çağrı Merkezi, acil durumda mümkünse aranmasını önerir. Konuşamayacak durumda SMS kullanılacaksa ilk mesajda açık konumu, acil durumu ve gerekli ayrıntıları yaz. Yetkili kanalda bile görev için gereksiz kişisel bilgileri paylaşma ve gönderimden önce alıcıyı doğrula.
+
+Sınav ipucu. Kurum içi telsiz bildirimi ile 112 çağrısı aynı amaca hizmet etmek zorunda değildir. Birincisi görev koordinasyonunu, ikincisi ilgili acil yardımın yönlendirilmesini sağlar. Kritik mesaj için teyit iste.
+
+Ders özeti. Amaca uygun kanalı seç, konum ve ihtiyacı kısa aktar, yanlış anlaşılmayı düzelt ve kişisel bilgileri gerekli ölçüde paylaş.

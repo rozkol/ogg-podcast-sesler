@@ -1,0 +1,41 @@
+Çevre Güvenlik Sistemleri.
+
+Fiziksel çevre güvenliği, elektronik algılama, kamera doğrulaması ve güvenli olay yönetimi.
+
+Koruma alanının sınırından başlar.
+
+Bir depo, fabrika veya kampüs yalnızca bina girişlerinde korunmaz. Tesisin çevresinde kullanılan önlemler, izinsiz erişim riskini azaltmaya ve olağan dışı hareketleri erken fark etmeye yardımcı olur. Çevre güvenliğinde tek bir cihazdan çok, birbirini tamamlayan farklı önlemler önemlidir.
+
+Çevre güvenlik sistemi, korunan tesisin sınırlarının korunmasını destekleyen fiziksel engeller, algılama cihazları, izleme ve bildirim süreçlerinin bütünüdür.
+
+Fiziksel ve elektronik unsurlar.
+
+Çit, duvar, bariyer: Caydırıcılık ve fiziksel geciktirme.
+
+Aydınlatma: Görünürlüğü ve güvenli gözlemi destekleme.
+
+Çit sensörü: Çitte oluşan mekanik değişimlerin algılanmasına yardımcı olma.
+
+Termal kamera: Nesnelerin yaydığı ısı kaynaklı kızılötesi ışınımı kullanarak görüntü oluşturma.
+
+Güvenlik radarı: Radyo dalgalarıyla hareketli hedefleri algılamaya yardım etme.
+
+kapalı devre kamera sistemi: Görüntü izleme ve olayın görsel değerlendirilmesini destekleme.
+
+Sınav ipucu. Çit fiziksel engeldir; çit sensörü elektronik algılama aracıdır. Kamera görüntü sağlar, alarm ise uyarı üretir. Bu kavramları birbirine karıştırma.
+
+Katmanlı koruma.
+
+Fiziksel önlem riskin azaltılmasına katkıda bulunur, elektronik algılama bir olay uyarısı oluşturabilir, kamera görüntüsü değerlendirmeyi destekleyebilir. Görevli ise yetkileri ve tesisin güvenlik planı kapsamında karar verir. Sistemler, amaca uygun şekilde birlikte kullanıldıklarında birbirlerinin eksiklerini azaltabilir.
+
+Çevre cihazları farklı iklim ve aydınlatma koşullarına uygun olarak seçilir. Yağış, rüzgâr, hayvan hareketi veya çevresel değişiklikler bazı algılayıcılarda gereksiz uyarılara yol açabilir. Etki cihaz türüne ve ortama göre değişir. Bir uyarının gerçek olay olup olmadığı güvenli biçimde değerlendirilmelidir.
+
+Örnek senaryo. Bir tesisin çevre güvenlik sistemi olağan dışı bir durum bildirir. Görevli olay bilgisini kaydeder, görev talimatındaki güvenli doğrulama yöntemlerini kullanır ve gerektiğinde sorumlu birimleri bilgilendirir. Tek başına riskli müdahalede bulunmaz.
+
+Önemli uyarı. Arıza ve hasar bildirimlerini geciktirme. Algılayıcıları veya kameraları yetkisiz olarak değiştirme. Tesis güvenliğine ilişkin hassas bilgileri ve kişisel veri niteliğindeki kayıtları yetkisiz kişilerle paylaşma.
+
+Önemli uyarı. Fiziksel engel, algılama ve görüntüleme farklı işlevlerdir. Hiçbiri tek başına bütün riskleri ortadan kaldırmaz. Eğitimli personel, düzenli bakım ve doğru olay değerlendirmesi önemlidir.
+
+Akılda tutma notu. Engelle ve geciktir; algıla; doğrula; bildir.
+
+Ders özeti. Çevre güvenliği, sınırların korunmasına yönelik katmanlı bir yaklaşımdır. Fiziksel önlemler, elektronik sensörler ve izleme sistemleri güvenli ve hukuka uygun görev yürütmeyi destekler.

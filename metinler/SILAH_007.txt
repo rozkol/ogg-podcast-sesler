@@ -1,0 +1,21 @@
+Yetkisiz Erişimin Önlenmesi.
+
+Kurumsal muhafaza alanında yetkisiz erişimi önlemek ve belirsiz talepleri doğrulamak.
+
+Bir çalışan kapalı muhafaza alanına girmek istediğini söylüyor ve kurum kartını gösteriyor. Görevli karttan kişinin kim olduğunu anlıyor. Erişim kaydında ise bu işlem için güncel bir yetki göremiyor. Bir kişiyi tanımak, o kişinin her alana erişebileceği anlamına gelmez. Karar, ilgili görevlendirme doğrulandıktan sonra verilir.
+
+Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’in 25. maddesi, kurumsal muhafaza sorumluluğunu özel güvenlik izni verilen kişi veya kuruluş yetkililerine yükler. Kurumun yetkilendirme ve kayıt düzeni bu sorumluluğu yerine getirmeye yardımcı olur. Kimlerin hangi işlemleri onaylayacağı kurumun geçerli görev dağılımı üzerinden doğrulanır.
+
+Kimlik: Talebi kim yapıyor?
+
+Yetki: Bu kişi ilgili işlem için güncel olarak yetkili mi?
+
+Onay: Yetki belirsizse hangi sorumlu birim teyit edecek?
+
+Örnek senaryo. Önceki vardiyada geçici bir görevlendirme yapılmış. Yeni görevli süresinin dolup dolmadığını kayıttan anlayamıyor. Erişime izin vermeden önce sorumlu amirle iletişim kuruyor. Amir güncel durumu doğruladığında görevli teyit saatini ve teyidin kimden geldiğini kaydediyor. Geçici görevlendirme sona ermişse erişim kaydının güncellenmesi için ilgili birime haber veriyor.
+
+Önemli uyarı. Erişim talebi beklenmedik bir saatte gelirse ilgili bilgiyi kendi kurumunun belirlediği kanaldan kontrol et. Sözlü bir talep ile güncel kaydın çeliştiğini fark ettiğinde sorumluya uyuşmazlığı açıkça bildir. Talepte bulunan kişiyi suçlayan yorumlar yerine saat, yer ve gözlenen davranışı yaz. Erişim bilgilerini yalnız görev gereği bu bilgiye ihtiyacı olan kişilerle paylaş.
+
+Sınav ipucu. Sınavda kartın geçerli olduğu, fakat görev yetkisinin belirsiz kaldığı söylenebilir. Kartın hangi bilgiyi doğruladığını kontrol et. Yetki kaydı eskiyse güncel teyit sağlayan seçenek, erişim kararını belirlemek için gereken bilgiyi verir.
+
+Ders özeti. Kimliği belirle ve yetkiyi güncel kayıttan doğrula. Belirsizliği sorumlu birime bildir ve sonucu vardiya kaydına işle.

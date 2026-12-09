@@ -1,0 +1,25 @@
+Etkin Dinleme ve Geri Bildirim.
+
+Etkin dinleme, açık ve kapalı soru seçimi, doğru özetleme ve teyit.
+
+Doğru dinlemek, doğru soruyla başlar.
+
+Danışmaya gelen biri ‘Çantam kayboldu’ diyor. Görevli, kişinin anlatımını bitirmesine fırsat veriyor ve çantayı en son nerede gördüğünü soruyor. Ardından anladığı bilgiyi özetleyip teyit ediyor. Bu yaklaşım, olayın zaman ve yer bilgilerini tahmine başvurmadan belirlemeye yardımcı olur.
+
+Etkin dinleme, söylenene dikkat vermeyi, belirsiz noktaları soru sorarak açmayı ve anlaşılanı geri bildirimle doğrulamayı içerir. Dinleyici, konuşanın sözlerini kendi cümlesiyle kısa biçimde özetleyebilir. Konuşan kişi bu sırada yanlış anlaşılan kısmı düzeltebilir. Kayıp eşya örneğinde zaman, yer ve eşyanın ayırt edici özelliği ayrı ayrı doğrulandığında, yetkili ekibe iletilen bilginin takibi kolaylaşır.
+
+Açık uçlu soru: ‘Çantanızı en son nerede ve ne zaman gördüğünüzü anlatır mısınız?’.
+
+Kapalı soru: ‘Çantayı saat 14.00’ten önce mi gördünüz?’.
+
+Özetleme: ‘Çantanızı girişteki bekleme alanında bıraktığınızı söylüyorsunuz.’.
+
+Teyit: ‘Bu bilgiyi doğru anladım mı?’.
+
+Örnek senaryo. Ziyaretçi, çantasını giriş katında bıraktığını düşündüğünü söylüyor. Görevli bunun kesin bir gözlem olmadığını kayda geçiriyor. ‘En son bekleme alanında gördüğünüzü düşünüyorsunuz, doğru mu?’ diye soruyor. Ziyaretçi, o sırada giriş katında olduğunu ama çantayı en son asansör yanında gördüğünü açıklıyor.
+
+Önemli uyarı. Özetlerken konuşanın söylemediği neden veya niyeti ekleme. ‘Sizi anlıyorum’ demek, kişinin iddiasının doğru olduğunu onaylamak anlamına gelmez. Yönlendirici veya suçlayıcı soru, verilen yanıtı etkileyebilir. Önce kişinin kendi sözcükleriyle anlatmasını sağla, sonra ayrıntıları daralt. Birden fazla soru soracaksan bunları sırayla ilet. Bir yanıt tamamlandığında söyleneni kısa bir cümleyle geri ver, gerekirse ikinci soruya geç.
+
+Sınav ipucu. Açık uçlu soru anlatımı genişletir. Kapalı soru belirli bir bilgiyi sınar. Özetleme, konuşanın verdiği bilgiyi daha kısa ve anlamını koruyan biçimde geri iletir.
+
+Ders özeti. Sözünü kesmeden dinle, belirsiz bilgiyi açıklat, anladığını özetle ve kritik ayrıntıyı teyit et.

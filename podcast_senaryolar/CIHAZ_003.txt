@@ -1,0 +1,25 @@
+Mert: Herkese merhaba! Özel Güvenlik Görevlisi Eğitim Podcasti'ne hoş geldiniz Ece. Bugün el tipi metal dedektörlerini konuşacağız, değil mi?
+
+Ece: Kesinlikle Mert. El tipi metal dedektörü, kısaca HHMD, metal nesnelerin elektromanyetik etkisini algılayan ve operatöre uyarı veren taşınabilir bir güvenlik cihazıdır. Duyarlı kapının yerine her durumda geçmez; kontrol, görev talimatı, eğitim ve mevzuata göre yapılır.
+
+Mert: Peki çalışma ilkesi nedir Ece? Görüntü falan oluşturuyor mu?
+
+Ece: Harika bir soru Mert. Cihaz görüntü oluşturmaz, kimlik doğrulamaz ve nesnenin hukuki niteliğini belirlemez. Sadece elektromanyetik alan oluşturup metalin etkisiyle değişimi değerlendirir. Uyarılar ses, ışık veya titreşimle olur. Parçaları ise algılama yüzeyi, tutma sapı, durum ve alarm göstergeleri ile bataryadır.
+
+Mert: Karıştırmamak gereken cihazlar var sanırım?
+
+Ece: Evet. Kapı tipi dedektör geçişte metal uyarısı verir, el tipi daha yerel uyarı sağlar, İks rey eşya tarayıcısı ise eşyanın görüntüsünü verir. Önemli bir uyarı yapayım: Metal algılama uyarısı ile düşük pil uyarısı asla aynı şey değildir! Gösterge renkleri modele göre değişir, üretici kılavuzundan öğrenilmelidir.
+
+Mert: Güvenlik ve yasal sınırlar konusunda ne bilmeliyiz peki?
+
+Ece: Göreve başlamadan pil ve gövde kontrolü yapılmalı. Cihaz mahremiyete saygı duyularak kullanılmalı. Metal uyarısı nesnenin tehlikeli olduğuna kesin kanıt sayılmaz. Arıza durumunda asla yetkisiz onarım yapılmamalıdır. Unutmayalım ki, beş bin yüz seksen sekiz sayılı Kanun madde yedi slash a, korunan alana girmek isteyenlerin dedektörle kontrol edilmesine ilişkin yetkiyi düzenler; ancak bu hüküm tek başına sınırsız elle üst araması yetkisi vermez!
+
+Mert: Ya sağlık durumu uyarıları?
+
+Ece: Tıbbi implant veya özel sağlık durumu bildirilirse üretici, hekim uyarılarına ve kurumun hukuka uygun alternatif kontrol prosedürüne uyulur. Her cihaz için aynı güvenlik garantisi verilemez. Örnek senaryomuzda da belirttiğimiz gibi, düşük pil göstergesi ziyaretçide metal bulunduğu şeklinde yorumlanmaz, durum sorumluya bildirilir.
+
+Mert: Sınav için ipucu var mı Ece?
+
+Ece: Sınav ipucumuz şu: El tipi dedektörün temel işlevi metal algılamaktır; X ışınıyla görüntüleme, biyometrik tanıma veya kimyasal madde analizi yapmaz. Ayrıca Emniyet Genel Müdürlüğü'nün yüz ondördüncü temel sınavında cihazın vücuda dik tutularak kontrol edilmesi yanlış seçenek olarak verilmiştir; uygulamada modelin eğitim talimatı esas alınır.
+
+Mert: Ağzına sağlık Ece, harika bir özet oldu!

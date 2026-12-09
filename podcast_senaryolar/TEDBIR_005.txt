@@ -1,0 +1,19 @@
+Ece: Herkese merhabalaaar, ÖGG Kampüs podcastine hoş geldiniz Mert! Bugün güvenlik raporlarında gözlem ve nesnel durum bildirimini konuşacağız, hazır mısın?
+
+Mert: Hazırım Ece! Zaten bu rapor yazma işi sınavda da pratikte de çok kritik. Hemen özetleyeyim; gözlenen olay, başkasından duyulan bilgi ve kendi yaptığımız yorumu asla birbirine karıştırmayacağız, değil mi?
+
+Ece: Kesinlikle harika bir özet Mert! Bak şimdi, aradaki farkı anlamak için harika bir örnek verelim. Diyelim ki saat onyedi on gecede bekleme alanında bir sandalyenin devrildiğini görüyorsun ama çarpma anını görmedin. Bir ziyaretçi ise sandalyeye başka birinin çarptığını söylüyor.
+
+Mert: Aa, çok iyi! Burada hemen üç şeyi ayırt etmemiz lazım. Doğrudan gözlem kendi duyularımızla fark ettiğimiz olgudur, yani saat onyedi on gecede bekleme alanında bir sandalye devrilmişti. Aktarılan bilgi başkasından aldığımız bilgidir, yani bir ziyaretçi sandalyeye bir kişinin çarptığını söyledi. Yorum ise birisi sandalyeyi kesinlikle bilerek devirdi demek!
+
+Ece: Ağzına sağlık Mert, tam da bu! Nesnel bildirim tam olarak bu üçü arasındaki ayrımı yapmamızı sağlar ki alıcı neyin gerçekten doğrulandığını anlasın. Kayda saati, görev yerini, gördüğün durumu ve yaptığın işlemi mutlaka yazmalısın. Kesin olmayan bilgiyi kesinlik diliyle yazma, eğer saati tahmin ediyorsan yaklaşık olduğunu belirt. Yeni bilgi geldiğinde ise bunu zamanı ve kaynağıyla ekle ama ilk gözlemin hangi anda yapıldığını koru.
+
+Mert: Süper. Mesela koridorda su birikintisi gördük ve teknik birime bildirdik. Bir çalışan da bunun temizliğin ardından oluştuğunu söyledi. Biz kayda zeminde su birikintisi görüldü ve bir çalışan temizliğin ardından oluştuğunu belirtti diyeceğiz, bildirim saatini ve alıcı birimi de ekleyeceğiz! Peki yasal boyutu nedir Ece?
+
+Ece: Çok önemli bir yere geldin Mert. Altı bin altı yüz doksan sekiz sayılı kanunun madde dörde göre, kişisel verilerin amaçla bağlantılı, sınırlı ve ölçülü işlenmesi gerekiyor. Olay kaydına sadece görev amacı için gerekli kişisel bilgileri ekleyip yetkili kanalları kullanacağız. Ayrıca madde on ikide düzenlenen veri güvenliği kapsamında hukuka aykırı erişimi önlemeye yönelik kurumun gerekli tedbirlerine de harfiyen uyacağız!
+
+Mert: Bunu not aldım! Sınav için de bir ipucu verelim mi dinleyicilerimize?
+
+Ece: Verelim tabii ki. Sınavda soru nesnel ifade istiyorsa, hemen ölçülebilen veya doğrudan doğrulanabilen cümleyi arayacaksın. Niyet, suçluluk ve kişilik hakkında kesin kanaat bildiren ifadeler asla gözlem değildir!
+
+Mert: O zaman ders özetimizi de patlatalım: Gördüğünü olgu olarak yaz, duyduğunu kaynağıyla belirt, ölçülü kişisel bilgi kullan, belirsizliği belirt ve bildirim kaydını eksiksiz tamamla! Bir sonraki bölümde görüşmek üzere!

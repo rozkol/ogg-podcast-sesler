@@ -1,0 +1,5 @@
+*.rar
+*.zip
+podcast_sesler/
+tmp_parcalar/
+__pycache__/

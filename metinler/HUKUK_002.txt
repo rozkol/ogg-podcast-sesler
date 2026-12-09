@@ -1,0 +1,37 @@
+Özel Güvenlik İzni ve Hizmet Modelleri.
+
+Özel güvenlik izninin olağan ve istisnai yolları, hizmet modelleri ve sona erdirilmesi.
+
+İzin olmadan güvenlik hizmeti başlatılır mı?
+
+Bir fabrikanın yönetimi, tesiste özel güvenlik görevlisi çalıştırmayı planlıyor. Bir eğitim sertifikası olan kişiyi işe almak veya bir güvenlik şirketiyle sözleşme imzalamak tek başına yeterli değildir. Öncelikle tesisin 5188 sayılı Kanun kapsamında hangi şartlarla özel güvenlik hizmeti alabileceği belirlenmelidir. Burada hizmetin izni ile personelin çalışma izni birbirinden farklıdır.
+
+Üç hizmet modeli.
+
+5188 madde 3 ve Uygulama Yönetmeliği madde 7 çerçevesinde güvenlik ihtiyacı farklı modellerle karşılanabilir. Seçim, kişi veya kuruluşun ihtiyacı ve alınan izin doğrultusunda yapılır.
+
+Doğrudan istihdam: Kişi, özel güvenlik görevlisini kendisi istihdam eder.
+
+Özel güvenlik birimi: Kurum veya kuruluş kendi bünyesinde güvenlik birimi kurar.
+
+Özel güvenlik şirketi: Kurum veya kişi, yetkili bir şirketten güvenlik hizmeti satın alır.
+
+Önemli uyarı. Kendi güvenlik birimini kurmuş bir kuruluş, ihtiyaç halinde ayrıca bir özel güvenlik şirketinden hizmet alabilir (5188 madde 3). Bu imkan izin şartlarını ortadan kaldırmaz.
+
+Olağan izin süreci.
+
+Özel güvenlik izni için valiliğe başvurulur. Yönetmeliğin 8. maddesi başvuruda hizmetin konusu, yürütülme yöntemi, azami personel ihtiyacı ve gerekli teçhizata ilişkin bilgilerin belirtilmesini öngörür. Komisyon, koruma ihtiyacını ve gerekli tedbirleri değerlendirir. Kanunun 3. maddesindeki olağan usulde komisyon kararı üzerine vali izin verir.
+
+Geçici ve acil haller.
+
+Konser, toplantı, sahne gösterisi gibi etkinlikler veya değerli eşya nakli gibi geçici ya da acil durumlarda kanun özel bir istisna getirir: valilik komisyon kararı olmadan da özel güvenlik izni verebilir. İstisna, izin almadan hizmet sunulabileceği anlamına gelmez.
+
+5188 madde 3: Geçici durumlar dışındaki özel güvenlik uygulamasının sona erdirilmesi için en az bir ay önce başvuru yapılması, komisyon kararı ve valinin onayı gerekir.
+
+Örnek senaryo. Bir organizasyon firması kısa süreli konser için özel güvenlik hizmeti talep eder. Talebin geçici nitelikte olması nedeniyle kanuni istisna değerlendirilir. Firma, komisyon kararı aranmayabilse de valilik izninin gerekli olduğunu bilir.
+
+Sınav ipucu. İzin veren makamı soran sorularda üç kavramı karıştırma: özel güvenlik izni valilik; şirket faaliyet izni İçişleri Bakanlığı; görevlinin çalışma izni valilik (5188 madde 3, madde 5, madde 11).
+
+Akılda tutma notu. Normal: komisyon kararı + vali izni. Geçici veya acil: komisyon aranmayabilir, valilik izni aranır.
+
+Ders özeti. Özel güvenlik izni hizmetin hukuki temelidir. Hizmet doğrudan istihdam, kurum içi birim veya şirketten hizmet alımıyla yürütülebilir. Geçici istisnada da izin gereklidir.

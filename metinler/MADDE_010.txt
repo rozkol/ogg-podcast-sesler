@@ -1,0 +1,21 @@
+Kayıt, Teslim ve Kişisel Verilerin Korunması.
+
+Şüpheli madde olayında gözlem, bildirim ve teslimi izlenebilir biçimde kaydederken kişisel verileri koruma.
+
+Bir tesiste içeriği bilinmeyen bir paket görülüyor ve yetkili ekibe bildiriliyor. Bu sırada yanında bulunan bir kişi kendini iyi hissetmediğini söylüyor. Teslim kaydı hazırlanırken paketin gözlenen durumu ile kişinin sağlıkla ilgili beyanı farklı amaçlara hizmet eder. Hangi bilginin kimle ve ne amaçla paylaşılacağını işlemden önce düşün.
+
+5188 sayılı Kanun’un 9. maddesi zapt edilen eşyanın genel kolluğa teslim edilmesini öngörür. Kayıt, teslimin hangi eşya için ne zaman ve hangi birime yapıldığını izlemeyi sağlar. Maddenin ne olduğunu bilmiyorsan kayda içeriği bilinmeyen paket gibi gözlemlenebilir bir tarif yaz. Teslim saati olarak eşyanın fiilen devredildiği zamanı kaydet.
+
+İlk gözlem: Kapalı paketin yeri, dış görünümü ve fark edildiği saat.
+
+Bildirim: Yetkili birime verilen bilgi ve çağrı saati.
+
+Teslim: Eşyanın teslim anındaki durumu, teslim saati ve alan birim.
+
+6698 sayılı Kanun’un 4. maddesi kişisel verinin işleme amacıyla bağlantılı, sınırlı ve ölçülü olmasını gerektirir. Sağlık verileri 6. maddeye göre özel nitelikli kişisel veriler arasındadır. Görev sırasında gerekli sağlık bilgisi yetkili birime uygun kanaldan iletilir. İlgisiz tanı, kimlik ayrıntısı ve görüntüleri vardiya mesajlarına ekleme.
+
+Örnek senaryo. Görevli paketi 14.10’da fark ediyor, 14.12’de genel kolluğa bildiriyor. Eşya 14.28’de teslim alınıyor. Üç zamanı ayrı kaydediyor. Bir çalışan paketin daha önce taşındığını söylediyse bu bilgiyi çalışanın beyanı olarak geçiriyor. Sağlık ekibine ise yalnızca yardım için gerekli olan gözlem ve kişinin bu konudaki beyanını aktarıyor.
+
+Sınav ipucu. Bir teslim kaydının ayrıntılı olması, her kişisel bilginin eklenmesini gerektirmez. Ayrıntı, eşyanın ve işlemin ayırt edilebilmesi için tutulur. Soruda hangi bilginin gerekli olduğunu değerlendirirken kaydın kullanım amacına ve bilgiyi alacak birimin yetkisine bak.
+
+Ders özeti. Eşyayı somut tarif et, işlem saatlerini ayır ve teslimi kaydet. Kişisel veriyi gereken kapsamda, uygun kanaldan paylaş.

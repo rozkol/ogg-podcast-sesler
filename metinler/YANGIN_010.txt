@@ -1,0 +1,21 @@
+112 İhbarı ve İtfaiyeye Bilgi Aktarımı.
+
+Yangın ihbarında olay yerini tarif etme, gözlem ile tanık bilgisini ayırma ve gelen itfaiye ekibini bilgilendirme.
+
+Bir iş merkezinin kuzey kapısında görev yapıyorsun. Karşıdaki ek binanın ikinci katından duman yükseldiğini görüyorsun. Telefonda yalnızca “Kuzey kapısındayım” dersen ekip senin konumunu öğrenir. Peki dumanın hangi binadan geldiğini anlayabilir mi? İhbarda aradığın yer ile yardım gereken yeri ayrı tarif et.
+
+Güvenli bir konumdan 112’yi ara. Açık adresi ve olayın niteliğini kısa cümlelerle aktar. Birden fazla bina varsa blok, kat ve cephe bilgisi ekle. Tam adresi bilmiyorsan çevredeki ayırt edici bir noktayı tarif et. Adresi araştırmak ya da yangının nedenini bulmak için ihbarı geciktirme. Çağrı görevlisinin sorularını dinle ve görüşmeyi bitirebileceğin söylenene kadar hatta kal.
+
+Kendi gözlemin: Ek binanın ikinci katındaki pencereden duman çıktığını görüyorum.
+
+Tanığın anlatımı: Bir çalışan, arkadaşını en son ikinci kat koridorunda gördüğünü söylüyor.
+
+Henüz bilinmeyen: İçeride kaç kişi olduğunu doğrulayamadık.
+
+Örnek senaryo. İlk görüşmede toplanma yerinde bir çalışana ulaşılamadığını bildirdin. İtfaiye geldiğinde sayım sorumlusu çalışanın diğer toplanma alanında bulunduğunu doğruluyor. Ekibi karşılayan görevliye hem önceki bildirimi hem de yeni bilgiyi aktar. Böylece ekip hangi bilginin güncellendiğini anlar. Başka kişilerin içeride bulunup bulunmadığı henüz bilinmiyorsa binanın tamamen boşaldığını söyleme.
+
+Önemli uyarı. Ekip geldiğinde kullanılabilir girişin yerini ve bildiğin erişim engellerini belirt. Örneğin ana girişin önünde hareketsiz bir araç varsa bunu açıkça söyle. Bilgi toplamak veya ekibe yol göstermek amacıyla dumanlı alana dönme. Bina içindeki son gözlemin üzerinden süre geçtiyse gözlem saatini de paylaş.
+
+Sınav ipucu. Konuşabiliyorsan 112’yi sesli aramak sorulara anında yanıt vermeyi sağlar. Konuşamadığın durumda SMS ile ihbar ederken ilk mesaja olayın konumunu, ne olduğunu ve bildiğin önemli ayrıntıları birlikte yaz.
+
+Ders özeti. İlk ihbarda ekibin doğru yere ulaşmasını sağla. Gözlemini ve başkasından duyduğunu ayır. Ekip geldiğinde kişilerin durumu veya erişim koşulları değişmişse en güncel bilgiyi aktar.

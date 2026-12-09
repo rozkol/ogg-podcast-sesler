@@ -1,0 +1,13 @@
+Ece: Herkese merhaba ÖGG Dostları podcastine hoş geldiniz Mert, bugün acil durum tahliyeleri sonrasındaki en kritik konulardan birini işliyoruz toplanma, sayım ve kayıp kişi bildirimi.
+Mert: Harika Ece, yani binayı boşalttık bitti değil, değil mi? Hani on iki kişi vardiyada var, toplanma yerinde de on iki kişi sayıldı, bina tam boşaldı diyebilir miyiz hemen?
+Ece: Kesinlikle diyemeyiz Mert! Çünkü grupta vardiyada olmayan bir ziyaretçi olabilir, sayım yine on iki çıkabilir. Bu yüzden görevli, alandakilerin kim olduğunu ve kimlerin bulunmasının beklendiğini birlikte kontrol etmeli. Zaten İşyerlerinde Acil Durumlar Hakkında Yönetmeliğin madde on, fıkra ikincisi, tahliyeden sonra çalışanları belirlemek için sayım ve kontrollerin yapılmasını açıkça öngörüyor.
+Mert: Anladım, peki bu sayım nasıl yapılacak, sınavda ve sahada nelere dikkat edeceğiz?
+Ece: Planda belirlenen toplanma yerindeki sorumluya ulaşacağız. Çalışanları vardiya kaydıyla, ziyaretçi ve yüklenicileri giriş çıkış kayıtlarıyla eşleştireceğiz. Ama dikkat, birinin adının listede olması alarm anında tam nerede olduğunu göstermez. Eğer başka toplanma yerleri de kullanıldıysa, aynı kişi iki kez sayılmayacak şekilde sonuçları birleştirmeliyiz.
+Mert: Kayıt durumları için nasıl bir kodlama veya sınıflandırma kullanıyoruz Ece?
+Ece: Üç ana durum var Mert. Bir, kişi toplanma yerinde görüldü, hangi noktada ve ne zaman doğrulandığı kaydedilir. İki, adı listede ama kendisine ulaşılamadı, konumu henüz doğrulanamamıştır. Üç, bir tanık kişiyi binada gördü, tanığın bildirdiği son yer ve saat yazılır.
+Mert: Bir örnek versene Ece, kafamıza iyice yatsın.
+Ece: Tabii ki. Sayımda bakım teknisyenine ulaşılamıyor diyelim. Bir çalışan onu saat on dört on geçe ikinci kattaki atölye önünde gördüğünü söylüyor. Görevli bu bilgiyi hemen müdahale ekibine iletiyor. Sonra teknisyen ikinci toplanma yerinde görülürse, görevli yeni konumu ve doğrulama saatini hemen aynı ekibe bildiriyor.
+Mert: Çok net. Peki sınavda veya görevde en çok hata yapılan yer neresi?
+Ece: İşte en önemli uyarı burası Mert! Sayım farkını araştırmak için binaya kendiliğinden asla geri girme. İçeride birinin kalmış olabileceğini öğrendiğinde sayımın tamamlanmasını beklemeden acil durum planındaki bildirim yolunu kullan. Ve asla son görülen yeri kişinin kesin konumu gibi aktarma, yoksa ekipleri yanlış noktaya yönlendirirsin.
+Mert: Harika özetledin Ece. Toparlarsak; toplanma yerinde kişileri kayıtlarla eşleştiriyoruz, ulaşılamayan kişinin son görülme bilgisini ve kaynağını bildiriyoruz, kişi bulunduğunda hem kaydı hem ekibi güncelliyoruz. Ağzına sağlık!
+Ece: Rica ederim Mert, bir sonraki bölümde görüşmek üzere hoşça kalın.

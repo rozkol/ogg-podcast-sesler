@@ -1,0 +1,23 @@
+Güvenlik Tedbirlerine Giriş.
+
+Önleme, gözlem ve bildirimin özel güvenlikteki yeri ile görev sınırları.
+
+Bir sorun büyümeden önce ne yapabilirsin?
+
+Bir tesiste çıkış kapısının önünde bırakılmış koliler görüyorsun. Henüz kaza yaşanmasa da geçiş zorlaşmış durumda. Yer, zaman ve ne gördüğün belliyse durumu görevli birime doğru aktarmak kolaylaşır. Güvenlik tedbirlerinin önleyici yönü, böyle bir tehlikeyi erken fark etmeyi ve uygun adımı atmayı içerir.
+
+Bu derste güvenlik tedbiri, görev alanında bir tehlikeyi önlemek veya olumsuz etkisini azaltmak için alınan önlem anlamında kullanılır. Gözlem, belirtiyi fark etmeyi sağlar. Bildirim, bilginin işlem yapmaya yetkili kişiye ulaşmasını sağlar. Kayıt ise daha sonra ne olduğunun anlaşılmasına yardım eder. Örneğin belirtilen saatte çıkışın kısmen daraldığını yazmak, kayda sorunun ne zaman ve nerede görüldüğünü ekler.
+
+5188 madde 1’e göre özel güvenlik, kamu güvenliğini tamamlayan bir hizmettir. M.7’de verilen yetkiler, madde 9’daki genel kurala göre görev alanı ve görev süresi içinde kullanılır. Kurumun görev talimatı uygulanacak işi açıklar. Kanuni yetkinin dayanağı ilgili mevzuattır.
+
+Nokta hizmeti: Belirlenmiş bir görev yerinde gözlem ve görev sürekliliği.
+
+Devriye hizmeti: Atanmış alanda dolaşarak gözlem yapma ve tespitleri bildirme.
+
+Giriş kontrolü: Girişte geçerli kuralları ve kanuni kontrol usullerini uygulama.
+
+Örnek senaryo. Çıkışı daraltan kolileri gördüğünde tespiti yer ve zaman bilgisiyle yetkili birime ilet. Sonraki vardiyanın da konuyu bilmesi gerekiyorsa kayıt usulüne göre açık kalan durumu aktar. Genel güvenlik veya kamu düzeni bozulmuşsa Yönetmelik madde 13’teki derhal genel kolluğa bildirim yükümlülüğünü dikkate al.
+
+Sınav ipucu. Soruda hareketli görev devriyeyi, belirli bir yerde sürdürülen görev nokta hizmetini, kişinin veya eşyanın girişindeki işlem ise giriş kontrolünü düşündürür. Aynı görev yerinde nokta hizmetiyle giriş kontrolü birlikte yürütülebilir.
+
+Ders özeti. Tehlikeyi gözlemle, görevin ve yetkin dâhilinde değerlendir, yetkili birime zamanında bildir ve ilgili kaydı tut.

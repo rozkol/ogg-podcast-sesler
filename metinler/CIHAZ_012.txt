@@ -1,0 +1,41 @@
+Patlayıcı ve Uyuşturucu Madde Algılama Cihazları.
+
+Patlayıcı ve uyuşturucu madde tespit araçlarının temel amaçları, uyarıların anlamı ve güvenli bildirim.
+
+Tespit cihazının görevi nedir?
+
+Bir ulaşım tesisinde veya kontrollü giriş noktasında, farklı güvenlik araçları kullanılır. Bazıları eşyanın görüntüsünü oluşturur; bazıları belirli tehlikeli maddeler hakkında uyarı üretir. Amaç, eğitimli personelin ve yetkili uzmanların değerlendirmesine yardımcı olmaktır. Cihazın verdiği sonuç bir kişinin suç işlediğini kendiliğinden kanıtlamaz.
+
+Madde algılama cihazı, tasarlandığı madde gruplarına ilişkin belirtileri değerlendiren ve kullanıcıya sonuç veya uyarı sunan teknik araçtır.
+
+Temel cihaz türleri.
+
+EDS (Explosive Detection System): Patlayıcı madde tespitine yönelik sistem.
+
+ETD (Explosive Trace Detection): Patlayıcı maddelere ilişkin izleri değerlendiren cihaz.
+
+Uyuşturucu madde iz dedektörü: Tasarlanan madde gruplarına ilişkin izleri algılamaya yardımcı olur.
+
+iks rey bagaj kontrol cihazı: Eşya içeriğinin görüntüsünü oluşturur; her görüntü kimyasal teşhis değildir.
+
+Sınav ipucu. EDS patlayıcı tespit sistemi, ETD patlayıcı iz tespit cihazıdır. Metal dedektörü ise metali algılar; tek başına maddenin patlayıcı veya uyuşturucu olduğunu belirleyemez.
+
+Cihazların yetenekleri modele ve kullanım amacına göre değişir. Bazı cihazlar birden fazla madde grubunu değerlendirebilir. Bir cihazın tüm tehlikeli maddeleri kesin olarak tanıdığı varsayılmamalıdır. Cihazın sonucu eğitimli personel tarafından, ilgili prosedür ve yetkiler çerçevesinde ele alınır. Bu konu cihazların çalışma ayarlarını değil, mesleki kavramların doğru ayrımını öğretir.
+
+Şüpheli durumda güvenli davranış.
+
+Önemli uyarı. Şüpheli paketi veya bilinmeyen maddeyi açma, taşıma, koklama, tatma ya da elle inceleme. Kendi başına deney yapma. İnsanların tehlikeli alana yaklaşmasını önlemeye çalışırken kendi güvenliğini de gözet.
+
+Güvenli bir noktaya geç; görev planına uygun biçimde çevredeki kişilerin güvenliğini destekle.
+
+Amirine ve gerektiğinde 112 üzerinden yetkili acil birimlere durumu bildir.
+
+Yetkili ekiplerin yönlendirmelerini izle; uyarı ve gözlemleri güvenli biçimde kaydet.
+
+Örnek senaryo. Bir görevli kontrol sırasında tehlikeli madde şüphesi oluşturan bir uyarı fark eder. Görevli kişiyi suçlu ilan etmek veya maddeyi kendi başına tanımlamak yerine güvenli yaklaşımı benimser, sorumlulara bilgi verir ve uzman değerlendirmesini bekler.
+
+Önemli uyarı. Alarm bir inceleme ihtiyacının göstergesi olabilir. Kesin madde teşhisi, adli değerlendirme ve uzman müdahalesi güvenlik görevlisinin cihaz uyarısını yorumlamasından ayrı süreçlerdir.
+
+Akılda tutma notu. Algıla, güvenliği koru, bildir; teşhisi uzmana bırak.
+
+Ders özeti. EDS ve ETD farklı amaçlara sahip tespit araçlarıdır. Uyuşturucu iz dedektörleri de belirli madde gruplarını değerlendirebilir. Cihaz uyarısı kesin hüküm değildir; doğru tepki, güvenlik ve yetkili ekiplerle koordinasyondur.

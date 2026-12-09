@@ -1,0 +1,25 @@
+Kişi Koruma Genel Tekrarı.
+
+Bir etkinlik örneğinde görev sınırını, yardım teklifini, bildirimi ve vardiya devrini birlikte değerlendir.
+
+Bir konferansın açılışında salon değişiyor. Bir ziyaretçi yeni salonu bulamadığını söylüyor. Yanındaki kişi ise oturumun iptal edildiğini duymuş. Görevli önce organizasyon sorumlusundan güncel programı öğrenir. Böylece ziyaretçiye doğrulanmış bir yanıt verebilir. Ardından nasıl bir yönlendirme istediğini ziyaretçinin kendisine sorar. Yazılı tarif yeterliyse fiziksel refakate başlamaz.
+
+Durum değiştiğinde önceliği yeniden belirle.
+
+Görev sürerken fuayede bir kişi yere yığılıyor. Artık öncelik programla ilgili soruları yanıtlamak yerine acil sağlık yardımını başlatmaktır. Çevrenin güvenliğini gözeterek 112’yi ara. Binanın açık adresini, kişinin bulunduğu katı ve gözlediğin durumu belirt. Çağrı görevlisinin sorularını yanıtla ve yönlendirmelerini izle. Olayın nedenini bilmiyorsan bunu açıkça söyle.
+
+Salon değişikliği: Organizasyon sorumlusuna danış., Yeni salon adını teyit et.
+
+Refakat talebi: İstenen yardımın biçimini sor., Ziyaretçinin tercih ettiği desteği doğrula.
+
+Acil sağlık çağrısı: 112’ye konumu ve durumu bildir., Sağlık ekibine son değişikliği aktar.
+
+Vardiya değişimi: Bekleyen işi devret., Devralan görevlinin takip edeceği adımı açıklamasını iste.
+
+Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’in 13. maddesi, görev alanında genel güvenliğin ve kamu düzeninin bozulduğu hâllerde genel kolluğa derhal bildirim öngörür. Böyle bir durumda kurum içi raporun tamamlanmasını bekleme. Olay kaydında kişisel bilgileri kullanırken 6698 sayılı Kanun’un 4. maddesindeki amaçla bağlantılı, sınırlı ve ölçülü olma ilkesini gözet.
+
+Örnek senaryo. Vardiya sonunda basılı program düzeltilmiş, ancak dijital duyurunun değiştiğine ilişkin teyit gelmemiştir. Görevli iki sonucu ayrı yazar. Devralan ekip, dijital duyuruyu kontrol edeceğini bildirir. Bu ayrım sayesinde bir sonraki görevli hem tamamlanan işlemi hem de sorumluluğunu üstlendiği işi bilir.
+
+Sınav ipucu. Soru kökünde önce neyin kesin olarak bilindiğini bul. Bir mesajın iletilmesi, talebin kabul edilmesi ve işlemin tamamlanması farklı aşamalardır. Seçeneğin hangi aşama için kanıt sunduğuna bak.
+
+Ders özeti. Talebi dinle, görev sınırını gözet, doğru muhataba ulaş ve sonucun nasıl doğrulandığını kaydet. Devirde belirsiz kalan bilgiyi ve açık işi görünür kıl.

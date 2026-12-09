@@ -1,0 +1,49 @@
+Kamera Çeşitleri ve Kayıt Sistemleri.
+
+Sabit, hareketli, IR ve termal kameralar; analog/IP ile DVR/NVR ayrımı ve kayıt sorumluluğu.
+
+Kamera seçimi neden önemlidir?
+
+Bir güvenlik merkezinde farklı görünümlerde kameralar bulunabilir. Bazıları belirli bir yönü izler, bazıları operatörün kontrolüyle hareket eder. Kameranın şekli, görüntü üretme yöntemi ve kayıt sistemi birbirinden farklı sınıflandırmalardır. Bu ayrımları bilmek, cihazın işlevini doğru anlamanı sağlar.
+
+Gövde ve hareket özellikleri.
+
+Bullet (silindir): Genellikle belirli bir yönü izleyen, uzatılmış gövdeli kamera.
+
+Dome (kubbe): Kubbe biçimli muhafaza; sabit veya hareketli modelleri vardır.
+
+PTZ: Yatay dönme (pan), dikey eğilme (tilt) ve yakınlaştırma (zoom) yapabilen kamera.
+
+Box (kutu): Kutu biçimli gövde; bazı modellerde değiştirilebilir lens.
+
+Sınav ipucu. Dome gövde biçimidir, PTZ hareket özelliğidir. Kubbe biçiminde bir PTZ kamera bulunabilir. Sabit kamera da modele göre yakınlaştırma özelliğine sahip olabilir.
+
+Gündüz, gece ve termal görüntü.
+
+IR aydınlatmalı gece görüş kamerası, uygun koşullarda yansıyan yakın kızılötesi ışığı kullanır. Termal kamera ise nesnelerin yaydığı ısı kaynaklı kızılötesi ışınımı algılar. Termal görüntü renkleri çoğu zaman temsili bir palettir; görüntüden tek başına kişinin kimliği veya kesin vücut sıcaklığı belirlenemez.
+
+Analog ve IP kayıt sistemleri.
+
+DVR (Digital Video Recorder): Analog kameradan gelen sinyali işleyip dijital olarak kaydeder.
+
+NVR (Network Video Recorder): IP kameradan ağ üzerinden gelen dijital video akışını kaydeder.
+
+IP kamera, görüntüyü dijital veri olarak ağ üzerinden iletir. Analog kamera ise geleneksel sistemde görüntü sinyalini analog biçimde gönderir. Karma (hibrit) kayıt cihazları iki türü de destekleyebilir. Monitör görüntüyü gösterir; DVR ve NVR kayıt işlevi görür. Bazı IP kameralar kendi depolama birimine de kayıt yapabilir.
+
+Görüntü kalitesi ve kayıt.
+
+Çözünürlük görüntü ayrıntısını, kare hızı hareketin ne kadar akıcı göründüğünü etkiler.
+
+Kayıt süresi; depolama kapasitesi, görüntü ayarları, kamera sayısı ve kayıt yöntemine bağlıdır.
+
+Saat bilgisinin doğruluğu ve kayıt durumunun takibi yetkili olay incelemesini kolaylaştırır.
+
+Örnek senaryo. İzleme ekranı çalışıyor fakat geçmiş görüntü açılamıyor. Canlı görüntü bulunması kayıt yapıldığını garanti etmez. Görevli durumu not eder, yetkili sorumluya bildirir ve kayıtları kendi başına değiştirmez.
+
+6698 sayılı Kanun madde 4 ve madde 12 uyarınca kişisel veri niteliğindeki kayıtlar amaçla sınırlı, gerekli süre boyunca ve güvenli biçimde işlenmelidir.
+
+Önemli uyarı. Görüntüleri kişisel telefonla çekme veya yetkisiz paylaşma. Cihazın ayarlarını ve kayıtları yalnızca yetkili prosedür kapsamında yönet.
+
+Akılda tutma notu. Gövde: dome veya bullet. Hareket: PTZ. Kayıt: DVR veya NVR.
+
+Ders özeti. Kamera türünü, görüntü iletimini ve kayıt cihazını ayrı değerlendir. IR gece görüş ile termal görüntüleme aynı değildir; kayıt sistemini ve mahremiyeti gözet.

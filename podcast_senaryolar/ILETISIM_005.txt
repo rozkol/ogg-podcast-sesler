@@ -1,0 +1,21 @@
+Ece: Herkese merhabası, ÖGG Eğitim Podcast serimizin yeni bölümüne hoş geldiniz Mert. Bugün iletişim engellerini ve yanlış anlamaları nasıl gidereceğimizi konuşacağız. Hazır mısın?
+
+Mert: Hazırım Ece! Telsiz sesleri, gürültülü ortamlar derken sahada sürekli bir iletişim kazası riski var zaten. Nedir bu engeller peki?
+
+Ece: İletişim engeli, mesajın iletilmesini veya amaçlandığı biçimde anlaşılmasını zorlaştıran durumdur Mert. Bunlar fiziksel, teknik ve anlamsal olabilir. Mesela yüksek anons sesi fiziksel, telsiz bağlantısının kesilmesi teknik, anlamı bilinmeyen bir kısaltma ise anlamsal bir engeldir. Dinlemeden sonucu varsaymak da mesajın anlamını bozar.
+
+Mert: Anladım. Peki telsizden "kuzey servis kapısında bekleyin" denirken ses kesilse ve ben sadece "servis kapısı" kısmını duysam ne yapacağım? Aynı eksik bilgiyle mi hareket edeceğim?
+
+Ece: Kesinlikle hayır Mert! Tekrar etmeden önce mutlaka engeli bulmalısın. Eksik bölümü yeniden istemelisin. Gerekiyorsa kurumun yetkili alternatif kanalını kullanmalısın. Ortam gürültüsü varsa daha sakin bir nokta seçmeli veya okunabilir yönlendirme kullanmalısın. Belirsiz kurum kısaltmalarını ise açık ve ortak kullanılan adla değiştirmelisin.
+
+Mert: Sınav için çok kritik bir yer burası galiba, değil mi Ece?
+
+Ece: Evet Mert, tam bir sınav ipucu veriyorum dinle: Soru hangi engelin oluştuğunu soruyorsa, mesajı kimin yanlış söylediğine değil, bilginin nerede ve nasıl bozulduğuna bakacaksın. Engel fiziksel, teknik veya anlamsal olabilir.
+
+Mert: Peki bu yanlış anlama durumunu nasıl çözeceğiz? Örnek senaryo var mı?
+
+Ece: Var tabii. Yüksek anons sırasında bir ziyaretçi "doğu girişi" ifadesini "doğru giriş" olarak duyabiliyor. Görevli hemen doğu girişinin avluya bakan kapı olduğunu söylüyor, yön levhasını gösteriyor ve ziyaretçinin gideceği noktayı teyit ediyor. İşte burada teyit döngüsü devreye giriyor. Gönderici kritik bilgiyi verir, alıcı anladığı bilgiyi geri aktarır, gönderici de doğrular veya düzeltir. Düzeltmeden sonra alıcı kritik bilgiyi yeniden teyit eder.
+
+Mert: Yani sadece "tamam" demek yetmiyor, değil mi? Hangi yer veya saati anladığını kendi sözleriyle iletmesini istemeliyiz.
+
+Ece: Ağzına sağlık Mert. Bu doğrulamayı, sonraki ekip aynı bilgiyle güvenli biçimde hareket edebilene kadar sürdürmeliyiz. Toparlamak gerekirse; önce engeli belirle, mesajı açıklaştır veya kanalı değiştir, kritik ayrıntıyı alıcının geri aktarımı ve göndericinin doğrulamasıyla kontrol et. Bir sonraki bölümde görüşmek üzere!

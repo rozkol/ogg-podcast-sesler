@@ -1,0 +1,25 @@
+Gözlem ve Nesnel Durum Bildirimi.
+
+Gözlenen olgu, başkasından alınan bilgi ve yorumun ayırt edilmesi; ölçülü olay kaydı.
+
+Kayda hangi cümleyi yazarsın?
+
+Saat 17.10’da bekleme alanındaki bir sandalyenin devrildiğini görüyorsun. Bir ziyaretçi, sandalyeye başka birinin çarptığını söylüyor. Sen çarpma anını görmedin. İki bilgi de kayda girebilir. İlk cümle doğrudan gözlemini, ikinci cümle ziyaretçinin anlattığını göstermelidir.
+
+Doğrudan gözlem, kişinin kendi duyularıyla fark ettiği olgudur. Aktarılan bilgi, başka birinden alınan ve kaynağı belirtilen bilgidir. Yorum ise olgulara yüklenen anlamdır. Nesnel bildirim, bu üçü arasında ayrım yaparak alıcının neyin doğrulandığını anlamasını sağlar.
+
+Gözlem: 17.10’da bekleme alanındaki bir sandalye devrilmişti.
+
+Aktarılan bilgi: Bir ziyaretçi, sandalyeye bir kişinin çarptığını söyledi.
+
+Yorum: Birisi sandalyeyi kesinlikle bilerek devirdi.
+
+Kayıtta saati, görev yerini, gördüğün durumu ve yaptığın işlemi belirt. Kesin olmayan bilgiyi kesinlik diliyle yazma. Örneğin saati tahmin ediyorsan ‘yaklaşık’ olduğunu belirt. Sonradan yeni bilgi geldiğinde, yeni bilgiyi zaman ve kaynağıyla ekle. İlk gözlemin hangi anda yapıldığını koru.
+
+Örnek senaryo. Görevli, koridorda su birikintisini görür ve teknik birime bildirir. Bir çalışan bunun temizliğin ardından oluştuğunu söyler. Görevli ‘zeminde su birikintisi görüldü’ ve ‘bir çalışan, temizliğin ardından oluştuğunu belirtti’ bilgilerini ayrı yazar. Bildirim saatini ve alıcı birimi de ekler.
+
+6698 madde 4, kişisel verilerin amaçla bağlantılı, sınırlı ve ölçülü işlenmesini gerektirir. Olay kaydına görev amacı için gerekli kişisel bilgileri ekle ve yetkili kanalları kullan. M.12’de düzenlenen veri güvenliği kapsamında hukuka aykırı erişimi önlemeye ilişkin kurumun gerekli tedbirlerine uy.
+
+Sınav ipucu. Soru ‘nesnel ifade’ istiyorsa ölçülebilen veya doğrudan doğrulanabilen cümleyi ara. Niyet, suçluluk ve kişilik hakkında kesin kanaat bildiren ifadeler genellikle gözlem değildir.
+
+Ders özeti. Gördüğünü olgu olarak, duyduğunu kaynağıyla yaz. Ölçülü kişisel bilgi kullan, belirsizliği belirt ve bildirim kaydını tamamla.

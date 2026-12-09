@@ -1,0 +1,23 @@
+Fırtına ve Diğer Meteorolojik Uyarılar.
+
+Meteorolojik uyarıyı okuyarak vardiya hazırlığını, güvenli yönlendirmeyi ve durum bildirimini planlama.
+
+Bir etkinliğin girişinde görev yapıyorsun. Vardiya grubuna turuncu renkli bir haritanın ekran görüntüsü geliyor. İl adı okunuyor ama uyarının tarihi ve beklenen hava olayı görünmüyor. Ziyaretçileri nereye yönlendireceğine karar vermeden önce Meteoroloji Genel Müdürlüğünün güncel bültenini aç. Aynı renk kuvvetli rüzgâr için de yoğun yağış için de kullanılabilir.
+
+Yeşil: Tehlike yok.
+
+Sarı: Az tehlikeli.
+
+Turuncu: Tehlikeli.
+
+Kırmızı: Çok tehlikeli.
+
+Önemli uyarı. Bültende beklenen hava olayını, etkilenecek yerleri, başlangıç ve bitiş zamanını, olası etkileri birlikte oku. Son güncellemeyi kontrol et. Uyarı, olayın nerede ve ne zaman beklendiğini bildirir. Görev yerindeki bir tabelanın gerçekten gevşediği bilgisi ise sahadan gelen ayrı bir gözlemdir. İkisini vardiya ekibine ayrı cümlelerle aktar.
+
+Fırtına başlamadan önce açık alandaki kuyrukları, seyyar panoları ve geçici stantları değerlendir. Sorumlu birime hangi eşyanın nerede bulunduğunu bildir ki rüzgâr kuvvetlenmeden önlem alınabilsin. Kuvvetli rüzgâr sırasında gevşeyen parçayı tutmak için dışarı çıkma. İnsanları ağaçlardan, duvar diplerinden ve savrulabilecek malzemeden uzak, korunaklı bir iç alana yönlendir.
+
+Örnek senaryo. Konser girişinde rüzgâr bir tanıtım panosunu sallıyor. Görevli, ziyaretçilerin panonun yanından geçmesini önlüyor ve tesis planındaki güvenli kapalı bekleme alanını gösteriyor. Merkeze bildiriminde kapının adını, panonun yerini ve yönlendirmenin hangi girişten sürdüğünü söylüyor. Vardiya değişirken risk giderilmediyse yeni görevliye kapalı tutulan geçişi yerinde tarif ediyor.
+
+Sınav ipucu. Kuvvetli yağış uyarısında alçak geçitleri, buzlanma uyarısında yaya girişlerindeki kayma tehlikesini düşün. Bültenin bitiş saati geçse bile sahadaki hasar sürebilir. Örneğin gevşek panonun bulunduğu geçidi yeniden açmadan önce tehlikenin giderildiğini sorumlu birimle doğrula.
+
+Ders özeti. Önce güncel uyarının türünü, yerini ve zamanını oku. Ardından tesiste kimlerin hangi tehlikeye açık olduğunu belirle ve alınan önlemi sonraki vardiyaya aktar.

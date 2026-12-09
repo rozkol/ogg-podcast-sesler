@@ -1,0 +1,21 @@
+Olay Sonrası Bildirim ve Kayıt.
+
+Olay sonrasında yetkili birime bildirim, somut kayıt ve sonradan gelen bilginin aktarılması.
+
+Bir tesisin girişinde güvenliği etkileyen bir olay yaşanıyor. Ekip geldiğinde görevli, kendisinin gördüğü kısmı ve bir çalışanın daha önce duyduğunu söylediği sesi anlatıyor. Bu iki bilgi aynı kaynaktan gelmez. Görevli önce gördüğü durumu açıkça tarif eder, ardından çalışanın anlatımını kaynağıyla aktarır. Olayın nedenini bilmiyorsa bunu belirtir.
+
+5188 sayılı Kanun’un 9. maddesi, zor kullanma ve yakalama yetkilerinin kullanılmasını gerektiren olayların en hızlı araçla yetkili genel kolluğa bildirilmesini öngörür. Yakalanan kişi ve zapt edilen eşya genel kolluğa teslim edilir. Aynı Kanun’un 7/j bendi olay yeri ve delillerin korunmasına ilişkindir. Ayrıntılı tutanağın tamamlanmasını beklemek gerekli ilk bildirimi geciktirmemelidir.
+
+İlk gözlem: Saat 18.10’da kuzey girişinin önünde kırık cam gördüm.
+
+Bildirim: Saat 18.11’de olayın yerini ilgili birime bildirdim.
+
+Güncelleme: Saat 18.15’te ekip için doğu girişinin kullanılabildiği doğrulandı.
+
+Örnek senaryo. İlk çağrıda kullanılması belirtilen kapı sonradan kapanıyor. Görevli ilk bildirimi alan birime aynı olayı referans vererek yeni girişin yerini söylüyor. Çevredekileri alternatif yaya yoluna yönlendirdiğini de aktarıyor. Müdahale sırasında olay yerindeki bir eşyanın konumu değişmişse bilinen değişikliği ve nedenini kaydedip gelen ekibe bildiriyor.
+
+Önemli uyarı. Yaralı veya süren acil tehlike varsa güvenli konumdan 112’ye haber ver ve çağrı görevlisinin yönlendirmesini izle. Ardından yazılı kayıtta gözlem, bildirim ve varsa fiilî teslim saatlerini kendi adlarıyla göster. İlk kaydın ardından edinilen bilgi, hangi bölümün güncellendiğini gösterecek biçimde eklenir. Bu yöntem vardiya devrinde açık kalan işlerin izlenmesini kolaylaştırır.
+
+Sınav ipucu. Soru olayın saatini soruyorsa gözlem saatini otomatik olarak olayın başlangıcı sayma. Hangi anın doğrulandığını ve hangi işlemin sorulduğunu belirle.
+
+Ders özeti. Gerekli bildirimi geciktirme. Somut gözlemi, alınan önlemi ve güncel bilgiyi kaynağı ve saatiyle aktar.

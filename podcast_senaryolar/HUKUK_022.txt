@@ -1,0 +1,23 @@
+Ece: Herkese merhaba ÖGG Podcast'e hoş geldiniz Mert, bugün seninle çok kritik bir konuyu, Kişisel Verilerin Korunması ve Gizliliğini konuşacağız. Hazır mısın?
+
+Mert: Merhaba Ece, hazırım! Özellikle kameralar ve ziyaretçi kayıtları söz konusu olduğunda kafamız çok karışabiliyor. Mesela vardiyada bir ziyaretçi koridordaki kamera kaydını telefonuna isterse ne yapacağız?
+
+Ece: İşte en büyük tuzak orada! Unutma Mert, kaydı ekranda açmak, dışa aktarmak ve birine iletmek ayrı ayrı veri işlemleridir. Görüntüyü izlemek de veri işlemedir. Hatta o görüntüde başka ziyaretçiler de olabilir. Peki, kişisel veri nedir biliyor musun?
+
+Mert: Altı bin altı yüz doksan sekiz sayılı Kanun madde üçe göre, belirli veya belirlenebilir gerçek kişiyle ilgili her bilgi kişisel veridir diyebilir miyiz?
+
+Ece: Kesinlikle! Tanınabildiğin bir kamera görüntüsü, ziyaretçi adı ve giriş saati bu kapsama girer. Kaydı saklamak ve paylaşmak da veri işlemedir.
+
+Mert: Peki hukuki dayanak ve aydınlatma kısmı nasıl işliyor?
+
+Ece: Dört numaralı maddeye göre veriler hukuka uygun, dürüst, belirli ve meşru amaçla işlenmeli, ölçülü olmalı ve gerektiğinde güncel tutulmalıdır. Beşinci maddedeki koşullardan biri varsa açık rıza aranmaz; örneğin veri sorumlusunun meşru menfaati için zorunluluk varsa, ki bu kişinin temel haklarına zarar vermemeli. Madde on gereği de veri toplanırken kim tarafından, hangi amaçla toplandığı ve aktarım hakları hakkında bilgi verilir.
+
+Mert: Burada hemen bir Sınav ipucu vereyim o zaman dinleyicilerimize: Aydınlatma, kişiye bilgi verme yükümlülüğüdür. Açık rıza ise kanundaki işleme şartlarından sadece biridir. Kamera uyarı levhası da aydınlatmanın bir parçasıdır!
+
+Ece: Harika özetledin Mert. Peki izleme, saklama ve aktarımda ne yapacağız? İzlemede kuralımız: Yalnızca görev kapsamındaki görüntülere yetkili hesapla eriş. Saklamada kurumun belirlediği süreye uy. Aktarımda ise talebin yetkisini kurumun kayıtlı süreci üzerinden doğrulat.
+
+Mert: En önemli uyarıyı da ben patlatayım bari! Madde on iki kapsamında hukuka aykırı erişimi önlemek için tedbir alınır. Görevli asla kendi telefonuyla ekran görüntüsü çekmez ve kişisel mesajlaşma hesabından kayıt göndermez! Yetkisiz paylaşım şüphesini hemen kurumun yetkili birimine bildiririz.
+
+Ece: Ağzına sağlık Mert. Örnek senaryomuzda ziyaretçi kendi görüntüsünü isterse talebi doğrudan veri sorumlusunun başvuru kanalına yönlendiriyoruz. Kişi madde on bir kapsamında bilgi talep edebilir, üçüncü kişilerin haklarını ise veri sorumlusu inceler. 
+
+Mert: Dersin özeti şu o halde: Amacı ve dayanağı belirlenmiş kayıtları yetkin kapsamında işle, saklama kurallarına uy, paylaşım taleplerini kurumun yetkili kanalına yönlendir! Bir sonraki bölümde görüşmek üzere!

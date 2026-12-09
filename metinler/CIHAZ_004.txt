@@ -1,0 +1,55 @@
+iks rey Cihazları.
+
+iks rey eşya tarayıcısının görüntü oluşturma ilkesi, yaygın renk kodları ve radyasyon güvenliği.
+
+iks rey neyi gösterir?
+
+Giriş noktasında bir çantanın içeriği dışarıdan görülmeyebilir. Eşya için tasarlanmış iks rey cihazı, çanta veya paketin içeriğine ilişkin görüntü sağlayarak güvenlik görevlisinin değerlendirmesini destekler. Amaç bir nesneyi imha etmek değil, görüntü bilgisinden yararlanmaktır.
+
+iks rey eşya kontrol cihazı, X ışınlarını kullanarak kapalı eşyanın içeriğine ilişkin görüntü üreten güvenlik sistemidir.
+
+Temel çalışma ilkesi.
+
+X-ışını tüpünün ürettiği iyonlaştırıcı ışınlar, eşya içindeki malzemelerden farklı ölçülerde geçer. Algılayıcılardan gelen sinyaller bilgisayarda işlenir ve monitörde görüntüye dönüştürülür. Sıradan paket ve bagaj kontrol cihazında radyoaktif izotop yerine X-ışını tüpü bulunur.
+
+Koruyucu kabin ve tünel: Işınlama bölümünü dış ortamdan ayırmaya yardımcı olur.
+
+Taşıma bandı: Eşyayı cihaz boyunca taşır.
+
+Algılama ve görüntü işleme sistemi: Görüntü bilgisi üretir.
+
+Monitör ve kontrol paneli: Eğitimli operatörün görüntüleri incelemesini sağlar.
+
+Renkler nasıl yorumlanır?
+
+Bazı çift enerjili cihazlarda yapay renkler, malzeme sınıflarını ayırmaya yardımcı olur. Yaygın örnek renk düzeni aşağıdadır. Renkler eşyanın gerçek rengini göstermez; model ve görüntüleme moduna göre değişebilir.
+
+Turuncu: Organik malzemeler.
+
+Mavi: İnorganik malzemeler (örneğin metal).
+
+Yeşil: Karışık veya ara sınıf malzemeler.
+
+Önemli uyarı. Renk, tek başına bir maddenin kesin kimyasal kimliğini veya tehlikeli olduğunu kanıtlamaz. Görüntüyü yalnızca eğitim ve kurum prosedürü doğrultusunda değerlendir.
+
+Radyasyon ve çalışma güvenliği.
+
+Cihaz yalnızca eğitimli ve yetkilendirilmiş personel tarafından kullanılmalıdır.
+
+Eşya tarayıcısında insan veya hayvan taranmaz. Hareketli banda oturulmaz, tünele el uzatılmaz.
+
+Koruyucu perdeler, ikazlar ve güvenlik düzenekleri hasarlıysa güvenli çalışma prosedürünü uygula; sorumluya bildir.
+
+Cihaz çalışırken bakım veya iç kontrol yapılmaz; teknik işlemler yetkili personele bırakılır. Acil durdurma düğmesinin yerini ve güvenli durdurma prosedürünü eğitimde öğren.
+
+5188 sayılı Kanun madde 7/a, korunan alana girmek isteyenlerin eşyalarını iks rey veya benzeri güvenlik sistemlerinden geçirme yetkisini düzenler. Radyasyon güvenliği ve yetkilendirme alanında Nükleer Düzenleme Kurumu (NDK) görevlidir.
+
+Önemli uyarı. Dozimetre, kişinin maruz kaldığı radyasyon dozunun izlenmesinde kullanılan ölçüm aracıdır; kullanılması gerekip gerekmediği yürürlükteki düzenlemeler ve radyasyondan korunma prosedürleriyle belirlenir.
+
+Örnek senaryo. Operatör, bir çantanın görüntüsü konusunda tereddüt yaşıyor. Sadece renge dayanarak kesin hüküm vermiyor; kurumun hukuka uygun değerlendirme ve bildirim prosedürünü izliyor.
+
+Sınav ipucu. iks rey iyonlaştırıcı X ışınıyla görüntü üretir; metal dedektörü elektromanyetik metal algılaması yapar. EGM’nin 114. temel sınavında cihazın çalışırken bakımının yapılmaması ve eğitimli personelce kullanılması değerlendirilmiştir.
+
+Akılda tutma notu. iks rey görüntüler; renk yardımcı olur; görevli değerlendirir.
+
+Ders özeti. iks rey, eşya içeriğine ilişkin görüntü üreten radyasyonlu bir sistemdir. Renkler yardımcı bilgidir; güvenli çalışma, operatör eğitimi ve hukuki değerlendirme esastır.

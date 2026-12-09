@@ -1,0 +1,21 @@
+Toplanma, Sayım ve Kayıp Kişi Bildirimi.
+
+Tahliye sonrasında kişileri güncel kayıtlarla eşleştirme, eksikleri bildirme ve yeni bilgiyi ekibe aktarma.
+
+Bir işyerinde vardiya listesinde on iki kişi var. Toplanma yerinde de on iki kişi sayılıyor. Bina boşaldı mı? Grupta vardiya listesinde bulunmayan bir ziyaretçi varsa toplam yine on iki olabilir. Bu nedenle görevli, alandaki kişilerin kim olduğunu ve o sırada işyerinde kimlerin bulunmasının beklendiğini birlikte kontrol eder.
+
+İşyerlerinde Acil Durumlar Hakkında Yönetmelik’in 10. maddesinin ikinci fıkrası, tahliyeden sonra işyerinde kalmış olabilecek çalışanları belirlemek için sayım yapılmasını ve gereken diğer kontrollerin yürütülmesini öngörür.
+
+Planda belirlenen toplanma yerinde sayımdan sorumlu kişiye ulaş. Çalışanları vardiya kaydıyla, ziyaretçi ve yüklenicileri mevcut giriş ve çıkış kayıtlarıyla eşleştir. Bir kişinin adının giriş listesinde olması, alarm sırasında tam olarak nerede olduğunu göstermez. Başka toplanma yerleri kullanıldıysa bu noktalardan gelen sonuçları aynı kişi iki kez sayılmayacak biçimde birleştir.
+
+Kişi toplanma yerinde görüldü: Hangi noktada ve ne zaman doğrulandığı.
+
+Adı listede, kendisine ulaşılamadı: Konumunun henüz doğrulanamadığı.
+
+Bir tanık kişiyi binada gördü: Tanığın bildirdiği son yer ve saat.
+
+Örnek senaryo. Sayım sırasında bakım teknisyenine ulaşılamıyor. Bir çalışan onu saat 14.10’da ikinci kattaki atölye önünde gördüğünü söylüyor. Görevli, kişinin sayımda bulunamadığını ve tanığın verdiği bilgiyi müdahale ekibine hemen iletir. Ekip başka bir noktayı kontrol ederken teknisyen ikinci toplanma yerinde görülürse görevli yeni konumu ve doğrulama saatini aynı ekibe bildirir.
+
+Önemli uyarı. Sayım farkını araştırmak için binaya kendiliğinden geri girme. İçeride birinin kalmış olabileceğini öğrendiğinde sayımın tamamlanmasını beklemeden acil durum planındaki bildirim yolunu kullan. Son görülen yeri kişinin kesin konumu gibi aktarmak ekipleri yanlış noktaya yönlendirebilir.
+
+Ders özeti. Toplanma yerinde kişileri kayıtlarla eşleştir. Ulaşılamayan kişinin kim olduğunu, son görülme bilgisini ve bu bilginin kaynağını bildir. Kişi bulunduğunda hem kaydı hem müdahale ekibini güncelle.

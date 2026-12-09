@@ -1,0 +1,21 @@
+Yoğunluk ve Hareketin Gözlenmesi.
+
+Bir sıranın uzunluğu, yerel yoğunluk ve ilerleme hızını ayırarak gözlenen değişikliği bildirmeyi öğren.
+
+Bir sergide görevli, danışma sırasının salonun ortasına kadar uzandığını görüyor. Sıradakiler aralıklı duruyor ve düzenli adımlarla ilerliyor. Bir süre sonra sıra kısalıyor ama ön bölümdeki ziyaretçiler birbirine daha yakın duruyor ve ilerleyemiyor. İlk bakışta sıra kısaldığı için bekleme koşulları düzelmiş gibi görünebilir. Oysa sıranın uzunluğu, insanların kapladığı alan ve hareketi ayrı bilgiler verir.
+
+Yoğunluk, belirli bir alanı kaç kişinin paylaştığıyla ilgilidir. Aynı sayıda kişi daha küçük bir alanda toplandığında yerel yoğunluk artar. Hareketi değerlendirirken o bölümde insanların ilerleyip ilerlemediğine, duraklamaların sürüp sürmediğine bakılır. Tek bir görüntü o anki dağılım hakkında fikir verir. Değişimin yönünü anlamak için aynı bölüme ait gözlemler karşılaştırılır.
+
+Etkinlikteki toplam kişi sayısı değişmedi.: Ziyaretçilerin salonlar arasındaki dağılımı yine de değişmiş olabilir.
+
+Danışma sırasının ucu artık daha yakında.: Sıra kısalmıştır. Kişiler arasındaki mesafe ve ilerleme ayrıca gözlenir.
+
+Aynı bölümde önce düzenli ilerleme vardı, şimdi sık duraklama var.: Hareket biçimi değişmiştir. Nedeni henüz bilinmeyebilir.
+
+Örnek senaryo. Saat 11.05’te danışma önündeki ziyaretçiler sırayla ilerliyor. Saat 11.10’da görevli aynı bölümde sıranın durduğunu ve ziyaretçilerin beklemeye devam ettiğini görüyor. Sorumluya bulunduğu yeri ve bu değişikliği bildiriyor. Sayım yapmadığı için kesin bir kişi sayısı vermiyor. Daha sonra ön sıranın yeniden ilerlediğini gördüğünde güncelleme yapıyor. Görüş alanı dışında kalan bölüm hakkında sonuç çıkarmıyor.
+
+Önemli uyarı. Bir ziyaretçi kalabalıkta hareket etmekte zorlandığını söylüyorsa sözünü kaynağıyla birlikte aktar. Yardım ihtiyacı veya belirgin bir tehlike gördüğünde kurumun bildirim usulünü uygula. Sayımı bitirmeyi ya da ikinci gözlem saatini beklemek acil bildirimi geciktirmemelidir.
+
+Sınav ipucu. Soruda hangi değişkenin ölçüldüğünü bul. Giriş kaydı toplam katılımı, belirli bir yerde art arda yapılan gözlemler ise oradaki hareketin değişimini açıklamaya yardımcı olur.
+
+Ders özeti. Aynı yerde neyin değiştiğini tarif et. Bildirimde yer, zaman, gözlenen hareket ve varsa kişinin yardım talebi yer alsın.

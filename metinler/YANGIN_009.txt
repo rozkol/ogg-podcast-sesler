@@ -1,0 +1,19 @@
+Yangın Söndürme Donanımını Tanıma ve Görev Sınırları.
+
+Taşınabilir söndürücüyü ve yangın dolabını tanıma, erişim engellerini bildirme ve görev sınırını değerlendirme.
+
+Bir teslimattan sonra koridordaki yangın söndürücü levhası hâlâ görünüyor. Ancak levhanın altına bırakılan palet, cihazın alınmasını engelliyor. Vardiya kontrolünde yalnızca levhayı işaretleyen görevli neyi gözden kaçırır? Ekipmanın yerini bulmak ile gerektiğinde ona ulaşabilmek iki ayrı kontroldür.
+
+Taşınabilir söndürme cihazı: Söndürücü maddeyi kendi gövdesinde taşır. Uygun olduğu yangın sınıfları etiketten kontrol edilir.
+
+Yangın dolabı: Sabit su tesisatına bağlı hortum donanımını barındırır. Dolabın yeri ile kapağın açılabildiği alan birlikte kontrol edilir.
+
+Binaların Yangından Korunması Hakkında Yönetmelik’in 94. maddesi yangın dolaplarını, 99. maddesi taşınabilir söndürme cihazlarını düzenler. Taşınabilir cihazın tipi ve sayısı mekândaki riske göre belirlenir. Vardiya görevlisi eksik cihaz gördüğünde başka bölümden rastgele bir cihaz taşıyarak boşluğu kapatırsa bu kez o bölümü korumasız bırakabilir.
+
+Kontrol sırasında cihazın belirlenen yerde bulunup bulunmadığına, etiketin okunabilirliğine ve erişim yoluna bak. Eksikliği bildirirken katı, bölümü, donanım türünü ve gözlediğin sorunu belirt. Dış görünüşten cihazın çalışacağını kesin olarak söyleyemezsin. Teknik bakım ve dolum işlemlerini bu işi üstlenen yetkili kişilere bırak.
+
+Örnek senaryo. Yükleme kapısı yanında bir araba yangın dolabının kapağını kapatıyor. Görevli, sorumlu birime hangi dolabın açılamadığını bildiriyor. Araba kaldırıldığında yeniden aynı noktaya giderek erişimin sağlandığını kontrol ediyor. Vardiya kaydına ilk gözlemi ve düzeltmenin sonucunu ayrı ayrı yazıyor.
+
+Önemli uyarı. Gerçek yangında donanım aramak ihbarı geciktirmemelidir. İnsanları uyar, güvenli yerden 112’ye haber ver ve acil durum planındaki görevini uygula. 6331 sayılı Kanun’un 11. maddesi uyarınca işveren, yangınla mücadele için eğitimli ve uygun donanımlı kişileri görevlendirir. Duman veya ısı güvenli çıkışı tehdit ediyorsa geri çekil ve durumu ekibe bildir.
+
+Ders özeti. Donanımı işlevinden tanı. Devriyede erişimi kontrol et, eksikliği konumuyla bildir. Yangında alacağın rolü eğitimine, görevlendirmene ve o andaki güvenlik koşullarına göre belirle.

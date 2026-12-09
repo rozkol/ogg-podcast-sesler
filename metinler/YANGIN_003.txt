@@ -1,0 +1,25 @@
+Yangın Sınıfları ve Temel Kavramlar.
+
+A, B, C, D ve F sınıflarını yanan maddeye göre ayırt etmeyi ve elektrik tehlikesini ayrıca bildirmeyi öğren.
+
+Bir kafeteryadan gelen iki ihbarı karşılaştır. İlkinde görevli masadaki kâğıt peçetelerin yandığını görüyor. İkincisinde aşçı, pişirme kabındaki yağın yandığını bildiriyor. İki olayın adresi aynı olsa da yangın sınıfları farklıdır. Soruyu çözerken önce hangi maddenin yandığını belirle. Binanın kullanım amacı, alevin büyüklüğü veya görülen dumanın rengi bu sorunun yanıtını tek başına vermez.
+
+Yangın sınıfı, yanmakta olan maddenin türüne göre yapılan gruplamadır. TS EN 2 ve değişikliği kapsamında kullanılan sınıflar A, B, C, D ve F harfleriyle gösterilir. Harfler küçükten büyüğe bir tehlike sırası oluşturmaz. Örneğin bir kâğıt yangınının geniş bir alana yayılması onu B sınıfına dönüştürmez.
+
+A: Genellikle kor oluşturan katılar, Kâğıt veya ahşap.
+
+B: Yanıcı sıvılar veya sıvılaşabilen katılar, Makine yağı veya parafin.
+
+C: Yanıcı gazlar, Doğal gaz.
+
+D: Yanabilen metaller, Magnezyum.
+
+F: Pişirme cihazlarındaki bitkisel veya hayvansal yağlar, Fritözde yanan kızartma yağı.
+
+Örnek senaryo. Kafeterya çalışanı, elektrikli fritözün haznesindeki yağın yandığını bildiriyor. Örnekte sınıfı belirleyen ayrıntı, haznedeki pişirme yağıdır. Cihazın elektrikle çalışması ayrıca dikkate alınacak bir tehlikedir. Görevli enerjinin kesildiğinden emin değilse kesildiğini söylemez. İhbarında yer bilgisini, çalışanın gördüğünü ve enerji durumunun bilinmediğini ayrı aktarır.
+
+Sınav ipucu. Metal bir kaptaki kâğıt yanıyorsa kap malzemesine bakıp D seçme. D sınıfı için yanan maddenin metal olması gerekir. Benzer biçimde soruda yalnız “yağ” yazıyorsa kullanım bağlamını ara. Makine yağı ile pişirme cihazındaki kızartma yağı farklı satırlarda yer alır.
+
+Önemli uyarı. Dumanı gördüğün hâlde hangi maddenin yandığını bilmiyorsan sınıfı belirlemek için tehlikeli alana yaklaşma. Güvenli konumdan uyarı ve 112 ihbarını geciktirmeden yap. Bildirimde gözlem ile başkasından aldığın bilgiyi ayır.
+
+Ders özeti. Sınıf için yanan maddeyi, ihbar için yeri ve gözlenen durumu belirle. Enerjili ekipman gibi ek tehlikeleri ayrıca bildir.

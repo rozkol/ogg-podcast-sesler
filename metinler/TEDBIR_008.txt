@@ -1,0 +1,25 @@
+Ziyaretçi ve Personel Giriş Süreçleri.
+
+Personel erişim yetkisi, ziyaret onayı, ölçülü kayıt ve kişisel verilerin korunması.
+
+Bir kart hangi bilgiyi doğrular?
+
+Aynı anda bir personel ve toplantıya gelen bir ziyaretçi girişe geliyor. Personelin kartı, kurum sisteminde kendisine tanımlanmış erişim yetkisini kontrol etmek için kullanılır. Ziyaretçinin girişi ise randevu, ev sahibi birim ve varsa refakat gereksinimi üzerinden kurumun onay akışına bağlanır.
+
+Personel kartı, çalışanın kurum içinde erişim yetkisini doğrulamaya yarar. Ziyaretçi kartı, ziyaret kapsamında verilen sınırlı ve geçici erişimi gösterir. Özel güvenlik görevlisinin valilikçe verilen mesleki kimlik kartı ise 5188 madde 12’de düzenlenir ve görev alanı ve süresinde görünür biçimde yakaya takılır.
+
+Personel kartı sistemde doğrulanıyor: Yetkilendirme kapsamını kontrol et ve tanımlı giriş usulünü uygula.
+
+Personel kartını unutmuş: Yetkili birimce doğrulanmasını ve varsa onaylı geçici giriş sürecini izle.
+
+Ziyaret onayı teyit edilemiyor: Ziyaret edilecek birimle bağlantı kur ve onay sonuçlanana kadar uygun bekleme veya yönlendirme seçeneğini açıkla.
+
+Ziyaret sona eriyor: Kurumun öngördüğü çıkış kaydını ve varsa ziyaretçi kartının iadesini tamamla.
+
+Ziyaretçi kaydı tutuluyorsa 6698 madde 4 uyarınca kayıt amaçla bağlantılı, sınırlı ve ölçülü olmalıdır. M.5’e göre uygun işleme şartı bulunmalıdır. M.10 uyarınca veri toplanırken kişi, amaç, hukuki sebep ve hakları hakkında aydınlatılır. Kayıt, madde 12 kapsamındaki güvenlik tedbirlerine uygun yönetilir.
+
+Kimlik belgesinin tamamını kopyalamak, ziyaretçi kaydı için rutin bir adım olarak uygulanmamalıdır. Kurumun yetkili ve hukuka uygun sürecinde yalnız gerekli alanları kullan. Belgeleri kişisel telefonla görüntüleme veya ziyaretçi listesini yetkisiz bir kanaldan paylaşma.
+
+Örnek senaryo. Bir çalışan, unutulan kart nedeniyle görevliye kendisini tanıdığını hatırlatıyor. Görevli onaylı geçici geçiş sürecini açıklar, doğrulamayı yetkili birimle yapar ve sonucu kurum sistemine işler. Benzer olaylarda aynı doğrulama ölçütleri uygulanmalıdır.
+
+Ders özeti. Erişim yetkisini yetkili kaynaktan teyit et. Ziyaretçiyi onaylanan kapsamda yönlendir ve gerekiyorsa ölçülü kayıt tut.

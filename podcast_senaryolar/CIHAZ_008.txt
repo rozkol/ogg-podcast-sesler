@@ -1,0 +1,25 @@
+Ece: Merhaba Mert, özel güvenlik eğitimimizin bugünkü konusu kartlı geçiş ve turnike sistemleri. Hazırsan başlayalım.
+
+Mert: Merhaba Ece, hazırım. Hemen sorayım, kart ile turnike aslında aynı cihaz değil mi?
+
+Ece: Kesinlikle değil Mert. Sınavda sık sorulur: Kart okuyucu bilgiyi okur, kontrol ünitesi kararı işler, turnike ise fiziksel geçişi düzenler. Kart tanımlar, sistem değerlendirir, turnike düzenler.
+
+Mert: Anladım, peki kart türleri nelerdir?
+
+Ece: Manyetik şeritli kart, çipi uyumlu okuyucuyla temas eden temaslı akıllı kart ve okuyucuya yakınlaştırılan radyo frekanslı temassız kartlar var. Temassız kartlar radyo frekansıyla tanımlama teknolojisi olan RFID'yi kullanır. Her kart her okuyucuyla uyumlu değildir; yetki tanımı önemlidir.
+
+Mert: Turnike çeşitlerinden de bahseder misin?
+
+Ece: Tripod yani bel hizasında üç kollu döner mekanizma, tam boy yüksek gövdeli turnike ve kanatlı hızlı geçiş sistemleri bulunur. Seçim yapılırken kişi akışı, tesis koşulları ve erişilebilirlik değerlendirilir. Unutma, tekerlekli sandalye veya büyük eşya için uygun erişilebilir geçiş noktaları kullanılmalıdır. Turnike sadece fiziksel geçişi yönetir, yetkiyi belirleyen tek bileşen değildir.
+
+Mert: Güvenlik görevlisi olarak nelere dikkat etmeliyiz?
+
+Ece: Kartı kurum prosedürüne göre kullanıp turnikeyi zorlamayacağız. Kayıp kartı yetkili birime bildireceğiz, asla kendiliğimizden yeni yetki vermeyeceğiz. Sorun yaşayanı saygılıca alternatif noktaya yönlendireceğiz ve hareketli parçalara asla yetkisiz müdahale etmeyeceğiz.
+
+Mert: Acil durumlar için özel bir kural var mı Ece?
+
+Ece: Burası çok önemli, iyi dinle! Binaların Yangından Korunması Hakkında Yönetmelik madde kırk yedi / bir, dönel kapıların ve turnikelerin çıkış kapısı olarak kullanılmasını kesinlikle yasaklar. Madde kırk yedi / iki kaçış yolu kapılarının elle açılabilmesini ve kilitli tutulmamasını gerektirir. Mevcut yapılar için madde yüz elli yedi / iki de turnikelerin çıkış kapısı olamayacağını belirtir.
+
+Mert: Yani acil tahliyede turnikeye güvenerek kaçış yolu planlanmıyor, değil mi?
+
+Ece: Kesinlikle! Tesisin güvenli kaçış yolları açık tutulur. Senaryoda turnike arızasında kalabalığı sakin yönlendirmeli, erişilebilir geçişi uygulamalı ve arızayı bildirmeliyiz. Özetle; kart ve turnike farklı görevlerdedir. Geçişte yetki, güvenli kullanım, erişilebilirlik ve tahliye hükümleri birlikte gözetilmelidir. Sınavda başarılar dilerim Mert!

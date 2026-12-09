@@ -1,0 +1,25 @@
+Ekip İçi İletişim ve Vardiya Devri.
+
+İki yönlü vardiya devri, açık görevlerin ve değişikliklerin aktarılması, kritik bilgilerin teyidi.
+
+Bitmemiş iş sonraki ekibe nasıl geçer?
+
+Vardiya sona eriyor. Devreden görevli, otopark giriş kapısının geçici olarak kullanım dışı olduğunu ve teknik ekibe bildirim yapıldığını biliyor. Devralan kişi bu değişikliği öğrenmezse ziyaretçileri kapalı girişe gönderebilir. İyi devir, süren işi, sorumlu birimi ve izlenecek sonraki adımı anlaşılır biçimde aktarır.
+
+Vardiya devri, bilgi ve görev sorumluluğunun bir ekipten diğerine aktarılmasıdır. Hazırlık, karşılıklı bilgi aktarımı ve devralanın kritik bilgiyi kontrol etmesi sürecin üç parçasıdır. Önemli sözlü bilgiyi yetkili yazılı görev kaydıyla desteklemek, sonraki takibi kolaylaştırır. Devam eden bir işlem varsa neyin tamamlandığını ve bir sonraki kontrolün ne zaman yapılacağını belirt.
+
+Geçici değişiklik: Otopark girişi kapalı; ziyaretçiler avlu girişine yönlendiriliyor.
+
+Açık iş: Arıza teknik birime 18.10’da bildirildi. Yanıt bekleniyor.
+
+Takip sorumluluğu: Devralan görevli teknik birimin dönüşünü kayıt üzerinden izleyecek.
+
+Teyit: ‘Avlu girişi kullanılacak; teknik yanıt gelirse kayda işleyeceğim.’.
+
+Örnek senaryo. Devreden görevli, yazılı kayıtta 18.10 olan bildirim saatini konuşurken yanlışlıkla 18.40 diyor. Devralan görevli farkı soruyor. İki kişi yetkili kaydı birlikte inceliyor, doğru zamanı doğruluyor ve sonraki takibi buna göre üstleniyor. Böylece belirsiz bilgi yeni vardiyaya taşınmıyor.
+
+Önemli uyarı. Acil bildirimin zamanını vardiya değişimi belirlemez. Görev alanında genel güvenlik ve kamu düzeni bozulduğunda Uygulama Yönetmeliği madde 13 uyarınca yetkili genel kolluğa derhal bildirilir. Vardiya devrinde daha sonra bu bildirimin kime, ne zaman yapıldığı ve varsa süren iş aktarılır.
+
+Sınav ipucu. Devir tek yönlü duyuruya dönüşürse yanlış anlama fark edilmeyebilir. Alıcı soru sorar, kritik bilgiyi tekrar eder ve yazılı kayıt tutarsızsa işlemden önce yetkili kaynaktan doğrular.
+
+Ders özeti. Devir öncesi kaydı hazırla, açık işleri ve sorumluyu aktar, kritik bilgileri karşılıklı teyit et ve acil bildirimleri geciktirme.

@@ -1,0 +1,33 @@
+Arama Yetkisi ve Aramanın Hukuki Sınırları.
+
+Adli arama, önleme araması ve giriş kontrolü farkı; elle aramanın kanuni istisnaları, mahremiyet ve kolluk denetimi.
+
+Arama ve kontrolü ayır.
+
+Güvenlik görevlisinin bir çantayı iks rey cihazıyla kontrol etmesi ile suç soruşturması amacıyla bir kişinin eşyasının aranması aynı işlem değildir. Arama kişinin özel hayatına müdahale edebilir. Anayasa madde 20, kişinin üstü, özel kâğıtları ve eşyasının aranmasına ilişkin kanuni güvenceler koyar. Yetki ve yöntem, işlemin amacına göre belirlenir.
+
+Adli arama: Suç soruşturması veya kovuşturmasında şüpheli/sanığın yakalanması ya da delil bulunması (Ceza Muhakemesi Kanunu madde 116–119). özel güvenlik görevlisi’nin genel ve bağımsız adli arama yetkisi yoktur.
+
+Önleme araması: Suç ve tehlikelerin önlenmesi; kural olarak hâkim kararı veya gecikmesinde sakınca varsa mülki amirin yazılı emri; kanuni istisnalar saklıdır (Aramalar Yönetmeliği madde 19–20, 25).
+
+Olağan giriş kontrolü: 5188 madde 7/a, b, f kapsamındaki cihazlı kontroller; özel işletme girişinde rıza esastır (Aramalar Yönetmeliği madde 21 ve 25).
+
+Elle arama: genel kural ve özel haller.
+
+Olağan tesis girişinde özel güvenlik görevlisi’nin bağımsız elle üst araması yapma yetkisi bulunmaz. Uygulama Yönetmeliği madde 14, kamuya açık alanlarda kanunen yapılabilen üst aramasını genel kolluğun gözetim ve denetimine bağlar. Bu gözetimin varlığı tek başına her yerde elle arama yapılabileceği anlamına gelmez; özel hukuki dayanak gerekir.
+
+Spor müsabakaları: 6222 madde 12/2 uyarınca spor alanına girişte genel kolluk gözetimindeki özel güvenlik görevlisi, mülki amirin yazılı emriyle gerektiğinde elle kontrol ve arama yapabilir. Diğer önleme araması durumları için madde 12/3 ve Aramalar Yönetmeliği madde 23 ayrıca dikkate alınır.
+
+ÖSYM sınavları: 6114 madde 9/5 kapsamında sınav güvenliği için genel kolluk gözetimindeki özel güvenlik görevlisi, gerekli olduğunda el ile de kontrol ve arama yapabilir; ayrıca arama emri veya kararı aranmaz.
+
+5188 madde 7/d: görev alanında hakkında yakalama emri veya mahkûmiyet kararı bulunan kişiyi yakalama ve arama. EGM bilgilendirmesinde ayrıca suçüstü yakalamasında zararı önleme amaçlı sınırlı kaba üst kontrolü belirtilir; bu, bağımsız delil araması değildir.
+
+Uygulama Yönetmeliği madde 14: Üst araması aynı cinsiyetteki görevli tarafından yapılır. Arama sırasında yakalanan kişiler ve muhafaza altına alınan ilgili maddeler, yasal işlem için tutanakla genel kolluğa teslim edilir.
+
+Önemli uyarı. İşveren talimatı, cihazın alarm vermesi veya kişinin rızası tek başına sınırsız elle arama yetkisi yaratmaz. İşlem insan onurunu korumalı ve hukuki sınırı aşmamalıdır.
+
+Örnek senaryo. Özel bir iş merkezi girişinde dedektör uyarı veriyor. Görevli bunu suç kanıtı saymaz ve olağan cihaz kontrolünün hukuki sınırlarını aşmaz. Ayrı bir kanuni arama veya yakalama sebebi ortaya çıkarsa yetkili genel kollukla iletişim kurar.
+
+Sınav ipucu. Elle arama için her durumda geçerli bir yetki yoktur. Kanunda düzenlenen istisnalar, gereken kolluk gözetimi ve aynı cinsiyet şartını birlikte hatırla.
+
+Ders özeti. Adli arama, önleme araması ve cihazla kontrol farklı amaçlara sahiptir. özel güvenlik görevlisi yetkisi sınırlıdır; mevzuatta yer alan istisnalar keyfî arama izni değildir.

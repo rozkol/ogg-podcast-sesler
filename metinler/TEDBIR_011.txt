@@ -1,0 +1,23 @@
+Arama Türlerini Ayırt Etme.
+
+Girişte cihazla kontrol, önleme araması ve adli aramanın amaç, dayanak ve yetki bakımından karşılaştırılması.
+
+Aramanın amacını belirle.
+
+Bir tesise giren kişinin eşyasının cihazdan geçirilmesi ile bir ceza soruşturmasında delil bulmak amacıyla yapılan arama farklı dayanaklara sahiptir. Sınavda önce işlemin neden yapıldığına, sonra kimin hangi şartlarla yapabileceğine bak. Aynı mekânda birden fazla işlemin gündeme gelmesi, yetkileri birbirine dönüştürmez.
+
+Cihazla giriş kontrolü: Korunan alana girişte kişi ve eşyayı kanunda sayılan cihazlarla kontrol etme. 5188 madde 7/a ve Adlî ve Önleme Aramaları Yönetmeliği madde 21.
+
+Önleme araması: Tehlikeyi veya suç işlenmesini önleme. Polis bakımından PVSK madde 9, kural olarak sulh ceza hâkimi kararını, gecikmesinde sakınca bulunan hâllerde mülki amirin yazılı emrini öngörür.
+
+Adli arama: Suç şüphesiyle bağlantılı olarak şüpheliyi veya sanığı yakalama ya da suç delilini elde etme amacıyla yürütülen arama. Ceza Muhakemesi Kanunu madde 116 ve 119.
+
+Ceza Muhakemesi Kanunu madde 119’da adli aramanın karar veya emir usulü düzenlenir. Konut, işyeri ve kamuya açık olmayan kapalı alanlarda kolluk amirinin yazılı emri yeterli değildir. Yetkili makamı ve işlemin şartlarını somut olaya göre ilgili mevzuattan belirlemek gerekir.
+
+Önemli uyarı. Uygulama Yönetmeliği madde 14 uyarınca kamuya açık alanda özel güvenlik görevlisi tarafından yapılacak üst araması, ilgili arama mevzuatına ve genel kolluğun gözetim ve denetimine tabidir. Gözetim şartı tek başına arama yetkisi vermez. Kanuni dayanak ve ilgili usul de aranır. Rutin cihaz kontrolü, genel bir elle üst arama yetkisi doğurmaz. Yönetmelik madde 14 ayrıca aramanın aynı cinsiyetteki görevli tarafından yapılacağını belirtir.
+
+Örnek senaryo. Bir tesisin giriş cihazı uyarı verir. Görevli, kurumun onaylı giriş sürecini izler ve gerekiyorsa yetkili birime bildirir. Bir delil aranması gündeme gelirse görevli adli aramayı kendi başına yürütmek yerine bilgiyi yetkili genel kolluğa aktarır.
+
+Sınav ipucu. Soruda ‘tehlikeyi veya suç işlenmesini önlemek’ amacı önleme aramasını, ‘suç delili elde etmek’ amacı adli aramayı düşündürür. Sonraki adım yetkiyi ve usulü kontrol etmektir.
+
+Ders özeti. Önce amacı, ardından kanuni dayanağı, yetkili kişiyi ve uygulanacak usulü belirle.

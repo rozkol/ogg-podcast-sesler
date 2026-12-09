@@ -1,0 +1,25 @@
+Kontrol Noktası ve Giriş Kuralları.
+
+Kontrol noktasının amacı, cihazla giriş kontrolü ve görevlinin kanuni yetki sınırları.
+
+Kontrol noktasında hangi işlemi yapıyorsun?
+
+Bir ziyaretçi randevusu olduğu için iş merkezine geliyor. Ziyaret edilecek birimden onay alınması, güvenlik cihazıyla kontrol edilmesi ve gerekirse başka bir noktaya yönlendirilmesi farklı işlemlerdir. Görevli uygulanacak işlemi, yerin giriş kurallarına, görev talimatına ve ilgili kanun hükmüne göre belirler.
+
+5188 madde 7/a, özel güvenlik görevlisine koruduğu alana girmek isteyen kişileri duyarlı kapıdan geçirme, üstlerini dedektörle, eşyalarını iks rey veya benzeri güvenlik sistemiyle kontrol etme yetkisi verir. Yetki genel kural olarak madde 9 uyarınca görev alanında ve görevli olunan süre içinde kullanılır.
+
+Giriş onayı: Randevu ve ziyaret edilecek birim, kurumun yetkili kayıt veya onay sürecinden teyit edilir.
+
+Cihazla giriş kontrolü: 5188 madde 7/a, korunan alana girişte belirtilen cihazlarla kontrolü düzenler.
+
+Kanuni kimlik sorma yetkisi: M.7/b ve f, maddede sayılan etkinlik, tören ve toplu ulaşım tesislerine ilişkin yetkiyi düzenler.
+
+Kamuya açık alanda üst araması: Uygulama Yönetmeliği madde 14 uyarınca ilgili arama mevzuatı ve genel kolluğun gözetim ve denetimi gözetilir.
+
+Cihaz uyarısı alındığında görevli, onaylı işlem akışına başvurur ve gerekiyorsa yetkili birime durumu bildirir. Uyarı, tek başına üst araması veya yakalama yetkisinin koşullarını karşılamaz. Kişiye hangi işlemin hangi gerekçeyle istendiğini kısa ve sakin biçimde açıkla.
+
+Örnek senaryo. Ziyaret onayı doğrulanmış bir kişi, tesisin hukuka uygun giriş kontrolünü yaptırmadan içeri girmek istiyor. Görevli, giriş koşulunu açıklar ve gerekli yönlendirmeyi yapar. Kişi ayrılmak isterse yalnızca bu nedenle yakalanamaz. Ayrı bir kanuni koşul gerçekleşirse ilgili hüküm değerlendirilir.
+
+Sınav ipucu. Soru bir cihazla kontrol işlemi anlatıyorsa madde 7/a’yı düşün. Soru elle üst aramasını soruyorsa ayrıca aramanın hukuki şartlarını ve varsa genel kolluk gözetimini değerlendir.
+
+Ders özeti. İşlemin giriş onayı mı, cihaz kontrolü mü, üst araması mı olduğunu belirle. Giriş kuralını açıkla ve yetkini görev alanı ile süresi içinde kullan.

@@ -1,0 +1,29 @@
+Ece: Herkese merhaba ÖGG Dostları podcastine hoş geldiniz Mert, bugün alarm sistemleri ve sensörleri konuşacağız, hazırsın sanırım.
+
+Mert: Kesinlikle Ece, özellikle sınavda karıştırdığımız o alarm, arıza ve tamper bildirimleri konusunu netleştirmek için sabırsızlanıyorum. Önce temelden başlayalım, alarm nedir tam olarak?
+
+Ece: Hemen özetleyeyim Mert, alarm olayın kendisi değildir; alarm sistemi algılama cihazlarından veya manuel bildirimlerden gelen bilgiyi değerlendirip uyarı üreten düzenektir. Gece tesiste siren çaldığında bu sadece bir uyarının oluştuğudur. Gerçek bir olay mı, arıza mı yoksa başka bir etki mi mutlaka değerlendirilmelidir.
+
+Mert: Peki bu sistemin temel bileşenleri neler Ece?
+
+Ece: Sensör yani dedektör fiziksel değişimleri algılar, kontrol paneli bu bilgiyi işler, siren ya da ışıklı uyarıcı sesli görsel uyarı üretir, bildirim birimi yetkili merkeze haber verir ve tabii ki güç kaynağı enerjiyi sağlar.
+
+Mert: Sensör çeşitleri sınavda çok geliyor, onları nasıl ayırt edeceğiz?
+
+Ece: Çok basit Mert. P, I, R yani pasif kızılötesi sensör ısı kaynaklı kızılötesi ışınımdaki değişimi algılayarak hareketi yakalar ama asla kamera görüntüsü üretmez, bunu unutma. Manyetik kontak kapı veya pencerenin açılıp kapanmasını, çift teknolojili sensör ise örneğin P, I, R ve mikrodalgayı birlikte değerlendirir. Dikkat et, siren asla bir algılama cihazı değil, sadece uyarı elemanıdır.
+
+Mert: Harika bir sınav ipucu oldu. Peki her alarm aynı anlama mı geliyor?
+
+Ece: Asla Mert! Her uyarı aynı değildir. Alarm algılanan olay için üretilir, arıza teknik sorundur, müdahale yani tamper bildirimi ise cihazın gövdesine veya bağlantısına yapılan müdahale uyarısıdır. Bir alarm tek başına izinsiz girişin kesinleştiği anlamına gelmez, görevli mutlaka doğrulamalıdır.
+
+Mert: Senaryoda nasıl davranmalıyız peki?
+
+Ece: Kontrol ekranında kapı sensörü uyarısı çıkarsa görevli yer ve zamanı kaydeder, güvenli doğrulama yöntemi kullanır ve gerektiğinde ilgili birime haber verir.
+
+Mert: Çok önemli uyarıların vardır şimdi kesin.
+
+Ece: Olmaz mı! Tekrarlanan alarmları asla otomatik olarak yanlış alarm sayma. Yetkisiz biçimde sensörü devre dışı bırakma, ayarları değiştirme ve olay kayıtlarını silme. En önemlisi, acil durumlarda can güvenliğini her zaman önceliklendir.
+
+Mert: Özetle diyoruz ki, sensör algılar, panel değerlendirir, siren uyarır, görevli doğrular. Ağzına sağlık Ece.
+
+Ece: Bir sonraki bölümde görüşmek üzere dostlar, hoşça kalın.

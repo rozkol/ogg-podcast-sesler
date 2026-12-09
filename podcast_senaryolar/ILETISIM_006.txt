@@ -1,0 +1,13 @@
+Ece: Herkese merhaba ÖGG Dostları podcastine hoş geldiniz Mert, bugün seninle soru sorma teknikleri ve bilgiyi doğrulama konusunu işleyeceğiz hazır mısın?
+Mert: Hazırım Ece, özellikle kapıda çalışanlar için kritik bir konu. Hemen özetleyeyim mi, açık, kapalı, nötr ve yönlendirici soruları ele alacağız değil mi?
+Ece: Aynen öyle Mert. Soru, öğrenmek istediğin bilgiyi açıkça ortaya çıkarmalı. Örneğin bir ziyaretçi randevusu olduğunu söylüyor ama kayıtta adı yoksa, önce hangi birimle görüşeceğini açık bir soruyla öğrenmeli, sonra saati netleştirip yetkili kanaldan doğrulamalıyız.
+Mert: Anladım, böylece beyan, kayıt ve teyit ayrı ayrı izlenebiliyor. Peki soru türleri nelerdi, biraz açar mısın?
+Ece: Tabii ki. Açık uçlu sorular olayı kişinin kendi sözleriyle açar; mesela geldiğinizde ne olduğunu anlatır mısınız gibi. Kapalı sorular belirli ayrıntıyı sınar, örneğin görüşmeniz saat on dört otuzda mı gibi. Nötr sorular ise varsayım yüklemeden gözlemi sorar, kapıya geldiğinizde ne gördünüz gibi.
+Mert: Bir de yönlendirici soru vardı sanırım, değil mi?
+Ece: Evet Mert, dikkat! Yönlendirici sorular, kapıyı zorlayan kişiyi gördünüz değil mi diyerek doğrulanmamış bir eylemi soru içinde varsayar. Sınavda bunu çok karıştırıyorlar, unutma. Kapalı bir soru da nötr olabilir, buradaki ayrım sorunun yanıtı belli bir yöne itip itmediğidir.
+Mert: Sınav ipucu için teşekkürler Ece. Peki bilgiyi doğrulamak derken tam olarak neyi kastediyoruz?
+Ece: Bilgiyi doğrulamak bir iddiayı daha yüksek sesle tekrarlamak değildir Mert. Önce gözlem mi yoksa alıntılanan bilgi mi ona bakacağız. Görev talimatı veya ziyaret kaydıyla karşılaştıracağız. Eğer bir çalışan ziyaretçinin arka kapıdan girdiğini söylerse, giriş anını siz mi gördünüz diyerek kaynağı netleştirmeliyiz. Bilgi başkasından duyulduysa aktarılan bilgi olarak kaydetmeliyiz.
+Mert: Çok mantıklı. Tabii bunu yaparken kişisel verilere de dikkat etmemiz gerekiyor galiba?
+Ece: Kesinlikle! Görev gereği kişisel veri sorulurken altı bin altı yüz doksan sekiz sayılı kanunun madde dörttürteki amaçla bağlantılı, sınırlı ve ölçülü olma ilkesi mutlaka gözetilmelidir. Ziyaret onayıyla ilgisi olmayan kişisel ayrıntılara asla başvurulmaz.
+Mert: Harika özetledin Ece. O zaman dersi özetleyelim: İhtiyaca uygun soru sor, doğrulanmamış varsayım ekleme, bilginin kaynağını belirle ve kritik ayrıntıyı yetkili kaynaktan doğrula.
+Ece: Ağzına sağlık Mert, bir sonraki bölümde görüşmek üzere hoşça kalın.

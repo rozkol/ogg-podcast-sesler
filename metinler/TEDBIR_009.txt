@@ -1,0 +1,25 @@
+Araç ve Teslimat Giriş Süreçleri.
+
+Araç ve teslimat girişinde kurum onayı, güvenli yönlendirme, kayıt ve yetki sınırı.
+
+Teslimat bilgisi ile geçiş onayını ayrı doğrula.
+
+Bir sürücü bir depoya ürün getirdiğini söylüyor. Elindeki belge teslimat hakkında bilgi verebilir. Aracın tesise girişine kimin onay vereceği ve teslimatı hangi birimin karşılayacağı kurumun görev düzeniyle belirlenir. Görevli, bilgiyi yetkili alıcı üzerinden teyit eder ve sürücüye sonucu anlaşılır biçimde aktarır.
+
+Teslimatı teyit et: Görev talimatında belirtilen kayıt veya yetkili alıcı üzerinden teslimatın beklendiğini doğrula.
+
+Giriş ve çıkışı kaydet: Kurumun gerekli gördüğü zaman, geçiş onayı ve varsa araç bilgilerini yetkili sisteme işle.
+
+Sürücüyü yönlendir: Yalnız onaylı teslim alanına veya kurumun belirlediği uygun bekleme noktasına yönlendir.
+
+Uyuşmazlığı bildir: Farklı teslimat bilgisi veya doğrulanamayan onay varsa tespiti yetkili birime aktar.
+
+5188 madde 7/a, korunan alana girişte belirli cihazlarla kişi ve eşya kontrolünü düzenler. Tesisin araç giriş kuralı, tek başına zorla araç veya bagaj arama yetkisi vermez. Arama gerektiren durumlarda ilgili mevzuatın koşulları ve yetkili genel kolluğun görev alanı dikkate alınır.
+
+Örnek senaryo. Sürücünün getirdiği teslimat için sistemde onay bulunmuyor. Görevli, birimle teyit kurar ve gerekirse sürücüyü trafiği veya acil geçişi engellemeyen, kurumca belirlenmiş bekleme alanına yönlendirir. Teyit alınamadığında durumu kayıt usulüne göre bildirir. Teslimat saatini veya onayı tahmin ederek yazmaz.
+
+Önemli uyarı. Bir gerçek kişiyle ilişkilendirilebilen plaka gibi bilgiler kişisel veri niteliğindedir. Meşru amaç, gerekli alanlar ve hukuki işleme şartı önceden belirlenmelidir. Kayıtları kişisel bir deftere veya telefona kopyalama. Paylaşım ve erişimde 6698 madde 4, 5 ve 12 kapsamındaki kurumsal tedbirlere uy.
+
+Sınav ipucu. Soru teslimatın kim tarafından beklendiğini soruyorsa yetkili alıcı teyidini düşün. Soru zorla inceleme veya araç aramasıyla ilgiliyse ayrı hukuki koşulları değerlendir.
+
+Ders özeti. Teslimatı yetkili birimle doğrula, onayı kaydet ve sürücüyü belirlenen alana yönlendir. Uyuşmazlıkları bildir ve kişisel bilgileri gerekli ölçüde tut.

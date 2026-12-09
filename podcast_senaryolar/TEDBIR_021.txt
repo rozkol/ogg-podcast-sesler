@@ -1,0 +1,23 @@
+Mert: Herkese merhaba! Acil Durumlarda Güvenli Yönlendirme dersiyle karşınızdayız. Ece, bugün tesiste bir acil durum olduğunda özel güvenlik görevlileri olarak tam olarak ne yapacağız, bunu konuşacağız galiba, değil mi?
+
+Ece: Kesinlikle Mert. İlk olarak olayın türünü ve kurum planına göre hangi geçişin kullanılabileceğini doğrulamamız gerekiyor. Kısa, anlaşılır yönlendirme yapıp ekiplere açık bir geçiş bırakmalıyız. Çıkışın engellendiği bilgisi gelirse bunu hemen acil durum sorumlusuna iletip onaylı alternatif güzergâha ilişkin talimatı izlemeliyiz.
+
+Mert: Peki tahliye kararı verilirse?
+
+Ece: Kullanılabilir güvenli çıkışları ve planın toplanma yerini göstereceğiz. Sınavda sık sorulur, bina içinde deprem sarsıntısı sürüyorsa AFAD’ın Çök Kapan Tutun yönlendirmesini uygulayacağız, asla çıkışa veya merdivenlere doğru koşmayacağız. Ayrıca İşyerlerinde Acil Durumlar Hakkında Yönetmelik madde on, işverenin tahliye usullerini planda belirtmesini ve tahliye sonrası sayım dâhil gerekli kontrolleri yapmasını öngörür. Bu madde ayrıca yaşlı, engelli ve gebe çalışanlar ile kreşteki çocuklar için tahliye refakati tedbirlerini de düzenler.
+
+Mert: Harika bir detay. Refakat desteği gerektiğinde ne yapacağız?
+
+Ece: Plan kapsamında görevlendirilen kişilerle iletişim kurup erişilebilir yönlendirme yapacağız. Sayım ve kontrol aşamasında ise planın uygulamasına destek olup eksik veya yardım bekleyen kişi bilgisini yetkili ekibe bildireceğiz.
+
+Mert: Unutmayalım ki beş bin yüz seksen sekiz sayılı kanunun Uygulama Yönetmeliği madde on beşe göre de özel güvenlik görevlisi, görev alanındaki afetlerde arama ve kurtarma görevlilerine yardımcı olur. Peki örnek senaryomuz nedir Ece?
+
+Ece: Sarsıntı bitmiş ve tahliye başlıyor. Bir ziyaretçi hareket desteğine ihtiyaç duyduğunu bildiriyor. Görevli durumu refakat ekibine ve acil durum sorumlusuna iletiyor, diğer kişileri belirlenmiş güvenli çıkışa yönlendiriyor ve tahliye sonrası eksik kişi bilgisini aktarıyor.
+
+Mert: Çok net! Peki, sınavda ve sahada dikkat etmemiz gereken kritik uyarılar var mı?
+
+Ece: Olmaz mı Mert! Gelen yardım ekibine açık adresi, olayın türünü, geçişi engelleyen durumu ve biliniyorsa yardım bekleyen kişinin son konumunu mutlaka bildireceğiz. Asla kimseyi eşyasını almak için güvenli alanı terk edip tehlikeli bölgeye dönmeye yönlendirmeyeceğiz.
+
+Mert: Özetle; olay türünü doğrula, plan ve yetkili ekip yönlendirmesine uy, güvenli çıkışı açık tut ve tahliye sonrası kontrole destek ver. Ağzına sağlık Ece!
+
+Ece: Rica ederim Mert, bir sonraki bölümde görüşmek üzere!

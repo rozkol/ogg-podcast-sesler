@@ -1,0 +1,21 @@
+Tutanak ve Bilgi Kaynaklarının Ayrılması.
+
+Olay tutanağında doğrudan gözlemi, tanık beyanını ve cihaz kaydını açık kaynak bilgisiyle yazma.
+
+Güvenlik görevlisi yükleme kapısının önünde kırık bir saksı görüyor. Bir çalışan saksıya servis aracının çarptığını söylüyor. Kamera görüntüsünde bir araç kapıya yaklaşıyor, ancak temas anı görünmüyor. Tutanakta bu üç bilgi ayrı yazıldığında okuyucu hangi olayın görüldüğünü, hangi iddianın tanığa ait olduğunu ve kaydın neyi gösterebildiğini anlayabilir.
+
+Doğrudan gözlem: Saat 15.20’de yükleme kapısı önünde saksıyı kırık gördüm.
+
+Tanık beyanı: Bir çalışan, servis aracının saksıya çarptığını söyledi.
+
+Kamera kaydı: Görüntüde bir araç kapıya yaklaşıyor. Temas görünmüyor.
+
+Önemli uyarı. Tutanakta olayın yerini, bilinen tarih ve saati, gözlenen durumu, yapılan işlemleri ve varsa bildirim saatini yaz. Düzenleyenin bilgileri ve tutanağın düzenlenme zamanı, kaydın kime ve hangi işleme ait olduğunu izlemeyi kolaylaştırır. Olay saati bilinmiyorsa bunu belirt ve gözlem saatini kendi adıyla kaydet.
+
+Örnek senaryo. Kamera ekranında 15.16 yazıyor, görevli kırık saksıyı 15.20’de görüyor. Görevli görüntünün saatini ekrandan okuduğunu yazıyor. Cihaz saatinin doğruluğu henüz kontrol edilmediyse kamera zamanını doğrulanmış olay saati olarak kullanmıyor. Bir tanık saat konusunda farklı bilgi verirse her iki anlatımı da kaynağıyla yazıyor.
+
+6698 sayılı Kanun’un 4. maddesinin ikinci fıkrasının ç bendine göre kişisel veriler amacıyla bağlantılı, sınırlı ve ölçülü işlenir. Olayı açıklamak için gerekli bilgileri kullan. Örneğin tanığa yeniden ulaşmayı sağlayacak bilginin hangi kayıt üzerinden tutulduğunu belirtirken olayla ilgisiz aile veya sağlık bilgilerini ekleme.
+
+Sınav ipucu. Bir kişinin niyeti konusunda yorum yapmak yerine görülen davranışı yaz. Görevli bir kişinin kapıyı iki kez çektiğini gördüyse bu hareket tutanağa geçirilebilir. Kişinin neden bunu yaptığı bilinmiyorsa açıklama uydurma. Tanık veya kamera bilgisinin kapsamına göre gerekiyorsa belirsizliği açık bırak.
+
+Ders özeti. Her bilginin hangi kaynaktan geldiğini belirt. Gözlem ve işlem saatlerini doğru adlandır. Somut davranışları ve yapılan işlemleri kaydet.

@@ -1,0 +1,23 @@
+Erişilebilir Yönlendirme.
+
+Bir etkinlikte değişen salon bilgisini ziyaretçinin kullanabileceği biçimde aktarmayı ve önerilen yolun açık olduğunu doğrulamayı öğren.
+
+Bir kitap gününde söyleşi başka salona alınıyor. Panoda yeni salon küçük bir okla gösteriliyor, anonsu ise fuayedeki herkes duyamıyor. Panoyu göremeyen birine “Oku takip edin” demek de anonsu kaçıran birine hoparlörü göstermek de salonu buldurmaz. Önce hangi oturumu aradığını sor. Ardından yeni salonun adını, bulunduğu katı ve kişinin bulunduğu yerden ilk adımı anlat.
+
+Aynı yol bilgisini farklı biçimlerde sun.
+
+Ziyaretçi yazılı tarif istiyorsa panodaki salon adıyla aynı adı kullan. Sözlü tarif istiyorsa hareket yönünü onun baktığı yöne göre belirt. “Danışma bankosuna dönükken solunuzdaki koridoru izleyin. Salon 2 koridorun sonundaki kapıdır” gibi kısa bir tarif ver. Ziyaretçi başka bir noktadan başlıyorsa yönü yeniden kontrol et. Tarifin işe yaraması için başlangıç noktası iki tarafça da bilinmelidir.
+
+Duyuruda yalnız bir renk kullanılmış.: Renge salon adı, kat ve anlaşılır bir yön bilgisi ekle.
+
+Sözlü anons duyulmamış.: Güncel varış bilgisini kişinin tercihine göre yazılı göster.
+
+Ziyaretçi basamaksız bir yol soruyor.: Başlangıçtan salona kadar kullanılabilir bağlantıyı tesis sorumlusundan doğrula.
+
+Örnek senaryo. Girişteki erişilebilirlik işareti bir asansörü gösteriyor. Görevli, asansörün bakımda olduğunu öğreniyor. Önceki tarifi tekrarlamak yerine tesis sorumlusuna aynı salona ulaşan kullanılabilir bir basamaksız yol olup olmadığını soruyor. Yanıt beklerken ziyaretçiye hangi bilgiyi kontrol ettiğini açıklıyor. Alternatif doğrulandığında nereden başlayacağını ve hangi katta hangi salonu arayacağını söylüyor.
+
+Önemli uyarı. Kişinin hangi tür desteği tercih ettiğini kendisine sor. Yardımcı aracı hareket ettirmek ya da kişiyi kolundan tutmak için bir yön tarifi istemiş olması yeterli gerekçe oluşturmaz. Eşlik önerin kabul edilirse kişinin tercih ettiği şekilde ilerle.
+
+Sınav ipucu. Bir işaretin bulunması ile işaret edilen yolun o anda kullanılabilmesi ayrı bilgilerdir. Soruda geçici kapanma varsa güncel durumu kimin doğruladığını ara.
+
+Ders özeti. Başlangıcı, varış yerini ve kullanılabilir yolu netleştir. Aynı güncel bilgiyi ziyaretçinin okuyabileceği, duyabileceği veya takip edebileceği biçimde aktar.

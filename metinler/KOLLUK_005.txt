@@ -1,0 +1,21 @@
+Olay Bildirimi ve İlk Bilgi Aktarımı.
+
+Olayın ilk bildiriminde konumu, gözlenen durumu ve acil yardım ihtiyacını açık biçimde aktarma.
+
+Bir iş merkezinde ziyaretçi sana merdiven boşluğunda bir kişinin yerde yattığını söylüyor. Kendi bulunduğun yer danışma masası. Telefonda yalnızca binanın adını verirsen ekip hangi merdivene gideceğini bilemez. İlk bildirimde yardım gereken bölümü belirgin kıl. Adrese ek olarak blok, kat, merdiven veya kullanılabilecek giriş bilgisini ver.
+
+Önemli uyarı. Acil yardım gereken olayda güvenli bir noktadan 112’yi ara. Olayın yerini, gözlediğin durumu, biliniyorsa etkilenen kişi sayısını ve süren tehlikeyi aktar. Tam adresi bilmiyorsan yakın bir cadde veya belirgin bir yapıyı tarif et. Eksik bilgiyi tamamlamak için aramayı geciktirme. Çağrı görevlisinin sorularını dinle ve hattı açık tut.
+
+Kendi gözlemin: B blok ikinci kat merdiven sahanlığında bir kişi görüyorum.
+
+Tanık anlatımı: Bir ziyaretçi kişinin merdivende düştüğünü söyledi.
+
+Henüz bilinmeyen: Düşüşün ne zaman olduğunu doğrulayamadık.
+
+Örnek senaryo. İlk aramada kişi B blokta bildirilir. Ardından görevli binada aynı numarayla işaretlenmiş iki merdiven olduğunu öğrenir. Çağrıda belirtilen adresi ve olayı referans vererek ekibin doğu merdivenine yönelmesi gerektiğini bildirir. Ana kapıdan bu merdivene geçiş kapalıysa kullanılabilir girişi tarif eder. İlk bilgiyle son bilgi arasındaki fark ekibin yanlış yerde arama yapmasını önler.
+
+Genel kolluğa iş birliği kapsamında bilgi aktarırken olayın sürüp sürmediğini ve hangi önlemlerin alındığını belirt. Örneğin sahanlığa ziyaretçi girişinin durdurulduğunu söylersen gelen ekip çevredeki düzeni bilir. Vardiya kaydına ilk bildirim saatini ve sonradan iletilen önemli değişiklikleri yaz. Bilgi başka birinden geldiyse kaynağını kayda geçir.
+
+Sınav ipucu. Soru, bir görgü tanığının sözünü içeriyorsa görevlinin hangi kısmı kendi gözlemiyle doğruladığını belirle. Bir kişinin yerde görüldüğünü söylemek ile düştüğünü kesinleştirmek farklı bilgilerdir. Bu ayrım, ekibin gözlemleri doğru değerlendirmesini sağlar.
+
+Ders özeti. Doğru konumu ve acil ihtiyacı hızla bildir. Gözlemi, tanık bilgisini ve belirsizliği açıkça aktar. Erişim veya kişi durumu değişirse ilk bildirimi güncelle.

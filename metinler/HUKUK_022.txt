@@ -1,0 +1,29 @@
+Kişisel Verilerin Korunması ve Gizlilik.
+
+Kamera görüntüleri ve ziyaretçi kayıtlarında hukuki dayanak, aydınlatma, erişim ve paylaşım.
+
+Görüntüyü izlemek de veri işlemedir.
+
+Vardiyada bir ziyaretçi, koridordaki kamera kaydının telefonuna gönderilmesini istiyor. Kaydı ekranda açmak, dışa aktarmak ve birine iletmek ayrı işlemlerdir. Her adımın görev amacı ve yetkisi değerlendirilir. Bir görüntüde talepte bulunan kişiyle birlikte başka ziyaretçiler de yer alabilir.
+
+6698 sayılı Kanun madde 3’e göre belirli veya belirlenebilir gerçek kişiyle ilgili bilgi kişisel veridir. Kişinin tanınabildiği kamera görüntüsü ile ziyaretçi adı ve giriş saati bu kapsama girebilir. Kaydı görüntüleme, saklama ve paylaşma da veri işleme kapsamındadır.
+
+Hukuki dayanak ve aydınlatma.
+
+M.4, verinin hukuka ve dürüstlük kurallarına uygun, belirli, açık ve meşru amaçla işlenmesini gerektirir. İşleme amaçla bağlantılı, sınırlı ve ölçülü olmalıdır. Veriler doğru olmalı ve gerektiğinde güncel tutulmalıdır ve yalnız mevzuatın öngördüğü veya amacın gerektirdiği süre boyunca saklanır. Kamera ve ziyaretçi kayıtları için kurum, işlemin somut amacını ve dayanağını belirler.
+
+M.5’teki koşullardan biri varsa açık rıza aranmadan işleme yapılabilir. Örneğin veri sorumlusunun meşru menfaati için zorunluluk, ilgili kişinin temel hak ve özgürlüklerine zarar verilmemesi şartına bağlıdır. M.10 gereğince veri toplanırken kim tarafından, hangi amaç ve hukuki sebeple, hangi yöntemle toplandığı ve aktarım ile başvuru hakları hakkında bilgi verilir.
+
+İzleme: Yalnızca görev kapsamındaki görüntülere yetkili hesapla eriş.
+
+Saklama: Kurumun hukuki dayanağa göre belirlediği süre ve saklama usulüne uy.
+
+Aktarım: Talebin kaynağını ve yetkisini kurumun kayıtlı süreci üzerinden doğrulat.
+
+Önemli uyarı. M.12 kapsamında hukuka aykırı erişimi önlemek ve veriyi korumak için tedbir alınır. Görevli kendi telefonuyla ekran görüntüsü çekmez ve kişisel mesajlaşma hesabından kayıt göndermez. Yetkisiz erişim veya paylaşım şüphesini kurumun belirlediği yetkili birime gecikmeden bildirir.
+
+Örnek senaryo. Bir ziyaretçi kendi görüntüsünü isterse talebi veri sorumlusunun başvuru kanalına yönlendir. Kişi madde 11 kapsamında verisinin işlenip işlenmediğini öğrenebilir ve buna ilişkin bilgi talep edebilir. Görüntüye ilişkin talebi değerlendirirken üçüncü kişilerin haklarını ve aktarım koşullarını veri sorumlusu inceler.
+
+Sınav ipucu. Aydınlatma, kişiye bilgi verme yükümlülüğüdür. Açık rıza, kanundaki işleme şartlarından biridir. Kamera uyarı levhası, aydınlatmanın bir parçası olabilir.
+
+Ders özeti. Amacı ve dayanağı belirlenmiş kayıtları yetkin kapsamında işle. Saklama kurallarına uy, paylaşım taleplerini kurumun yetkili kanalına yönlendir.

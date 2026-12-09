@@ -1,0 +1,33 @@
+Ece: Mert, bugün özel güvenlik sınavının kritik konularından biri olan iks rey cihazları ve radyasyon güvenliği üzerine konuşacağız, hazır mısın?
+
+Mert: Hazırım Ece, özellikle renk kodlarını ve cihazın nasıl çalıştığını çok merak ediyorum. Önce temel tanım ile başlayalım mı?
+
+Ece: Elbette. İks rey eşya kontrol cihazı, X ışınlarını kullanarak kapalı eşyanın içeriğine ilişkin görüntü üreten bir güvenlik sistemidir. Amacımız nesneyi imha etmek değil, görüntü bilgisinden yararlanmaktır.
+
+Mert: Peki çalışma ilkesi nedir?
+
+Ece: X-ışını tüpünün ürettiği iyonlaştırıcı ışınlar eşyadan geçer, algılayıcılardan gelen sinyaller bilgisayarda işlenir. Cihazda radyoaktif izotop yerine X-ışını tüpü bulunur. Sistem koruyucu kabin, tünel, taşıma bandı, algılama sistemi, monitör ve kontrol panelinden oluşur.
+
+Mert: Renkler konusuna gelelim, ekranda gördüğümüz turuncu, mavi ve yeşil ne anlama geliyor?
+
+Ece: Çift enerjili cihazlarda yapay renkler malzeme sınıflandırması yapar ancak gerçek rengi göstermez. Turuncu organik, mavi inorganik yani metal, yeşil ise karışık veya ara sınıf malzemeleri gösterir. Sınav için çok önemli bir uyarı: Renk, tek başına maddenin kesin kimyasal kimliğini veya tehlikeli olduğunu kanıtlamaz!
+
+Mert: Anladım, peki bu cihazları kullanırken radyasyon ve çalışma güvenliği için nelere dikkat etmeliyiz?
+
+Ece: Cihazı sadece eğitimli ve yetkilendirilmiş personel kullanmalıdır. Kesinlikle insan veya hayvan taranmaz, bant üzerine oturulmaz, tünele el uzatılmaz. Koruyucu perdeler hasarlıysa sorumluya bildirilmelidir. Cihaz çalışırken asla bakım yapılmaz. Acil durdurma düğmesinin yeri mutlaka bilinmelidir.
+
+Mert: Hukuki dayanağımız nedir peki?
+
+Ece: Beş bin yüz seksen sekiz sayılı kanun madde yedi bendi a, korunan alana girmek isteyenlerin eşyalarını iks reyden geçirme yetkimizi düzenler. Radyasyon güvenliğinde Nükleer Düzenleme Kurumu, kısaca NDK yetkilidir.
+
+Mert: Dozimetre hakkında ne bilmeliyiz?
+
+Ece: Dozimetre, kişinin maruz kaldığı radyasyon dozunu izleyen ölçüm aracıdır ve kullanım gerekleri düzenlemelerle belirlenir.
+
+Mert: Sınav için harika bir ipucu var mı?
+
+Ece: Sınav ipucu gelsin: İks rey iyonlaştırıcı X ışınıyla görüntü üretirken, metal dedektörü elektromanyetik metal algılaması yapar. Ayrıca Emniyet Genel Müdürlüğü'nün yüz ondördüncü temel sınavında cihazın çalışırken bakımının yapılmaması ve eğitimli personelce kullanılması sorulmuştur.
+
+Mert: Harika özetledin Ece, akılda tutma notumuzu da verelim o halde.
+
+Ece: İks rey görüntüler, renk yardımcı olur, görevli değerlendirir. Özetle; renkler yardımcı bilgidir, güvenli çalışma, operatör eğitimi ve hukuki değerlendirme esastır.

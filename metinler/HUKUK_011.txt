@@ -1,0 +1,37 @@
+Kimlik Sorma ve Cihazlarla Kontrol.
+
+Kimlik sorma yetkisinin yer ve etkinlik sınırı, cihazla giriş kontrolü, rıza ve kişisel verilerin korunması.
+
+Kimlik sorma ve cihazla kontrol aynı yetki mi?
+
+Bir konser girişindeki güvenlik görevlisi bilet ile kimlik belgesini karşılaştırabilir ve ziyaretçiyi güvenlik cihazlarıyla kontrol edebilir. Bir işyerinin girişindeki görevli de cihazlarla kontrol yapabilir; ancak 5188 sayılı Kanun’un kimlik sorma yetkisini her yerde geçerli kılmak doğru değildir. Kanunun 7. maddesindeki bentler bu ayrımı belirler.
+
+7/a – Korunan alanın girişi: Duyarlı kapı, dedektör ve iks rey veya benzeri cihazlarla kontrol; bu bentte kimlik sorma ayrıca sayılmamıştır.
+
+7/b – Toplantı, konser, spor karşılaşması, sahne gösterisi ve benzeri etkinlikler; cenaze ve düğün: Kimlik sorma ve cihazlarla kontrol.
+
+7/f – Hava meydanı, liman, gar, istasyon, terminal ve benzeri toplu ulaşım tesisleri: Kimlik sorma ve cihazlarla kontrol.
+
+Önemli uyarı. Kimlik sorma, kimlik belgesinin gösterilmesini isteme anlamındadır. Adli kimlik tespiti, kolluk veri tabanlarında sorgulama veya kimliği zorla alıkoyma yetkisi değildir. Kurumun hukuka uygun ziyaretçi kayıt ve erişim koşulları ayrı değerlendirilir; bunlar kendiliğinden 5188 madde 7/b veya f yetkisi oluşturmaz.
+
+Hangi cihaz neyi kontrol eder?
+
+Duyarlı kapı: kişinin metal nesne taşıyıp taşımadığına ilişkin uyarı üretir.
+
+El tipi dedektör: metal varlığının bulunduğu bölgeyi belirlemeye yardımcı olur.
+
+iks rey ve benzeri güvenlik sistemleri: eşyanın içeriğine ilişkin kontrol sağlar. Bu cihaz, kimlik tespiti yapmaz.
+
+Kişi kontrolü kabul etmezse.
+
+Adlî ve Önleme Aramaları Yönetmeliği madde 25’in son fıkrasına göre özel işletme, kurum ve teşebbüslerin girişlerindeki kontrol rızaya bağlıdır. Kontrolü kabul etmeyen kişi bu yerlere alınmaz. Özel kanunlarla düzenlenen farklı durumlar saklıdır.
+
+Görevli kontrolün amacını kısaca açıklamalı, ziyaretçiye saygılı yaklaşmalıdır. Sırf olağan giriş kontrolünü reddetmesi nedeniyle kişiye zorla arama yapamaz veya onu yakalayamaz. Başka bir kanuni müdahale sebebi varsa o sebep kendi şartlarına göre değerlendirilir.
+
+Örnek senaryo. Korunan özel işletmenin girişinde bir ziyaretçi cihaz kontrolünü kabul etmiyor. Görevli giriş koşulunu anlatır ve kişinin içeri girmesine izin vermez. Ziyaretçinin ayrılmasını sırf ret gerekçesiyle engellemez.
+
+Önemli uyarı. Kimliği görmek, kimlik belgesini kopyalama veya kişisel verileri amaç dışı saklama hakkı vermez. Anayasa madde 20 ve kişisel veri mevzuatındaki hukuki dayanak, amaç ve ölçülülük koşulları gözetilmelidir.
+
+Sınav ipucu. 7/a: cihazla kontrol. 7/b ve 7/f: kimlik sorma + cihazla kontrol. Rızaya dayalı olağan giriş kontrolünü reddetmek, zorla arama gerekçesi değildir.
+
+Ders özeti. Giriş kontrolünün hukuki dayanağını, yapıldığı yeri ve kullanılan yöntemi birlikte düşün. Kimlik sorma ile zorlayıcı kimlik tespiti farklıdır.

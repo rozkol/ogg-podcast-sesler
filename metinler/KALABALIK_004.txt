@@ -1,0 +1,21 @@
+Belirsizlikte Bilgi Arayışı.
+
+Çelişkili duyurular karşısında ziyaretçinin hangi bilgiye ihtiyaç duyduğunu bulmayı ve doğrulama sürerken kısa bir yanıt vermeyi öğren.
+
+Bir bilim şenliğinde iki veli danışmaya aynı soruyla geliyor. Çocuk atölyesinin saatinin değiştiğini duymuşlar. İlk veli bunu sınıfın mesaj grubunda okumuş, ikincisi ise bir arkadaşından duymuş. Görevli ayrıntıyı sorunca arkadaşın da aynı mesajın ekran görüntüsünü gördüğü anlaşılıyor. İki ayrı anlatım burada tek bir paylaşıma dayanıyor.
+
+Belirsizlik, kişinin karar vermek için ihtiyaç duyduğu bilgiyi henüz netleştiremediği durumdur. Bir ziyaretçi başlangıç saatini öğrenmek isterken diğeri elindeki biletin hangi oturumda geçerli olduğunu merak edebilir. Konuşmaya “Hangi atölyeye, hangi seans için kayıtlısınız?” sorusuyla başlamak, iki farklı soruya yanlışlıkla aynı yanıtı vermeyi önler.
+
+Başkalarının daha iyi bildiğini düşünen kişi, belirsizlik içinde onların davranışını ipucu olarak kullanabilir. Kapı önündeki sıraya katılması buna örnek olabilir. Ancak sıra, oturumun başlayacağı saati göstermez. Görevli doğru yanıtı araştırırken etkinliğin adını, oturum tarihini ve duyuruyu yayımlayan birimi kontrol eder. Önceki güne ait gerçek bir duyuru bugünkü soruya yanlış yanıt verebilir.
+
+İki telefonda aynı ekran görüntüsü var.: İki paylaşımın ilk kaynağı ortak olabilir.
+
+Organizatör başlangıcın ertelendiğini doğruladı.: Erteleme bilgisi aktarılabilir. Yeni saat ayrıca teyit gerektirir.
+
+Güncel saat yalnızca başka bir atölye için açıklandı.: Bu duyuru sorulan oturuma uygulanamaz.
+
+Örnek senaryo. Atölye sorumlusu ertelemeyi doğruluyor, yeni saatin henüz belirlenmediğini ve kesinleşince danışma panosuna yazılacağını söylüyor. Görevlinin yanıtı kısa olabilir. “Çocuk atölyesi ertelendi. Yeni başlangıç saati henüz belirlenmedi. Kesinleştiğinde burada, danışma panosunda görebilirsiniz.” Böylece veli, hangi kararın alındığını ve yeniden bilgi almak için nereye bakacağını biliyor.
+
+Sınav ipucu. Bir iddianın çok kişiden duyulması ile farklı kaynaklarca doğrulanması ayrı durumlardır. Soruda her aktarımın dayandığı ilk kaynağı ve duyurunun hangi oturumu kapsadığını ara.
+
+Ders özeti. Önce ziyaretçinin kararını etkileyen soruyu belirle. Eldeki bilginin kaynağını ve güncelliğini kontrol et. Açık kalan ayrıntıyı belirt ve doğrulanmış güncellemenin nereden öğrenileceğini söyle.

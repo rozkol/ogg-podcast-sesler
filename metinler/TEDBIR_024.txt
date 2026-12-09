@@ -1,0 +1,25 @@
+Güvenlik Tedbirleri Genel Tekrarı.
+
+Güvenlik Tedbirleri dersinin giriş, devriye, arama, emanet, bildirim ve acil durum karşılaştırmaları.
+
+Soru kökünde görev, dayanak ve işlem sırasını ara.
+
+Güvenlik Tedbirleri soruları bazen bir vardiya olayını, bazen bir kanuni yetkiyi veya teslim işlemini anlatır. Önce kimin ne yaptığını belirle. Ardından işlemin nerede ve ne zaman yapıldığını, hangi şartın gerçekleştiğini ve yetkili birime ne zaman bilgi verilmesi gerektiğini kontrol et.
+
+Nokta ve devriye: Nokta belirlenmiş yerde, devriye görev alanında hareket ederek gözlem ve bildirimdir.
+
+Giriş ve arama: M.7/a kanunda sayılan cihazlarla giriş kontrolüdür. Arama ve yakalama ayrı şartlara bağlıdır.
+
+Yakalama ve teslim: M.7/c, Ceza Muhakemesi Kanunu madde 90’a atıf yapar. M.9, gerekli olayda hızlı kolluk bildirimi ve kişi ile zapt edilen eşyanın teslimini düzenler.
+
+Emanet ve olay yeri: M.7/g aramada ortaya çıkan ilgili eşyaya ve derhal bildirime, madde 7/h olağan buluntu ve terk edilmiş eşyaya, madde 7/j olay yeri ve delilleri korumaya ilişkindir.
+
+Acil durum: Önce can güvenliğini değerlendir. 112’ye açık konumu ve gözlenen acil durumu aktar, planı ve yetkili yönlendirmeyi izle.
+
+Örnek senaryo. Ortak alanda olağan bir buluntu eşya ile tehlike şüphesi taşıyan bir paket aynı işlemle ele alınmaz. Birincisinde kurumun emanet usulü uygulanabilir. İkincisinde güvenli uzaklaşma, kişileri yönlendirme ve 112’ye bildirim önceliklidir. Olayla bağlantılı bir eşya söz konusuysa yetkili genel kollukla işlemin dayanağını ve teslimi gözet.
+
+Önemli uyarı. Sözlü bildirim, görev kaydı ve tutanak farklı amaçlara hizmet eder. Önce gerekli acil bildirimi yap. Ardından yer, zaman, gözlenen durum, alıcı ve yapılan işlemi uygun kayda geçir. Kişisel bilgileri görev amacı için gerekli ölçüde ve yetkili kanalda tut.
+
+Sınav ipucu. Bir soru iki işlem öneriyorsa önce hukuki yetkisi doğrulanabilen ve durumun aciliyetine uygun olanı seç. Kurum talimatı, genel kolluğa bildirim yükümlülüğünü veya kanuni yetki sınırını değiştirmez.
+
+Ders özeti. Can güvenliğini değerlendir, işlemin dayanağını belirle, yetkili birime zamanında bildir ve gerekli teslim ile kaydı tamamla.

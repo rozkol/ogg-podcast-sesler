@@ -1,0 +1,25 @@
+Ece: Merhaba Mert, bugün özel güvenlik görevlileri için kritik bir konu olan ilk yardımın tanımı, amaçları ve sınırlarını konuşacağız. Hazırsan başlayalım.
+
+Mert: Harika Ece, hazırım. Düşünsene, bir iş merkezinin girişindesin ve bir ziyaretçi aniden yere düşüyor. İlk dakikalardaki doğru karar hayat kurtarır, değil mi?
+
+Ece: Kesinlikle Mert. Önce çevrenin güvenliğini değerlendirmeliyiz, ardından acil yardım çağrısını sağlayıp gözlediğimiz durumu ekibe açıkça aktarmalıyız. İlkyardım Yönetmeliği madde dört / bir d bendine göre ilk yardım, ani hastalık veya yaralanma karşısında olay yerindeki olanaklarla yapılan müdahalelerdir.
+
+Mert: Peki bu müdahalenin temel amaçları nelerdir Ece? Sınavlarda da çıkıyor galiba.
+
+Ece: Kesinlikle sınav ipucu verelim o zaman. Soru ilk yardımın amacını soruyorsa üç şeye odaklanacağız: yaşamı korumak, sağlık durumunun kötüleşmesini önlemek ve iyileşmeye destek olmak. 
+
+Mert: Anladım. Peki bu süreçte ilaç veriliyor mu, yoksa sadece bildiğimiz kadarıyla mı müdahale ediyoruz?
+
+Ece: Çok önemli bir soru Mert! İlk yardım, ilaç vermeden ve öğrenilen becerileri kullanarak yapılan ilk destektir. Bir de belgeli ilkyardımcı tanımımız var; Yönetmeliğin madde dört / bir e bendine göre bu kişi, Bakanlık standartlarına uygun eğitim almış, belgesi bulunan ve eğitimi çerçevesinde uygulama yapabilen kişidir. Acil tedavi ise sağlık profesyonellerinin kendi mesleki yetkileriyle yürüttüğü tıbbi değerlendirme ve müdahaledir.
+
+Mert: Diyelim ki senaryodaki o ziyaretçi yere düştü ve yanındaki biri çantasından ilaç vermeyi önerdi. Biz ne yapacağız?
+
+Ece: Asla ilaç vermiyoruz Mert! Görevli olarak ziyaretçinin durumunu kendi gözlemlerimizle yüz on ikiye tarif ediyoruz ve çağrı görevlisinin yönlendirmesini izliyoruz. Bir ekip arkadaşımız ambulansın ulaşacağı kapıyı açık tutarken, varsa belgeli ilkyardımcı eğitimine uygun biçimde destek oluyor.
+
+Mert: Burada çok önemli bir uyarı olmalı, değil mi? Kesin tanı koymak yasak sanki.
+
+Ece: Kesinlikle uyarıyoruz! Kesin bir tanı söylemek yerine gördüğünü bildir. Mesela "yere düştü ve seslenince yanıt vermedi" de. Çağrı için ilkyardımcının gelmesini sakın bekletme. Sağlık ekibi ulaştığında da olayın saatini, ilk durumu, gözlenen değişiklikleri ve yapılan ilk desteği mutlaka paylaş.
+
+Mert: Özetle, olay yerindeki ilk destek profesyonel yardıma uzanan süreci güvenli yönetir. Güvenliği değerlendir, çağrıyı geciktirip kendi eğitim sınırının içinde kal, değil mi Ece?
+
+Ece: Ağzına sağlık Mert, tam olarak bu!

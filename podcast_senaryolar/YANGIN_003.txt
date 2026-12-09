@@ -1,0 +1,21 @@
+Mert: Herkese selam! Özel Güvenlik Görevlisi sınav hazırlık podcastimize hoş geldiniz Ece. Bugün yangın sınıfları ve temel kavramları konuşacağız, değil mi?
+
+Ece: Kesinlikle Mert. A, B, C, D ve F sınıflarını yanan maddeye göre ayırt etmeyi ve elektrik tehlikesini bilmek sınavda hayat kurtarır. Örneğin, aynı kafeteryadan iki farklı ihbar gelebilir. Birinde kâğıt peçete, diğerinde fritözdeki yağ yanar. Adres aynı olsa da yangın sınıfı farklıdır.
+
+Mert: Yani önce hangi maddenin yandığına bakacağız, öyle değil mi? Binanın amacı veya dumanın rengi tek başına sınıfı vermez.
+
+Ece: Kesinlikle. TS EN 2 standardına göre sınıflar harflerle gösterilir ama küçükten büyüğe bir tehlike sırası oluşturmaz. Kâğıt yangını büyüse bile B sınıfına dönüşmez, A sınıfı kalır.
+
+Mert: Harika bir detay. Peki sınıflar tam olarak neyi kapsıyor Ece?
+
+Ece: A sınıfı, kor oluşturan kâğıt veya ahşap gibi katıları kapsar. B sınıfı, makine yağı veya parafin gibi sıvı veya sıvılaşabilen katılarıdır. C sınıfı, doğal gaz gibi yanıcı gazlardır. D sınıfı, magnezyum gibi yanabilen metallerdir. F sınıfı ise fritözde yanan kızartma yağı gibi pişirme cihazlarındaki bitkisel veya hayvansal yağlardır.
+
+Mert: Anladım. Sınav için çok kritik bir ipucu var elimizde galiba, değil mi?
+
+Ece: Evet Mert! Sınav ipucu şu: Metal bir kaptaki kâğıt yanıyorsa, kap malzemesine bakıp D sınıfı seçme. D sınıfı için yanan maddenin kendisi metal olmalıdır. Benzer şekilde, soruda yalnızca yağ yazıyorsa bağlama bak; makine yağı ile kızartma yağı farklıdır.
+
+Mert: Peki ya elektrik tehlikesi ve uyarılar?
+
+Ece: Çok önemli bir uyarı verelim. Cihaz elektrikle çalışıyorsa bu ek bir tehlikedir. Görevli enerjinin kesildiğinden emin değilse kesildiğini söylemez; enerji durumunun bilinmediğini bildirir. Dumanı görüp ne yandığını bilmiyorsan tehlikeli alana yaklaşma, güvenli konumdan bir yüz on ikiyi ara ve gözlem ile başkasından aldığın bilgiyi ayır.
+
+Mert: Özetle; sınıf için yanan maddeyi, ihbar için yeri ve gözlenen durumu belirle, enerjili ekipman gibi ek tehlikeleri de mutlaka ayrıca bildir. Ağzına sağlık Ece!

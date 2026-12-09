@@ -1,0 +1,25 @@
+Ece: Herkese merhabası, özel güvenlik eğitim podcastimize hoş geldiniz Mert. Bugün hayat kurtaran kritik bir konuyu, Otomatik Eksternal Defibrilatör yani kısaca OED cihazını konuşacağız.
+
+Mert: Harika bir konu Ece, peki bu OED tam olarak nedir ve ne işe yarar?
+
+Ece: OED, ani kalp durmasında kalp ritmini analiz eden ve uygun ritimde elektrik şoku uygulayan ya da uygulamayı öneren taşınabilir bir cihazdır Mert. Yanıtsız ve normal solumayan kişide yüz on iki çağrısı ve temel yaşam desteği, OED’nin getirilmesini beklemeden hemen başlar.
+
+Mert: Anladım. Peki bu cihazı her güvenlik görevlisi ya da vatandaş kullanabilir mi? Yasal durumu nedir?
+
+Ece: Taşınabilir Otomatik Şok Cihazı Hakkında Yönetmelik madde yedi, fıkra bire göre cihazı sağlık meslek mensubu, ilk yardımcı ve halktan kurtarıcı kullanabilir. Aynı yönetmeliğin madde altı, fıkra iki hükümleri ise cihazın kolay erişilecek ve işaretle gösterilecek konumda bulundurulmasını düzenler.
+
+Mert: Çok net. Peki kullanım aşamaları nasıl işliyor?
+
+Ece: İlk adım aç ve dinle. Cihaz açılınca sesli veya görsel komutlarını izle. Bir yardımcı varsa elektrotlar hazırlanırken göğüs basısındaki kesintiyi kısa tutmalısın. İkinci adım elektrotları yerleştirme. Çıplak göğse cihazdaki çizime göre yapıştır. Tipik konumlar sağ köprücük kemiğinin altı ile göğsün sol yanı, koltuk altının aşağısıdır.
+
+Mert: Analiz ve şok aşaması nasıl peki?
+
+Ece: Analiz sırasında kimse kişiye kesinlikle dokunmasın. Şok komutu gelirse teması tekrar kontrol et. Yarı otomatik modelde komutla düğmeye basılır, tam otomatik model ise şoku kendisi verir. Şok verildiğinde veya cihaz şoku önermediğinde, cihazın komutuyla göğüs basısına hemen dön ve elektrotları yerinde bırak.
+
+Mert: Sınavlarda bu konuda sıkça soru geliyor mu Ece?
+
+Ece: Evet Mert, burası çok önemli bir sınav ipucu. Şok önerilmedi uyarısı, temel yaşam desteğinin sona ermesi gerektiğini kesinlikle göstermez. Sonraki komutu izle ve göğüs basısına dön. Ayrıca küçük çocuk ve bebeklerde cihazın çocuk modu veya uygun elektrotları varsa talimatını izle. Avrupa Resüsitasyon Konseyi iki bin yirmi beş önerisine göre, yirmi beş kilo altı çocuklarda çocuk modu varsa kullanılmalıdır ve elektrotlar birbirine değmemelidir.
+
+Mert: Örnek bir senaryo ile özetleyelim mi?
+
+Ece: Tabii ki. Bir iş merkezinde OED geldiğinde görevli cihazı açıyor, ekip arkadaşı analiz komutu verilene kadar basıya devam ediyor. Analizde herkes geri çekiliyor. Cihaz şok önermeyince görevli, cihazın sonraki komutuyla basıya hemen dönüyor. Özetle; OED’yi aç, elektrotları şemaya göre yerleştir, analiz ve şokta teması kes, komutla temel yaşam desteğine dön. Ağzına sağlık Mert, bir sonraki bölümde görüşmek üzere.

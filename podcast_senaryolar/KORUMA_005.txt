@@ -1,0 +1,19 @@
+Mert: Ece, bugün önleyici risk değerlendirmesini işleyeceğiz ama tehlike, risk ve ramak kala olay birbirine karışıyor gibi, bunu nasıl ayırt edeceğiz?
+
+Ece: Harika bir soru Mert. İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği madde dört tam da bunu açıklar. Tehlike, zarar verme potansiyelidir; risk ise o tehlikenin zararlı bir sonuca yol açma ihtimalidir. Ramak kala ise kıl payı atlatılan olaydır. Şöyle düşün: Yağmurlu bir günde toplantı alanının girişinde su birikiyor, bu bir tehlikedir. İnsanların kayıp düşmesi risk, bir ziyaretçinin kayıp dengesini yakalayıp yaralanmaması ise ramak kala olaydır.
+
+Mert: Anladım, peki biz ÖGG olarak sahada önceliği neye göre belirleyeceğiz?
+
+Ece: Olayın gerçekleşme olasılığı ile olası sonucun ciddiyetini birlikte düşünerek belirleyeceğiz Mert. Sınavda bunu sakın unutma! Süreç şöyle işler: Önce tehlikeyi ve etkilenenleri belirle, sonra geçici uygulamayı ve sorumluyu belirle. Yani görev kapsamına uygun şekilde uyarı yap ve teknik ekibe bildir. Ardından saat, gözlenen koşul ve alınan önlemi kaydet ve paylaş. En sonda da gözden geçir, yani zemin kurudu mu diye teyit et.
+
+Mert: Ya acil bir sağlık durumu olursa, mesela biri bayılacak gibi hissederse ne yapacağız?
+
+Ece: Sadece bildirmekle yetinmeyip kurumun ilk yardım desteğini isteyeceğiz. Bilinç veya normal solunum değişirse derhal bir yüz on iki’yi arayacağız. Unutma, acil ihtiyaç asla daha sonra yapılacak rutin risk kaydı için bekletilmez.
+
+Mert: Çok net. Peki dikkat etmemiz gereken kritik bir uyarı var mı?
+
+Ece: Var tabii, çok önemli bir sınav ipucu veriyorum: Gözlemde asla kişi hakkında varsayımda bulunmayacaksın, sadece koşulu ve olguyu kaydedeceksin. Bir de risk bildirimini, resmi ekibin çalışmasıyla karıştırma. Yönetmeliğin madde beş’i işverenin risk değerlendirmesi yapma veya yaptırma yükümlülüğünü düzenler, biz sadece somut bilgiyle bu sürece katkı sağlarız.
+
+Mert: Yani bir önlem işe yaradıysa bunu gözlemle doğrulayacağız, sorun sürüyorsa kaydı açık tutacağız, değil mi?
+
+Ece: Kesinlikle Mert, özetle zarar kaynağını belirle, kimin etkileneceğini düşün, uygun önlemi ve sorumluyu kaydet, koşullar değişirse önlemi yeniden kontrol et. Sınavda bu adımlar hayat kurtarır!

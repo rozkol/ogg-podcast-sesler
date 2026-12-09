@@ -1,0 +1,25 @@
+Ece: Herkese merhabası, ÖGG Eğitim Podcastine hoş geldiniz Mert. Bugün cihazların güvenli kullanımı konusunu işleyeceğiz. Hazırsan başlayalım.
+
+Mert: Merhaba Ece, hazırım. Ben hemen şunu sorayım; cihazı kullanmak da bir güvenlik görevi mi gerçekten?
+
+Ece: Kesinlikle Mert. Güvenlik cihazı çalışıyor gibi görünse bile hasar veya bakım eksikliği risk oluşturabilir. Görevimiz cihazı eğitimine ve talimatlara uygun kullanmak, sorunları bildirmektir. Kullanıcı kontrolü bizim işimiz, ama teknik bakım ve onarım yetkili personelin sorumluluğundadır.
+
+Mert: Anladım. Peki vardiyaya başlarken tam olarak ne yapacağız?
+
+Ece: Dış gövdede, kablolarda hasar var mı bakacağız. Göstergeleri kontrol edeceğiz ve önceki vardiyadan arıza bilgisi alacağız. Altı bin üç yüz otuz bir sayılı İş Sağlığı ve Güvenliği Kanunu madde on dokuza göre, çalışanlar cihazları eğitimine uygun kullanmalı, donanımları değiştirmemeli ve tehlikeyi derhâl bildirmelidir. Yetkin olmadığımız cihazı asla çalıştırmıyoruz.
+
+Mert: Peki cihazlara göre başlıca riskler neler Ece? Sınavda çıkabilir sanki buralar.
+
+Ece: Kesinlikle sınav ipucu vereyim: İks rey bagaj cihazında iyonlaştırıcı ışınım riski vardır, hasar varsa durdurup bildirilir. Turnike ve bariyerlerde hareketli parçalardan uzak durulur, acil geçişler engellenmez. Elektrikli cihazların hasarlı kablolarına müdahale edilmez. Kamera ağlarında ise yetkisiz erişimden kaçınılır.
+
+Mert: Çok önemli bir uyarı vardı sanki, bagaj iks reyine insan sokulmaz gibi?
+
+Ece: Kesinlikle! Bagaj tipi iks rey cihazına insan veya hayvan kesinlikle sokulmaz. Tünele el uzatılmaz, güvenlik kilitleri etkisiz hâle getirilmez. Arıza durumunda ise kendimizi koruyup kullanımı durduracağız, zamanını kaydedip sorumluya bildireceğiz ve yetkili onay olmadan cihazı asla yeniden devreye almayacağız.
+
+Mert: Mesela bir örnek senaryo versek nasıl olur?
+
+Ece: Şöyle Mert: Görevli, bagaj kontrol cihazının koruyucu saçaklarında hasar görürse asla kendi başına onarım yapmaz, cihazı durdurup radyasyondan korunma sorumlusuna bildirir ve teknik kontrolü bekler. Sınavda unutmayalım: Günlük kullanıcı kontrolü ile yetkili teknik bakım aynı şey değildir. Arıza karşısında güvenli durdurma, bildirme ve kayıt önceliklidir.
+
+Mert: Ağzına sağlık Ece. Özetle; kontrol et, güvenli kullan, sorun varsa bildir diyoruz.
+
+Ece: Aynen öyle Mert. Bir sonraki bölümde görüşmek üzere.

@@ -1,0 +1,21 @@
+Belirti, Gözlem ve Tanı Ayrımı.
+
+Kişinin bildirdiği belirtiyi, görevlinin doğrudan gözlemini ve klinik tanıyı ayırt etme.
+
+Bir ziyaretçi başının döndüğünü söylüyor ve oturmak istiyor. Görevli kişinin duvara tutunduğunu görüyor. Yakındaki biri madde kullanmış olabileceğini öne sürüyor. Bildirimde ziyaretçinin kendi anlatımı ile görevlinin gözlemini ayrı belirtmek, sağlık ekibine işe yarar bilgi verir. Çevredeki kişinin varsayımı ise durumu açıklamaya tek başına yetmez.
+
+Belirti, bu derste kişinin yaşadığını bildirdiği yakınmayı ifade eder. Gözlem, görevlinin doğrudan fark ettiği durumdur. Tanı, sağlık çalışanının öykü, muayene ve gerektiğinde tetkikleri değerlendirerek ulaştığı klinik sonuçtur. Örneğin baş dönmesi bir yakınma, kişinin iki kez sendelemesi bir gözlemdir. Bunların nedenini söylemek için sağlık değerlendirmesi gerekir.
+
+Kişinin bildirdiği belirti: Başının döndüğünü söyledi.
+
+Görevlinin gözlemi: Danışma önünde yürürken iki kez sendeledi.
+
+Henüz bilinmeyen: Belirtilerin başlangıç nedeni bilinmiyor.
+
+Örnek senaryo. Görevli ziyaretçinin ilk konuşmada sorulara yanıt verdiğini, kısa süre sonra bulunduğu yeri söyleyemediğini fark ediyor. Durumu 112’ye bildiriyor. Yer tarifine ek olarak değişikliği fark ettiği saati ve kişinin o anki yanıtını söylüyor. Ziyaretçinin bir yakını bilinen bir sağlık durumu hakkında bilgi verirse bilginin yakınından geldiğini belirtiyor.
+
+Önemli uyarı. Kan şekeri düşüklüğü, kafa travması ve başka sağlık sorunları ani bilinç değişikliğine yol açabilir. Madde kullandığından emin olmayı beklemek yardımı geciktirebilir. Ani bilinç bulanıklığı veya bilinç kaybı varsa 112’yi ara. Görüşme sırasında durum değişirse yeni gözlemi bildir ve çağrı görevlisinin yönlendirmesini izle.
+
+Sınav ipucu. Soruda kişinin söylediği, görevlinin gördüğü ve sağlık biriminin belirlediği bilgileri ayrı değerlendir. Bir gözlem saatini, belirtinin başladığı saat gibi kaydetme. Görevli ilk kez 14.20’de sendeleme gördüyse 14.20 gözlem zamanıdır. Başlangıç zamanı bilinmiyorsa kayda bunu yaz.
+
+Ders özeti. Belirtiyi kişiye, gözlemi gözlemciye dayandır. Nedeni bilinmeyen durumu açıkça ifade et. Acil değişikliği konum ve zaman bilgisiyle bildir.

@@ -1,0 +1,45 @@
+Yeni Nesil Güvenlik Teknolojileri.
+
+Yapay zekâ destekli video analizi, uçta işlem, bütünleşik yönetim ve veri güvenliği.
+
+Güvenlikte akıllı sistemler.
+
+Bir güvenlik merkezinde çok sayıda kamera ve alarm sistemi bulunabilir. Yeni nesil teknolojiler, cihazlardan gelen olay bilgisinin düzenlenmesine ve görevlinin dikkatini değerlendirilmesi gereken durumlara yöneltmesine yardımcı olur. Bu teknolojiler klasik kamera, alarm ve geçiş kontrolü görevlerini ortadan kaldırmaz; onların daha bütünleşik kullanılmasını destekler.
+
+Video analitiği, kamera görüntülerindeki belirli özellikleri yazılım aracılığıyla değerlendiren ve tanımlanmış durumlarda olay bilgisi üretebilen teknolojidir.
+
+Güncel teknoloji örnekleri.
+
+Yapay zekâ destekli analiz: Örneğin insan veya araç sınıflandırması ve sayım yapabilir.
+
+Uçta işlem (edge): Verinin kamera veya uç cihazda işlenmesini sağlar.
+
+Merkezi analiz: Veri, sunucu gibi merkezi bir sistemde değerlendirilir.
+
+Bütünleşik yönetim: Kamera, erişim ve alarm olaylarının birlikte izlenmesine yardımcı olur.
+
+Mobil kimlik bilgisi: Uyumlu geçiş sisteminde yetkilendirilmiş mobil kimlik kullanılabilir.
+
+Video analizi, kişinin kimliğini veya niyetini kesin olarak belirleyen bir araç değildir. Görüntü kalitesi, ortam ve sistemin tasarımı sonuçları etkileyebilir. Örneğin bir sistem belirli bir nesne türünü tanıyabilir ancak tek başına o nesnenin hukuki niteliğini veya kişinin davranışının suç oluşturduğunu belirleyemez.
+
+Sınav ipucu. Nesne sınıflandırması kimlik tespiti değildir. Uçta analiz işlemin cihazda yapılmasıdır; merkezi analiz ise ayrı bir sunucuda yapılabilir.
+
+Veri güvenliği ve insan denetimi.
+
+6698 sayılı Kanun madde 4 uyarınca kişisel verilerin işlenmesi amaca bağlı, sınırlı ve ölçülü olmalıdır. madde 12 uyarınca veri sorumlusu, hukuka aykırı erişimi ve işlemeyi önlemek, veriyi korumak için uygun teknik ve idari önlemleri almakla yükümlüdür.
+
+Yalnızca görevin için tanımlanan kullanıcı hesabını ve yetkileri kullan.
+
+Parolanı başkalarıyla paylaşma; şüpheli erişimi sorumlu birime bildir.
+
+Yazılım güncellemesi ve yapılandırma değişikliklerini yetkili teknik birime bırak.
+
+Otomatik bildirimleri görev talimatı doğrultusunda değerlendir; görüntüleri yetkisiz paylaşma.
+
+Örnek senaryo. Bir video analizi yazılımı olay uyarısı üretir. Görevli ekrandaki bilgiyi inceler, otomatik sınıflandırmayı kesin hüküm olarak kabul etmez ve gerekli bilgileri görev planına uygun şekilde sorumlu kişiye aktarır.
+
+Önemli uyarı. Teknolojinin yeni veya yapay zekâ destekli olması sınırsız veri toplama ya da gözetim yetkisi vermez. Her uygulama ilgili veri işleme şartları ve yetki sınırları bakımından değerlendirilmelidir.
+
+Akılda tutma notu. Yazılım önerir, görevli değerlendirir, yetki sınırı değişmez.
+
+Ders özeti. Yeni teknolojiler veriyi işleyip olay bilgisini düzenler. Uçta ve merkezi işleme farklı mimarilerdir. Akıllı güvenlik, güvenli erişim, insan denetimi ve kişisel veri korumasıyla birlikte ele alınmalıdır.

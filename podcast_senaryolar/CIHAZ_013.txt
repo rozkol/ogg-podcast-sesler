@@ -1,0 +1,25 @@
+Ece: Herkese merhaba ÖGG Dostları podcastine hoş geldiniz Mert, bugün seninle yeni nesil güvenlik teknolojilerini ve yapay zekâ destekli sistemleri konuşacağız. Hazır mısın?
+
+Mert: Merhaba Ece, hazırım! Kameralar, alarmlar artık çok akıllı diyorlar ama klasik yöntemler tamamen kalktı mı, merak ediyorum.
+
+Ece: Kesinlikle kalkmadı Mert! Klasik kamera, alarm ve geçiş kontrolü görevleri devam ediyor; yeni nesil teknolojiler bunların daha bütünleşik kullanılmasını destekliyor. Güvenlik merkezinde çok sayıda cihaz varsa, bu sistemler olay bilgisini düzenleyip görevlinin dikkatini gerçek durumlara yöneltiyor.
+
+Mert: Anladım, peki bu video analitiği tam olarak ne yapıyor?
+
+Ece: Kamera görüntülerindeki belirli özellikleri yazılım aracılığıyla değerlendirip tanımlanmış durumlarda olay bilgisi üretiyor. Güncel örnekler arasında yapay zekâ destekli insan veya araç sınıflandırması ve sayımı var. İşlem verinin çıktığı cihazda yapılırsa uçta işlem, ayrı bir sunucuda değerlendirilirse merkezi analiz adını alıyor. Ayrıca kamera, erişim ve alarm olaylarını birlikte izleyen bütünleşik yönetim ve mobil kimlik bilgisi de güncel teknolojiler arasında.
+
+Mert: Sınavda buradan soru gelir mi Ece, ipucu var mı?
+
+Ece: Elbette! Sınav ipucu olarak şunu unutmayalım: Nesne sınıflandırması asla kimlik tespiti değildir! Uçta analiz işlemin cihazda yapılmasıdır, merkezi analiz ise ayrı bir sunucuda yapılır. Ayrıca video analizi kişinin kimliğini veya niyetini kesin belirlemez. Sistem bir nesneyi tanır ama tek başına o nesnenin hukuki niteliğini veya suç oluşturup oluşturmadığını belirleyemez.
+
+Mert: Peki ya kişisel verilerin korunması ve güvenlik kuralları?
+
+Ece: Çok kritik bir noktaya değindin Mert. Altı bin altı yüz doksan sekiz sayılı Kanun madde dört uyarınca kişisel verilerin işlenmesi amaca bağlı, sınırlı ve ölçülü olmalıdır. Madde on iki uyarınca da veri sorumlusu, hukuka aykırı erişimi önlemek için uygun teknik ve idari önlemleri almakla yükümlüdür. ÖGG olarak yalnızca kendi görev hesabını kullanmalı, parolayı paylaşmamalı, güncellemeleri teknik birime bırakmalıyız.
+
+Mert: Önemli bir uyarı var mı bu konuda?
+
+Ece: Var! Teknolojinin yapay zekâ destekli olması bize sınırsız veri toplama ya da gözetim yetkisi vermez! Akılda tutma notumuz şu: Yazılım önerir, görevli değerlendirir, yetki sınırı asla değişmez. Yeni teknolojiler veriyi işler ama akıllı güvenlik her zaman insan denetimi ve veri korumasıyla birlikte ele alınır.
+
+Mert: Ağzına sağlık Ece, harika bir özet oldu!
+
+Ece: Rica ederim Mert, bir sonraki bölümde görüşmek üzere hoşça kalın!

@@ -1,0 +1,21 @@
+Sıra ve Bekleme Alanlarında İletişim.
+
+Bekleyen ziyaretçiye doğru sırayı, gecikmeyle ilgili bilinenleri ve güncellemeyi nereden alacağını açıklamayı öğren.
+
+Bir konserin bilet teslim masasında kuyruk oluşuyor. Bekleyen bir ziyaretçi telefonundaki bileti gösterip “Bunu da buradan mı alacağım?” diye soruyor. Görevli yalnızca “Sıraya geçin” derse ziyaretçi gereksiz yere bekleyebilir. İlk soru kişinin hangi işlemi yapmak istediğidir. Basılı bilet teslimi, yeni bilet satışı ve elektronik biletle giriş farklı işlemler olabilir.
+
+Sırayı işlemin adıyla tarif et.
+
+O günkü uygulamayı sorumlu birimden doğrula. Ziyaretçiye bulunduğu sırada hangi işlemin yapıldığını ve kendi işlemi için nereye başvuracağını söyle. “Bu sıra basılı bilet teslimi için. Elektronik biletiniz hazırsa giriş görevlisine gösterebilirsiniz” ifadesi, ziyaretçinin sıra değiştirmeden önce karar vermesini sağlar. Yalnızca sağ veya sol demek, kişi farklı bir yöne baktığında karışıklığa yol açabilir.
+
+Bu sırada ne yapılıyor?: Sorumlu birimin doğruladığı işlem adını ve başvuru yerini söyle.
+
+Kaç dakika bekleyeceğim?: Güncel tahmin verilmişse tahmin olduğunu belirt. Süre bilinmiyorsa kesin saat verme.
+
+Sıramın atlandığını düşünüyorum. Kime söyleyebilirim?: İtirazı dinle ve sırayı incelemeye yetkili görevliyi belirt.
+
+Örnek senaryo. Bilet teslimi geçici olarak duruyor. Masa sorumlusu yeni bilginin saat 18.15’te panoya yazılacağını bildiriyor. Görevli, “Bilet teslimine ara verildi. Sonraki açıklamayı 18.15’te bu panoda görebilirsiniz” diyor. Bir ziyaretçi bunu teslimin başlayacağı saat olarak anladığında görevli ayrımı açıklıyor. Yeniden başlama saati henüz belli değil, 18.15 yalnızca duyurunun saati.
+
+Önemli uyarı. Aynı sorunun sıranın arkasında tekrar sorulması, ilk açıklamanın oraya ulaşmadığını düşündürebilir. Bekleyenlere hangi bilgiyi aldıklarını sor. Gerekirse güncel mesajı yeniden ilet veya yazılı duyuruyu göster. Bir kişinin sıra itirazını başkalarının önünde tartışmak yerine olayın hangi işlem sırasında yaşandığını öğrenip sorumluya aktar.
+
+Ders özeti. Bekleyen kişinin yapacağı işlemi netleştir. Doğrulanmış bilgiyi kısa bir cümleyle ver. Süre kesinleşmediyse güncellemenin yerini ve varsa açıklama saatini belirt.

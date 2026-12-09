@@ -1,0 +1,49 @@
+Genel Tekrar ve Karşılaştırmalar.
+
+Güvenlik cihazlarının temel işlevleri, sınavda karıştırılan kavramlar, yetki ve güvenli kullanımın karşılaştırmalı tekrarı.
+
+Bir cihaz, bir temel işlev.
+
+Bir tesiste aynı anda duyarlı kapı, bagaj kontrol cihazı, kamera, kart okuyucu ve alarm bulunabilir. Sınavda cihazların birbirine benzeyen adları değil, hangi ihtiyacı karşıladıkları önemlidir. Önce cihazın neyi algıladığını, hangi bilgiyi ürettiğini ve bu bilginin görevliye ne sağladığını düşün.
+
+Kapı tipi metal dedektörü: Kişi üzerinde metal varlığına ilişkin uyarı.
+
+El tipi metal dedektörü: Metal nesnenin bulunduğu bölgenin belirlenmesine yardımcı olma.
+
+iks rey: X ışınlarıyla eşya içeriğine ilişkin görüntü üretme.
+
+kapalı devre kamera sistemi: Görüntü izleme; uygun donanımla kayıt.
+
+CACS / kartlı geçiş: Tanımlı erişim haklarını değerlendirme ve geçişi yönetme.
+
+Alarm: Algılanan olay hakkında bildirim üretme.
+
+Sınavda karıştırılan kavramlar.
+
+DVR genellikle analog kamera görüntülerini kaydeder; NVR ağ üzerinden gelen IP kamera görüntülerini kaydeder. Her ikisi de kayıt cihazıdır.
+
+Dome bir kamera gövde biçimidir; PTZ yatay ve dikey hareket ile yakınlaştırma özelliklerini anlatır. Bu özellikler aynı cihazda birleşebilir.
+
+Kart okuyucu kimlik bilgisini okur; kontrol ünitesi erişim kararını işler. Turnike fiziksel geçişi düzenler.
+
+Biyometrik doğrulama, kişiye özgü özellikleri kullanır. 6698 sayılı Kanun madde 6 kapsamında biyometrik veri özel nitelikli kişisel veridir.
+
+PIR hareketle ilişkili kızılötesi ışınım değişimlerini algılar; siren uyarı verir. Çit fiziksel engel, çit sensörü elektronik algılama aracıdır.
+
+EDS patlayıcı tespit sistemi, ETD patlayıcı iz tespit cihazıdır. İz tespit cihazları tasarımlarına göre başka madde gruplarına da yönelik olabilir.
+
+Sınav ipucu. Video analitiği görüntüyü yazılımla değerlendirir. Nesne sınıflandırması kimlik tespiti değildir. Akıllı cihazın uyarısı tek başına suçun kanıtı sayılmaz.
+
+Yetki, güvenlik ve kayıt.
+
+5188 sayılı Kanun madde 7/a, korunan alana girişte duyarlı kapı, dedektör ve iks rey veya benzeri araçlarla kontrolü düzenler. madde 9 uyarınca yetkiler görev süresi ve görev alanıyla sınırlıdır. Bu düzenleme genel ve sınırsız arama yetkisi vermez.
+
+Örnek senaryo. Bir cihaz uyarı verdiğinde görevli önce bilgiyi ve durumu değerlendirir. Kişinin suçlu olduğunu varsaymadan görev planına uygun hareket eder, gerekli bildirimleri yapar ve ilgili olay kaydını güvenli biçimde tutar. Şüpheli veya tehlikeli nesneye kendi başına müdahale etmez.
+
+Önemli uyarı. Bagaj tipi iks rey cihazı insan veya hayvan kontrolü için kullanılmaz. Ciddi tehlike veya arızada güvenli durdurma ve bildirim esastır. Koruyucu donanımı etkisizleştirme; onarımı yetkili teknik personele bırak.
+
+Önemli uyarı. 6698 sayılı Kanun madde 12 gereğince veri sorumlusu kişisel verilerin güvenliğine yönelik tedbirleri almakla yükümlüdür. Görevli görüntüleri, geçiş kayıtlarını ve biyometrik verileri yetkisiz kişilerle paylaşmamalıdır.
+
+Akılda tutma notu. Metal → dedektör; eşya görüntüsü → iks rey; alan görüntüsü → kapalı devre kamera sistemi; yetki → geçiş kontrolü; olay → alarm.
+
+Ders özeti. Güvenlik araçları farklı işlevleriyle birbirini tamamlar. Cihaz algılar ve bilgi üretir; görevli değerlendirir, güvenliği gözetir ve yetkisi dâhilinde hareket eder.

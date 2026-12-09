@@ -1,0 +1,23 @@
+Olay Bildirimi, Görev Kaydı ve Tutanak.
+
+Sözlü bildirim, vardiya kaydı ve tutanağın amaçları, olguya dayalı yazım ve teslim izlenebilirliği.
+
+Aynı olay üç farklı kayıtta yer alabilir.
+
+Bir ziyaretçi girişte kayıp eşya bildirdi. Görevli önce ilgili birime haber verdi. Olay devam ettiği için vardiya kaydına takip bilgisini ekledi. Eşyanın yetkili kişiye teslimi ayrıca kayıt gerektiriyorsa, bu işlem için düzenlenen belgeye zamanı, eşyayı ve teslimi alan kişiyi yazdı.
+
+Olay bildirimi: Yetkili alıcıyı zamanında haberdar eder. Yer, zaman ve acil ihtiyaç açık söylenir.
+
+Görev kaydı: Vardiyada yapılan işlemlerin ve açık işlerin izlenmesini sağlar.
+
+Tutanak: Belirli bir olay ya da işlemle ilgili olguları, tarafları ve sonucu yazılı olarak kayıt altına alır.
+
+5188 madde 9’da, zor kullanma veya yakalama yetkilerinin kullanılmasını gerektiren olayların yetkili genel kolluğa en hızlı yolla bildirilmesi öngörülür. Uygulama Yönetmeliği madde 14, ilgili aramalarda yakalanan kişilerin veya alınan eşyaların genel kolluğa tutanakla teslimini düzenler. Acil bildirim, tutanak tamamlanana kadar ertelenmez.
+
+Kayıtta tarih, yer ve saat belirt. Olayı doğrudan gördüysen somut biçimde yaz. Başkasından öğrendiysen kaynağı açıkla. Bildirim saati ile olay saati farklı olabilir. Teslim varsa teslim alan birimi, teslim zamanını ve teslim edilenin tanımını kayda geçir. Kullanılan imza ve kayıt usulünü kurumun geçerli formuna ve ilgili mevzuata göre uygula.
+
+Örnek senaryo. 14.05’te danışmada kayıp eşya bildirildi. 14.08’de yetkili birime haber verildi. Bir ziyaretçinin aktardığı bilgi kayda kaynak belirtilerek eklendi. Böylece ilk bildirim, yapılan işlem ve henüz doğrulanmamış bilgi ayrı ayrı anlaşılır.
+
+Önemli uyarı. Kişisel veriler gerekli olduğu ölçüde, yetkili kayıt sisteminde işlenir. Ceza Muhakemesi Kanunu madde 169’daki adli soruşturma tutanağı, kurum içi görev kaydından farklı bir usule tabidir.
+
+Ders özeti. Önce gereken bildirimi yap. Sonra ilgili kayıt türünde olayı, olgunun kaynağını, işlemin saatini ve varsa teslim bilgisini açıkça yaz.

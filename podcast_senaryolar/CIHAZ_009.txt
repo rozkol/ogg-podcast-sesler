@@ -1,0 +1,15 @@
+Ece: Herkese merhaba ÖGG Dostları podcastine hoş geldiniz Mert, bugün biyometrik güvenlik sistemlerini işleyeceğiz hazır mısın
+Mert: Hazırım Ece, kart veya şifre yerine parmak izi ya da yüz kullanıyoruz ama bu veriler serbestçe toplanamaz değil mi, mahremiyet önemli
+Ece: Kesinlikle öyle Mert, biyometrik tanıma kişinin fiziksel veya davranışsal özellikleriyle otomatik kimlik doğrulama ya da tanımlama yapılmasıdır başlıca yöntemlerimiz parmak izi, yüz tanıma, iris tanıma, retina tanıma ve damar tanımadır
+Mert: Sınav için notumu alıyorum hemen, iris gözün önü, retina ise gözün arkasındaki damar tabakasıdır, asla karıştırmıyoruz
+Ece: Harika bir sınav ipucu yakaladın Mert, peki sistem nasıl karar verir biliyor musun kayıt sırasında sayısal bir referans şablon oluşturulur ve sonraki ölçüm bununla karşılaştırılır, ancak bu bir benzerlik değerlendirmesidir mutlak kesinlik değildir
+Mert: Yani doğrulama birbirlik, tanımlama ise bire çok karşılaştırmadır doğru mu anladım
+Ece: Aynen öyle, bir kişiye ait iki ölçümün eşleşmemesi hatalı eşleşmemedir, farklı kişilerin eşleşmesi ise hatalı eşleşmedir ve unutma, biyometrik eşleşme tek başına geçiş yetkisi vermez, yetki ayrıca kontrol edilir
+Mert: Hukuki boyutu nedir Ece, bu veriler hassas olmalı
+Ece: Kesinlikle altı bin altı yüz doksan sekiz sayılı kanun madde altı uyarınca biyometrik veri özel nitelikli kişisel veridir, sayısal şablon da bu niteliğini korur, ayrıca madde dört gereği ölçülü olmalıyız ve madde on ikiye göre veri güvenliğini sağlamalıyız
+Mert: Çok kritik bir uyarı vardı sanki, mesai takibiyle ilgili miydi
+Ece: Evet Mert, Kişisel Verileri Koruma Kurulunun yirmi dokuz sıfır dört iki bin yirmi altı tarihli iki bin yirmi altı bindokuzyüz yirmi bir sayılı ilke kararına göre yalnızca mesai takibi için biyometrik veri işlemek, açık rıza olsa bile ölçülülük şartını karşılamaz, mutlaka kart veya pin gibi alternatifler kullanılmalıdır
+Mert: Çok net, peki bir ziyaretçi başarısız olursa ne yapacağız
+Ece: Görevli asla kişiyi suçlamaz, onaylı alternatif doğrulama sürecini uygular, sonucu yetkili birime bildirir ve asla kendi telefonuna bu verileri kaydetmez
+Mert: Harika özetledin Ece, kimlik kim, yetki girebilir mi, veri hangi amaçla ve hukuki şartla sorusunu unutmuyoruz
+Ece: Ağzına sağlık Mert, bir sonraki bölümde görüşmek üzere hoşça kalın arkadaşlar

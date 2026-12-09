@@ -1,0 +1,23 @@
+Yakalanan Kişinin Genel Kolluğa Teslimi.
+
+Yakalama sonrasında genel kolluğa bildirim, kişinin teslimi ve teslim bilgilerinin kaydı.
+
+Bir tesisin güvenlik görevlisi, kanuni koşulların oluştuğu bir olayda bir kişiyi yakalamış ve genel kolluğa haber vermiştir. Ekip geldiğinde olayın başlangıcını görmemiştir. Görevlinin ilk gözlemi, hangi saatte bildirim yaptığı ve kişinin o andaki durumu ekibin devralacağı bilgilerin temelini oluşturur.
+
+5188 sayılı Kanun’un 9. maddesine göre zor kullanma ve yakalama yetkilerinin kullanılmasını gerektiren olaylar, en hızlı iletişim aracıyla yetkili genel kolluğa bildirilir. Yakalanan kişi ve zapt edilen eşya genel kolluğa teslim edilir. Ekip gelmeden önce ayrıntılı bir kayıt hazırlamak, ilk bildirimi geciktirmek için gerekçe oluşturmaz.
+
+Yer ve saat: Yakalamanın gerçekleştiği yer, bilinen saat ve bildirim zamanı ayrı aktarılır.
+
+Yakalama nedeni: Somut gözlem ve varsa tanığın verdiği bilgi belirtilir.
+
+Kişinin durumu: Gözlenen sağlık durumu ve sağlanan yardım aktarılır.
+
+Teslim kaydı: Teslimin zamanı ve teslim alan birim kaydedilir.
+
+Örnek senaryo. Teslim sırasında görevli, olayın bir bölümünü kendisinin gördüğünü, kalan bilgiyi ise bir çalışandan aldığını açıklar. Kişi elinin ağrıdığını söylemiştir. Görevli bu beyanı ve varsa sağlık ekibinin yaptığı müdahaleyi genel kolluğa bildirir. Kendi gözlemiyle tıbbi değerlendirme yapmaya çalışmaz. Olayla ilişkili olarak teslim edilecek eşya varsa onu da kayıtla eşleştirir.
+
+Önemli uyarı. Yakalama ile gözaltı, Ceza Muhakemesi Kanunu’nun 90 ve 91. maddelerinde ayrı işlemler olarak düzenlenir. Özel güvenlik görevlisinin buradaki görevi yetkili genel kolluğa bildirim ve teslimdir. Kişinin onurunu ve mahremiyetini koru. Olayı merak eden ziyaretçilere kişinin görüntüsünü veya kimlik bilgilerini yayma.
+
+Sınav ipucu. Bir soruda teslim zamanını ararken bildirim saatiyle ekibin kişiyi fiilen devraldığı saati ayır. Örneğin telefonla bildirim saat 18.05’te, teslim 18.15’te gerçekleşmişse kayıt iki zamanı da kendi adıyla gösterir.
+
+Ders özeti. Yetkili genel kolluğa hızlı bildirim yap. Kişiyi ve varsa zapt edilen eşyayı teslim et. Ekibe somut gözlemleri, sağlık bilgisini ve işlem zamanlarını aktar.

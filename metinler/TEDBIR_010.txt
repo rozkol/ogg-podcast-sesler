@@ -1,0 +1,25 @@
+Kontrol Talebinin Reddedilmesi ve Yönlendirme.
+
+Giriş kontrolüne itirazın karşılanması, güvenli yönlendirme ve yakalama sınırının ayırt edilmesi.
+
+Giriş koşulu karşılanmadığında ne yaparsın?
+
+Bir ziyaretçi randevusu olduğunu söylüyor ama girişte uygulanacak cihaz kontrolüne katılmak istemiyor. İlk adım, itirazı dinlemek ve hangi kontrolün gerekli olduğunu anlaşılır biçimde açıklamaktır. Randevu teyidi, güvenlik kontrolü ve kişinin ayrılma isteği ayrı değerlendirilir.
+
+5188 madde 7/a, koruma ve güvenliği sağlanan alana girişte belirli cihazlarla kontrol yetkisi verir. Yetki, madde 9’daki genel kurala göre görevli olunan süre ve görev alanında kullanılır. Uygulanan giriş koşulu hukuka uygun olmalı ve kurumun yetkili usulüne dayanmalıdır.
+
+Kişi kontrolün nedenini soruyor: Talep edilen işlemi ve geçerli giriş koşulunu kısaca açıkla.
+
+Kişi kontrolü reddediyor: Girişin tamamlanamayacağını bildir. Varsa hukuka uygun alternatif usulü yetkili birimden doğrula.
+
+Kişi ayrılmak istiyor: Yalnız ret gerekçesiyle kişiyi alıkoyma. Ayrı bir kanuni neden varsa kendi şartlarıyla değerlendir.
+
+Kişi cihaz kullanımına ilişkin bir gereksinim bildiriyor: Kurumun bu durum için belirlediği erişilebilir ve hukuka uygun yönlendirmeyi uygula.
+
+Örnek senaryo. Bir ziyaretçi çantasının cihazdan geçirilmesine itiraz ediyor. Görevli, işlemi açıklayıp yetkili giriş birimiyle görüşme seçeneğini sunuyor. Ziyaretçi ayrılmaya karar verince görevli yalnızca kontrolü reddetmesi nedeniyle ayrılmasına engel olmuyor. Kurumun bildirim usulü gerektiriyorsa gördüğü durumu ve yaptığı yönlendirmeyi kaydediyor.
+
+Önemli uyarı. Cihaz uyarısı veya kontrolün reddi, kişinin suç işlediğinin kesin kanıtı olarak yazılmaz. Yetkili birime iletilen kayıtta yer, zaman, istenen kontrol ve kişinin gözlenen davranışı belirtilir. Genel güvenlik ve kamu düzeni bozulduğunda Uygulama Yönetmeliği madde 13 uyarınca yetkili genel kolluğa derhal bildirim yapılır.
+
+Sınav ipucu. Soruda kişi giriş koşulunu reddediyorsa öncelikle giriş işleminin sonucu ve yönlendirme değerlendirilir. Yakalama sorusu için Ceza Muhakemesi Kanunu madde 90 veya 5188’deki ilgili başka bir kanuni neden ayrıca aranır.
+
+Ders özeti. Kuralı açıkla, varsa uygun yönlendirmeyi doğrula, kanuni şartlara göre hareket et ve gereken bildirimi nesnel biçimde kaydet.

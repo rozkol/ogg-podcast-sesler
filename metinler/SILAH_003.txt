@@ -1,0 +1,21 @@
+Silahlı Göreve İlişkin Eğitim ve Belgelendirme.
+
+Özel güvenlik eğitimi, çalışma izni ve kimlik kartının idari işlevlerini ayırt etme.
+
+Bir kurumun personel sorumlusu yeni vardiya listesini hazırlıyor. Bir çalışanın eğitim sertifikası dosyada bulunuyor. Kimlik kartına ilişkin bilgi ise henüz doğrulanmamış. İşe başlamadan önce sorumlu, her belgenin neyi gösterdiğini kontrol ediyor. Eğitimde başarı, çalışma izni ve kimlik kartında belirtilen görev niteliği personel dosyasında farklı sorulara yanıt verir.
+
+5188 sayılı Kanun’un 14. maddesi özel güvenlik eğitimini düzenler. 11. madde çalışma iznine ilişkin koşulları belirler ve iznin valilikçe verilmesini öngörür. 12. madde uyarınca özel güvenlik görevlilerine valilikçe kimlik kartı verilir. Kartta görevlinin silahlı veya silahsız olduğu belirtilir. Belgelendirme sorularında önce sorulan işlemin hangi maddeye ait olduğunu belirle.
+
+Eğitim sertifikası: Hangi eğitim başarıyla tamamlandı?
+
+Çalışma izni: Yetkili makam çalışma izni verdi mi?
+
+Özel güvenlik kimlik kartı: Görevlinin kimliği ve belgelenen görev niteliği nedir?
+
+Örnek senaryo. Vardiya listesiyle karttaki görev niteliği arasında uyumsuzluk görülüyor. Sorumlu, listeyi hazırlayan birime hangi kaydın uyuşmadığını bildiriyor. Kart bilgilerini doğrulayıp görevlendirmeyi yeniden değerlendiriyor. Belgenin tamamını ortak mesaj grubuna göndermek yerine görevle ilgili uyuşmazlığı ilgili kişiye aktarıyor. Böylece hem kayıt tutarlı kalıyor hem de kişisel bilgiler gereksiz yere dolaşıma girmiyor.
+
+Önemli uyarı. Görevlendirme öncesinde personel belgesindeki bilgiyi hizmete ilişkin izin kapsamıyla birlikte değerlendir. Personelin kimliğindeki statü ile hizmet yerindeki izin ayrı idari konulardır. Dosyada güncelleme bekleyen bir belge varsa kimin takip edeceğini kaydet. Sonraki vardiyaya doğrulanan bilgiyi ve açık kalan işlemi belirt. Kayıt düzeltildiğinde tarihini ve bilgiyi doğrulayan birimi ekle.
+
+Sınav ipucu. Soruda bir kişinin eğitimini bitirdiği yazıyorsa, bunun hangi belgeyi açıkladığına bak. Çalışma iznini veren makam soruluyorsa 11. maddeyi, kartta görev niteliğinin bulunması soruluyorsa 12. maddeyi hatırla.
+
+Ders özeti. Eğitim, çalışma izni ve kimlik bilgilerini kendi işlevleriyle eşleştir. Görevlendirmeden önce belgeyle kayıt arasındaki uyumu doğrula.

@@ -1,0 +1,21 @@
+Teslim ve Vardiya Kayıtları.
+
+Teslimin gerçekleştiğini ve vardiyada açık kalan işlemleri izlenebilir biçimde kaydetme.
+
+Akşam vardiyası saat 18.00’de başlıyor. Devir teslim kaydında işlemin aynı saatte gerçekleşeceği yazıyor, ancak görevli ekip teslimin daha sonra tamamlandığını görüyor. Yeni vardiya için önemli olan, çizelgedeki saatle gerçekleşen işlemin saatini ayırt edebilmektir. Bu iki bilgi birbirine karıştığında sorumluluğun hangi anda devredildiğini anlamak güçleşir.
+
+Önemli uyarı. EGM’nin Özel Güvenlik Mevzuat Kitabı, ilgili işlemlerin silah sorumlusu veya devir teslim görevlisinin gözetiminde yapılmasını ve devir teslim ve rapor defterinin düzenli doldurulmasını belirtir. Kayıt tutarken kurumun ilgili formunu kullan. Fiilen gerçekleşen işlemin tarihini, saatini ve taraflarını doğrula. Tamamlanması beklenen işlemin durumunu açıkça göster.
+
+İşlemin tarihi ve saati: Teslim ne zaman gerçekleşti?
+
+Teslim eden ve alan: İşlemi hangi yetkili kişiler yürüttü?
+
+Açık kalan konu: Hangi bilgi doğrulanacak ve takibi kim üstlenecek?
+
+Örnek senaryo. Görevi devralan kişi teslim satırında saat bulunduğunu ancak teslim alan bilgisinin eksik olduğunu fark ediyor. Sorumlu görevliye eksik alanı ve ilgili satırı bildiriyor. Önceki vardiyanın sözlü açıklamasını bilgi kaynağını belirterek not ediyor. Yetkili birim işlemi doğruladığında kaydın kurum usulüne göre güncellenmesini sağlıyor. Sonraki görevli hangi bilginin ne zaman teyit edildiğini böylece okuyabiliyor.
+
+Sözlü devirde kaydın kolayca bulunmasını sağlayacak tarih ve işlem bilgisini ver. Bir uyuşmazlık çözülmediyse hangi birime bildirildiğini ve geri dönüşü kimin izleyeceğini belirt. Örneğin iki farklı saat yazılmışsa ikisinden birini tahminle seçmek yerine hangi saatin hangi işleme ait olduğunu doğrulat. Kayıt düzeltmesinin kaynağını ve zamanını belirtmek sonraki incelemeyi kolaylaştırır.
+
+Sınav ipucu. Soruda vardiya başlangıcı ve fiilî teslim için iki ayrı zaman verilirse, teslim saati olarak işlemin gerçekleştiği zamanı seç. Bildirim saati soruluyorsa sorumlunun ne zaman haberdar edildiğine bak.
+
+Ders özeti. Gerçekleşen teslimi doğrulanmış bilgilerle kaydet. Uyuşmazlığı bildir ve bekleyen işi sorumlusuyla birlikte devret.

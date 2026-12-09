@@ -1,0 +1,23 @@
+Olay Bildirimi ve Ekipler Arası Devir.
+
+Kalabalık bir etkinlikte ilk bildirimi yapmayı, değişen durumu güncellemeyi ve takibi süren işi yeni ekibe devretmeyi öğren.
+
+Bir serginin danışma masasında ziyaretçiler yanlış sırada beklediklerini söylüyor. Görevli masaya geldiğinde iki ayrı işlem için tek sıra oluştuğunu görüyor. Bir ziyaretçi bu durumun yarım saattir sürdüğünü belirtiyor. Görevli sırayı gördüğü saati kaydedebilir. Ancak başlamasına tanık olmadığı için yarım saat bilgisini ziyaretçinin beyanı olarak aktarır.
+
+İlk bildirimden devre kadar ne değişti?
+
+İlk bildirim, sorumlu ekibin mevcut ihtiyacı anlamasına yardım eder. Yeri, zamanı, gözlemi ve istediğin desteği kısa cümlelerle söyle. Örneğin “Saat 11.10’da danışma önünde bilet teslimi ve başvuru için aynı sırada bekleyenler var. Hangi masanın hangi işlemi aldığının açıklanmasını istiyorum.” Durum değişirse ilk bildirimin saatine atıf yaparak güncel gözlemi ekle. Acil yardım gereken durumda yazılı kaydın tamamlanmasını bekleme.
+
+İlk bildirim: 11.10’da iki işlem için aynı sırada bekleyen ziyaretçiler gözlendi.
+
+Güncelleme: 11.20’de masa sorumlusu işlemleri sözlü olarak açıkladı.
+
+Devir: Sözlü açıklama yapıldı. Yeni masa levhalarının yerleştirilmesi henüz doğrulanmadı.
+
+Örnek senaryo. Vardiya değişirken devreden görevli yazılı kaydı yeni ekiple birlikte gözden geçiriyor. Yeni görevli “Levhalar değişti mi, yoksa yalnızca değiştirilmeleri mi istendi?” diye soruyor. İstek ile sonucun karıştığı bu noktayı netleştiriyorlar. Yeni görevli, masa sorumlusuyla görüşüp levhaları yerinde kontrol edeceğini söylüyor. Böylece aynı talebin tekrar açılması veya kontrolün iki ekibin arasında kalması önlenebilir.
+
+Önemli uyarı. Bir mesajın alındığına ilişkin yanıt yalnız iletişimin kurulduğunu gösterir. Alıcıya takip edeceği işi kendi sözleriyle anlatma fırsatı ver. Yazılı kayıtta son durum, yapılacak kontrol ve bunu üstlenen ekip birlikte görülebilsin. Devirden sonra gelen yeni bilgiyi de aynı olayla ilişkilendir.
+
+Sınav ipucu. Soruda “bildirdi”, “üstlendi” ve “tamamladı” fiillerine dikkat et. Her biri farklı bir aşamayı anlatır. Bir işi kapatmak için beklenen sonucun gerçekleştiğini gösteren bilgi gerekir.
+
+Ders özeti. Neyi gördüğünü, ne zaman bildirdiğini ve neyin hâlâ açık olduğunu ayır. Devir, yeni ekibin hangi işi nasıl takip edeceğini bilmesiyle amacına ulaşır.

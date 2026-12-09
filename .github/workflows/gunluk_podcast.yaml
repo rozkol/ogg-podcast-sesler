@@ -1,0 +1,39 @@
+name: Gunluk OGG Podcast Uretimi
+
+on:
+  schedule:
+    - cron: '30 7 * * *' # UTC 07:30 = Türkiye 10:30
+  workflow_dispatch:      # İstediğin an GitHub'dan elle başlatabilmen için
+
+permissions:
+  contents: write
+
+jobs:
+  uret-ve-yukle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repoyu cek
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: FFmpeg ve kutuphaneleri kur
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install google-genai
+
+      - name: Git kimligi ayarla
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Podcast uret ve guncelle
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python podcast_uret.py

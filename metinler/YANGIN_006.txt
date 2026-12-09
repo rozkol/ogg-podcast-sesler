@@ -1,0 +1,21 @@
+Kaçış Yolları ve Yönlendirme İşaretleri.
+
+Kaçış yolunun sürekliliğini, çıkış işaretinin anlamını ve geçişi etkileyen durumların nasıl bildirileceğini öğren.
+
+Bir sergi salonundan çıkan ziyaretçi ilk kapıdan geçince kendini başka bir kapalı koridorda buluyor. Salon kapısına ulaşmış olması, binadan çıktığı anlamına gelir mi? Bu soruyu yanıtlarken kapıdan sonraki bölüme de bak. Tahliye planında salondan koridora, gerekiyorsa merdivene ve son çıkıştan dışarıya uzanan yol bir bütün olarak değerlendirilir.
+
+Binaların Yangından Korunması Hakkında Yönetmelik’in 31. maddesi kaçış yolunu, binadaki bir noktadan zemin seviyesindeki cadde veya sokağa ulaşıncaya kadar devam eden kesintisiz yol olarak ele alır. Aynı Yönetmeliğin 73. maddesi acil durum yönlendirmesini düzenler. Yönlendirme işaretlerinde yeşil zemin üzerinde beyaz semboller kullanılır. İşareti okurken sembolü ve varsa yön okunu birlikte değerlendir.
+
+Yönlendirme işareti: Çıkışa ulaşmak için hangi yöne ilerleyeceğini gösterir.
+
+Acil aydınlatma: Normal aydınlatma kesildiğinde kaçış yolunu görmeye yardımcı olur.
+
+Son çıkış: Kaçış yolunun binadan dışarıya açılan son bölümüdür.
+
+Örnek senaryo. Etkinlik öncesi kontrolde görevli, tanıtım panosunun çıkış işaretini örttüğünü fark ediyor. Koridor o anda açık olsa da ziyaretçiler dönmeleri gereken yönü göremiyor. Görevli bildirime katı, koridoru ve işaretin hangi yönden görünmediğini ekliyor. Pano taşındıktan sonra ziyaretçilerin yaklaştığı taraftan tekrar bakıyor. Böylece düzeltme isteğinin sonucunu kontrol ediyor.
+
+Önemli uyarı. Yangın sırasında görülebilen bir ok, gösterdiği koridorun dumandan etkilenmediğini kanıtlamaz. Dumanlı alana girme. O bölümün durumunu bildir ve bina planı ile yetkili ekip talimatlarına göre güvenle kullanılabilen alternatif çıkışı esas al. Çıkamıyorsan bulunduğun yeri 112’ye bildir.
+
+Sınav ipucu. Bir soruda önce hangi koşulun verildiğini belirle. Geçişin boş olması yolun fiziksel durumuyla ilgilidir. İşaretin yaklaşma yönünden okunabilmesi ise yön bulmayla ilgilidir. Bunlardan yalnız birinin doğrulanması diğerini kanıtlamaz.
+
+Ders özeti. Kaçış yolunu başlangıçtan son çıkışa kadar düşün. İşaretin gösterdiği yönü, işaretin görünürlüğünü ve yolun o andaki durumunu ayrı kontrol et.

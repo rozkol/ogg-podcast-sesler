@@ -1,0 +1,49 @@
+Kapı Tipi Metal Dedektörleri.
+
+Duyarlı kapının çalışma ilkesi, temel parçaları, alarmın anlamı ve güvenli, hukuka uygun görevli yaklaşımı.
+
+Duyarlı kapı nedir?
+
+Bir tesise giren ziyaretçinin üzerindeki metal nesnelere karşı uyarı almak için kapı tipi metal dedektörü kullanılabilir. Günlük dilde duyarlı kapı olarak da bilinen bu cihaz, giriş kontrolünde görevliyi destekler. Kişinin görüntüsünü oluşturmaz ve tek başına bir nesnenin tehlikeli olup olmadığını kesin olarak belirleyemez.
+
+Kapı tipi metal dedektörü (WTMD), içinden geçen kişinin üzerinde bulunan metal nesneleri elektromanyetik algılama yoluyla tespit etmeye yardımcı olan geçiş biçimli güvenlik cihazıdır.
+
+Çalışma ilkesi ve temel parçalar.
+
+Cihazın oluşturduğu elektromanyetik alan, metal bir nesnenin varlığından etkilenir. Algılama sistemi bu değişimi işler ve belirlenen algılama koşulları gerçekleştiğinde uyarı üretir. Uyarı, modele göre sesli, ışıklı veya her iki biçimde olabilir. Duyarlı kapı iks rey gibi eşyanın içini görüntülemez; iyonlaştırıcı X ışını kullanmaz.
+
+Dikmeler: Algılama sisteminin bulunduğu kapının yan bölümleridir.
+
+Kontrol paneli: Cihazın durumunu ve uyarıları gösterir.
+
+İkaz sistemi: Algılama olduğunda operatörü bilgilendirir.
+
+Genel uyarı ve bölge göstergesi.
+
+Genel alarm: Bir metal algılama uyarısı olduğunu bildirir.
+
+Çok bölgeli algılama: Uygun modellerde uyarının yaklaşık bölgesini gösterir; nesnenin türünü kesinleştirmez.
+
+El tipi dedektör: Gerektiğinde yetkili görevlinin belirli bir bölgeyi ayrıca kontrol etmesine yardımcı olur.
+
+Sınav ipucu. Duyarlı kapının temel hedefi metal algılamaktır. Kimlik doğrulama kartlı geçişin, eşya görüntüleme ise iks rey cihazının görevidir.
+
+Görevlinin sorumluluğu.
+
+Göreve başlamadan cihazın hazır ve çalışır durumda olduğunu kurumun kontrol prosedürüne göre doğrula.
+
+Geçişleri tek tek ve cihazın hazır göstergesine uygun biçimde düzenle.
+
+Uyarı halinde kişiye saygılı davran; yasal yetki, eğitim ve görev talimatı çerçevesinde değerlendirme yap.
+
+Arıza veya olağan dışı durumda yetkili sorumluya bildir. Yetkisiz ayar veya onarım yapma.
+
+5188 sayılı Kanun madde 7/a, korunan alana girmek isteyen kişileri duyarlı kapı ve dedektörle kontrol etme yetkisini düzenler. Madde 9 uyarınca bu yetki görev alanı ve görev süresiyle sınırlıdır. Madde 12 uyarınca özel güvenlik kimlik kartı görünür biçimde takılmalıdır; kimlik kartı üzerinde olmayan görevli madde 7 yetkilerini kullanamaz.
+
+Önemli uyarı. Tıbbi implantı veya sağlıkla ilgili özel durumu bulunan kişilerde cihaz üreticisinin, tıbbi cihaz üreticisinin ve hekimin uyarılarına uy; kurumun hukuka uygun alternatif kontrol prosedürünü uygula. Genel bir sağlık garantisi verme.
+
+Örnek senaryo. Bir ziyaretçide duyarlı kapı uyarı veriyor. Görevli, kişiyi suçlamak yerine uyarının değerlendirilmesi gerektiğini sakin biçimde açıklar. Metal bir eşyanın bulunması tek başına suç oluşturmaz. Gerekirse yetkili kontrol sürecini uygular ve görev talimatına göre ilgili birime bildirir.
+
+Akılda tutma notu. Kapı algılar, ikaz bildirir, görevli değerlendirir.
+
+Ders özeti. Duyarlı kapı metal varlığına ilişkin uyarı üretir. Bölge göstergesi yaklaşık konum bilgisi sağlayabilir. Cihazın güvenli kullanımı, eğitimli görevli, düzenli kontrol ve yasal sınırlar birlikte düşünülmelidir.

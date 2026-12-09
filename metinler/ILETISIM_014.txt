@@ -1,0 +1,25 @@
+Mesleki İletişim Örnek Olayları.
+
+Ziyaretçi, itiraz, acil bildirim ve vardiya devri uygulamalarında iletişim kararı.
+
+Aynı cümle her olayda işe yaramaz.
+
+Bir vardiyada ziyaretçi yol tarifi isteyebilir, bir kişi geçiş kararına itiraz edebilir ve ekip arkadaşı acil destek çağırabilir. İlk durumda doğru yönlendirme, ikinci durumda talebi anlayıp bir sonraki adımı açıklama, üçüncü durumda ise kısa ve doğru konum bilgisi verme öne çıkar.
+
+Ziyaretçi kapı adını anlamadı: Sade bir yer tarifi yap. Bilinen bir işaret ekle ve yönü teyit et.
+
+Kişi geçiş kararına itiraz etti: Hangi işleme itiraz ettiğini dinle. Onayı kimin vereceğini ve başvuru adımını açıkla.
+
+Kurum haberleşmesinde kapı adı yanlış anlaşıldı: Doğru adı yeniden ilet ve alıcının geri aktarımını dinle.
+
+Süren arıza sonraki vardiyaya kaldı: Yer, bildirim zamanı, ilgili birim, açık iş ve takip sorumlusunu aktar.
+
+Bir kişinin acil sağlık desteğine ihtiyacı var: Güvenli noktadan 112’yi ara ve açık konumu, gördüğün durumu belirt.
+
+Örnek senaryo. Bir ziyaretçi ‘Diğer kişiyi içeri aldınız, beni niye bekletiyorsunuz?’ diye soruyor. Görevli, ‘Giriş onayınızın durumunu öğrenmek istediğinizi anlıyorum. İlgili birimi arayabilirim’ diyor. Başka bir ziyaretçiye ait belgeyi göstermiyor. Kendi gözlemini ve ziyaretçinin beyanını birbirine karıştırmadan süreci açıklıyor.
+
+Önemli uyarı. Kritik geri bildirim, mesajın içeriğini doğrular. Alıcı yalnız ‘tamam’ dediğinde yanlış kapıyı anlayıp anlamadığını bilemeyebilirsin. Yer veya saate ilişkin önemli bir bilgide, alıcının bunu geri söylemesini iste. Hata varsa doğru bilgiyi açık biçimde tekrar et.
+
+Görüşme güvenli biçimde sürdürülemeyecek hâle gelirse can güvenliğini değerlendir, güvenli noktaya geç ve yetkili desteği iste. Olayı aktarırken ‘çok tehlikeli görünüyordu’ gibi izlenim cümlesi yerine gördüğün olay, konum ve gereken yardımı belirt.
+
+Ders özeti. Olayın amacını ve aciliyetini belirle. Uygun ifadeyi ya da kanalı seç, gereken veriyi yetkili kaynağa aktar ve kritik bilgiyi teyit et.

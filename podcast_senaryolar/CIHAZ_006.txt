@@ -1,0 +1,25 @@
+Ece: Merhaba arkadaşlar, Özel Güvenlik Görevlisi eğitim podcastimize hoş geldiniz. Bugün kamera çeşitleri ve kayıt sistemlerini işleyeceğiz. Mert, hazır mısın?
+
+Mert: Hazırım Ece! Güvenlik merkezlerindeki o kadar farklı kamerayı görünce kafam karışıyordu açıkçası. Hepsini sınıflandırabilir miyiz?
+
+Ece: Elbette. Gövde ve hareket özelliklerine göre başlayalım. Bullet yani silindir kameralar genellikle belirli bir yönü izler. Dome ise kubbe biçimli muhafazadır, sabit veya hareketli olabilir. PTZ ise yatay dönme, dikey eğilme ve yakınlaştırma yapabilen hareketli kameradır. Box ise kutu biçimli gövdedir ve lensi değiştirilebilir.
+
+Mert: Sınavda buradan soru gelirse neye dikkat etmeliyim?
+
+Ece: Harika bir sınav ipucu vereyim: Dome bir gövde biçimidir, PTZ ise hareket özelliğidir. Yani kubbe biçiminde bir PTZ kamera bulunabilir. Ayrıca sabit kamera da modele göre yakınlaştırma yapabilir. Gündüz gece konusuna gelirsek; IR aydınlatmalı gece görüş kamerası yansıyan kızılötesi ışığı kullanırken, termal kamera nesnelerin yaydığı ısı kaynaklı kızılötesi ışınımı algılar. 
+
+Mert: Termal kameradan kişilerin kimliği anlaşılır mı peki?
+
+Ece: Hayır, termal görüntüdeki renkler temsili bir palettir; bu yüzden görüntüden tek başına kişinin kimliği veya kesin vücut sıcaklığı belirlenemez. Gelelim kayıt sistemlerine. DVR yani Digital Video Recorder, analog kameradan gelen sinyali işleyip dijital kaydeder. NVR yani Network Video Recorder ise IP kameradan ağ üzerinden gelen dijital video akışını kaydeder. Hibrit cihazlar ikisini de destekler. Monitör sadece görüntüyü gösterir, kayıt yapmaz.
+
+Mert: Çözünürlük ve kayıt süresi neye bağlı?
+
+Ece: Çözünürlük ayrıntıyı, kare hızı akıcılığı belirler. Kayıt süresi ise depolama kapasitesi, görüntü ayarları, kamera sayısı ve kayıt yöntemine bağlıdır. Saat bilgisinin doğruluğu olay incelemesini kolaylaştırır. Diyelim ki izleme ekranı çalışıyor ama geçmiş görüntü açılamıyor; canlı görüntü bulunması kayıt yapıldığını garanti etmez. Görevli durumu not eder, yetkiliye bildirir ve kayıtları kendi başına asla değiştirmez.
+
+Mert: Kanuni bir sorumluluğumuz var mı bu konuda?
+
+Ece: Olmaz olur mu? Altı bin altı yüz doksan sekiz sayılı Kanun madde dört ve madde on iki uyarınca kişisel veri niteliğindeki kayıtlar amaçla sınırlı, gerekli süre boyunca ve güvenli biçimde işlenmelidir. Önemli uyarıyı yineliyorum: Görüntüleri kişisel telefonla çekme veya yetkisiz paylaşma. Cihaz ayarlarını ve kayıtları yalnızca yetkili prosedür kapsamında yönet.
+
+Mert: Özetle akılda tutma notumuz nedir Ece?
+
+Ece: Gövde dome veya bullet, hareket PTZ, kayıt ise DVR veya NVR. Kamera türünü, görüntü iletimini ve kayıt cihazını ayrı değerlendirin, mahremiyeti gözetin. Herkese sınavlarında başarılar!

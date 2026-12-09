@@ -1,0 +1,51 @@
+Cihazların Güvenli Kullanımı.
+
+Vardiya öncesi görsel kontrol, güvenli kullanım, arıza bildirimi ve kullanıcı ile teknik servis sorumluluğu.
+
+Cihazı kullanmak da bir güvenlik görevidir.
+
+Güvenlik cihazı çalışıyor gibi görünse bile hasar, hatalı kullanım veya bakım eksikliği personel ve ziyaretçiler için risk oluşturabilir. Güvenlik görevlisinin görevi, cihazı eğitimine ve talimatlara uygun kullanmak, görülebilen sorunları zamanında bildirmek ve tehlikeli bir durumun büyümesini önlemeye yardımcı olmaktır.
+
+Kullanıcı kontrolü, cihazın işletim talimatında görevliye bırakılan gözlem ve basit işlev kontrolleridir. Teknik bakım ve onarım ise eğitimli, yetkili personelin sorumluluğundadır.
+
+Vardiyaya başlarken.
+
+Cihazın dış gövdesinde, kablolarında ve koruyucu donanımında görülebilir hasar olup olmadığını gözlemle.
+
+Gösterge ve uyarıları, kullanıcı kılavuzunda belirtilen yöntemle kontrol et.
+
+Önceki vardiyadan aktarılan arıza ve bakım bilgilerini öğren.
+
+Yetkin ve eğitimli olmadığın cihazı çalıştırma; şüpheli durumu amirine bildir.
+
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu madde 19, çalışanların cihazları eğitim ve talimatlara uygun kullanmasını, güvenlik donanımlarını keyfî değiştirmemesini ve ciddi tehlikeleri işverene veya çalışan temsilcisine derhâl bildirmesini düzenler.
+
+Cihazlara göre başlıca riskler.
+
+iks rey bagaj cihazı: İyonlaştırıcı ışınım; koruyucu parçalar hasarlıysa cihazı güvenli biçimde durdur ve sorumluya bildir.
+
+Turnike ve bariyer: Hareketli parçalardan uzak dur; acil geçiş ve tahliyeyi engelleme.
+
+Elektrikli cihaz: Hasarlı kabloya veya elektrikli iç aksama müdahale etme.
+
+Kamera ve ağ cihazı: Yetkisiz erişim, kayıt paylaşımı ve yapılandırma değişikliklerinden kaçın.
+
+Önemli uyarı. Bagaj tipi iks rey cihazına insan veya hayvan sokulmaz. Çalışır durumdaki tünele el ya da kol uzatılmaz. Koruyucu donanım veya güvenlik kilidi etkisiz hâle getirilmez.
+
+Arıza veya tehlike görüldüğünde.
+
+Ciddi tehlike varsa kendini ve diğer kişileri koru.
+
+Eğitim ve talimatına uygun şekilde kullanımı durdur; güvenli alternatif için sorumluya başvur.
+
+Arızanın görüldüğü zamanı, cihazı ve gözlemini kaydet; ilgili sorumluya bildir.
+
+Yetkili teknik kontrol ve uygunluk onayı olmadan arızalı cihazı yeniden devreye alma.
+
+Örnek senaryo. Bir güvenlik görevlisi bagaj kontrol cihazının koruyucu saçaklarında hasar görür. Kendi başına onarım yapmaz; cihazın güvenli biçimde durdurulmasını sağlar, radyasyondan korunma sorumlusuna veya ilgili yöneticisine bilgi verir. Yetkili teknik kontrolü bekler.
+
+Sınav ipucu. Günlük kullanıcı kontrolü ile yetkili teknik bakım aynı şey değildir. Arıza karşısında güvenli durdurma, bildirme ve kayıt önceliklidir.
+
+Akılda tutma notu. Kontrol et, güvenli kullan, sorun varsa bildir.
+
+Ders özeti. Cihazların güvenli işletimi eğitime, talimata, koruyucu donanıma ve düzenli bakım süreçlerine dayanır. Görevli yetkisini aşmadan tehlikeyi bildirir; teknik servis gerektiren müdahaleyi uzman personele bırakır.

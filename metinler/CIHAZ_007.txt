@@ -1,0 +1,51 @@
+Geçiş Kontrol Sistemleri (CACS).
+
+Fiziksel erişim kontrolünün amacı, CACS bileşenleri, doğrulama, yetkilendirme ve olay kayıtları.
+
+Her geçiş aynı yetkiyi gerektirmez.
+
+Bir iş merkezine giriş izni olan personelin her odaya girme yetkisi bulunmayabilir. Fiziksel geçiş kontrolü, kimin hangi alana ve hangi koşullarda erişebileceğini belirlenen kurallara göre düzenler. Böylece güvenlik görevlisinin kontrollü giriş ve çıkışları yönetmesi kolaylaşır.
+
+CACS, Card Access Control System ifadesinin kısaltmasıdır; Türkçesi kartlı geçiş kontrol sistemidir. Daha geniş fiziksel erişim kontrolü ailesinde kart dışında PIN, mobil kimlik bilgisi ve uygun biyometrik yöntemler de kullanılabilir.
+
+Sistemin bileşenleri.
+
+Erişim bilgisi: Kart, anahtarlık, PIN gibi doğrulamada kullanılan bilgi veya araç.
+
+Okuyucu: Erişim bilgisini alır ve değerlendirmeye iletir.
+
+Kontrol ünitesi: Tanımlı kurallar doğrultusunda geçiş kararını uygular.
+
+Geçiş elemanı: Elektronik kilit, kapı veya turnike gibi fiziksel geçişi düzenler.
+
+Yönetim yazılımı: Yetki tanımları, olay takibi ve kayıt yönetimini destekler.
+
+Doğrulama ve yetkilendirme.
+
+Kimlik doğrulama, sunulan kimlik bilgisinin geçerli olup olmadığını sınar. Yetkilendirme ise doğrulanmış kişinin ilgili alana giriş hakkını belirler. Geçerli kartın bulunması tek başına bütün alanlara giriş hakkı vermez. Yetki, kurumun belirlediği alan ve zaman kurallarına bağlı olabilir.
+
+Kişi geçiş için erişim bilgisini sunar.
+
+Sistem bilgiyi ve tanımlı erişim kurallarını değerlendirir.
+
+Uygun şartlarda geçişe izin verilir; uygun değilse talep reddedilir.
+
+Sistem yapılandırılmışsa olay bilgileri kaydedilir.
+
+Önemli uyarı. Geçiş olay kaydı ile gerçek kişinin fiziksel varlığı aynı şey değildir. Bir erişim bilgisinin kullanıldığını gösteren kayıt, tek başına o kişinin kesin olarak geçiş yaptığını kanıtlamaz.
+
+Güvenlik görevlisinin rolü.
+
+Görevli geçiş kurallarını tutarlı uygular, ziyaretçileri belirlenmiş süreçle yönlendirir, yetki sorunu ve cihaz arızasını ilgili sorumluya bildirir. Yetki değişiklikleri ve erişim kayıtlarının yönetimi yalnızca görevlendirilmiş kişilerce yapılır.
+
+Örnek senaryo. Bir personelin kartı belirli bir kapıda reddediliyor. Görevli kişiyi suçlamadan durumu kurum prosedürüne göre değerlendirir; erişim hakkı yetkili birim tarafından kontrol edilmeden geçiş izni tanımlamaz.
+
+Geçiş kayıtları kimliği belirli veya belirlenebilir kişiye ilişkinse 6698 sayılı Kanun madde 3 kapsamındadır. M.4, madde 5 ve madde 12 gereğince işleme amacı, hukuki şart ve veri güvenliği gözetilir.
+
+Önemli uyarı. Yetkisiz erişim bilgisi oluşturma, kayıt değiştirme veya paylaşma. Acil durumda tahliye kuralları önceliklidir.
+
+Sınav ipucu. CACS geçişi yönetir, kapalı devre kamera sistemi görüntüyü izler. İki sistem bütünleşik çalışabilir ancak görevleri aynı değildir.
+
+Akılda tutma notu. Oku, değerlendir, izin ver veya reddet, kaydet.
+
+Ders özeti. Geçiş kontrolünde erişim bilgisi, kurallar ve fiziksel geçiş elemanı birlikte çalışır. Görevli, sistem sonucunu yetki sınırları ve güvenlik prosedürleri içinde değerlendirir.

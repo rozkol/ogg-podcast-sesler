@@ -1,0 +1,25 @@
+Soru Sorma ve Bilgiyi Doğrulama.
+
+Açık, kapalı ve nötr soru kullanımı; görev bilgisini doğrudan gözlem ve yetkili kayıtla karşılaştırma.
+
+Soru, öğrenmek istediğin bilgiyi ortaya çıkarmalı.
+
+Bir ziyaretçi randevusu olduğunu söylüyor fakat ziyaret kaydında adı görünmüyor. Önce hangi birimle görüşeceğini açık bir soruyla öğren. Ardından randevu saatini netleştir ve ilgili birimin yetkili kanalından onayı doğrula. Böylece kişinin beyanı, kurum kaydı ve yetkili teyidi ayrı ayrı izlenebilir.
+
+Açık uçlu: ‘Geldiğinizde ne olduğunu anlatır mısınız?’ Olayı kişinin kendi sözleriyle açar.
+
+Kapalı: ‘Görüşmeniz saat 14.30’da mı?’ Belirli ayrıntıyı sınar.
+
+Nötr: ‘Kapıya geldiğinizde ne gördünüz?’ Varsayım yüklemeden gözlemi sorar.
+
+Yönlendirici: ‘Kapıyı zorlayan kişiyi gördünüz, değil mi?’ Doğrulanmamış bir eylemi soru içinde varsayar.
+
+Bilgiyi doğrulamak, bir iddiayı daha yüksek sesle tekrarlamak değildir. Önce hangi kısmın doğrudan gözlem, hangi kısmın alıntılanan bilgi olduğunu belirle. Sonra görev talimatı, ziyaret kaydı veya yetkili birimle karşılaştır. Bir uyuşmazlık varsa bunu açıkça belirt ve kesinleşmemiş bilgiyi kesin olay olarak yazma. Teyit alınamıyorsa hangi kaynağa başvurulduğunu ve yanıtın henüz gelmediğini görev kaydında açıkça belirt.
+
+Örnek senaryo. Bir çalışan, bir ziyaretçinin ‘arka kapıdan girdiğini’ söylüyor. Görevli hangi kapıyı kastettiğini soruyor ve ‘Giriş anını siz mi gördünüz?’ diyerek kaynağı netleştiriyor. Çalışanın bilgiyi başkasından duyduğu anlaşılınca görevli bunu aktarılan bilgi olarak kaydediyor ve teyidi yetkili kayıt üzerinden yürütüyor.
+
+Görev gereği kişisel veri sorulurken 6698 madde 4’teki amaçla bağlantılı, sınırlı ve ölçülü olma ilkesi gözetilir. Gereken bilgiyi, kurumun yetkili kanallarından doğrula. Ziyaret onayıyla ilgisi olmayan kişisel ayrıntılara başvurma.
+
+Sınav ipucu. Açık ya da kapalı olmak, sorunun yanıt alanını tanımlar. Nötr veya yönlendirici olmak ise sorunun yanıtı belli bir yöne itip itmediğini gösterir. Kapalı bir soru da nötr olabilir.
+
+Ders özeti. İhtiyaca uygun soru sor, doğrulanmamış varsayım ekleme, bilginin kaynağını belirle ve kritik ayrıntıyı yetkili kaynaktan doğrula.

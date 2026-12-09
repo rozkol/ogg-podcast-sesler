@@ -1,0 +1,25 @@
+Mesleki Örnek Olaylar ve Karar Verme.
+
+Giriş, olay yeri ve acil durum örneklerinde olgu, yetki ve önceliğe dayalı karar verme.
+
+İlk doğru adımı olayın koşulları belirler.
+
+Arka arkaya üç bildirim aldın. Biri giriş koşuluna itirazla, diğeri ortak alandaki bir güvenlik riskiyle, üçüncüsü bir kişinin sağlık durumuyla ilgili. Aynı tepkiyi her olayda uygulamak yerine ne gördüğünü, acil tehlike olup olmadığını ve hangi yetkinin gündeme geldiğini belirle.
+
+Kontrolü reddeden ziyaretçi ayrılmak istiyor: Geçerli giriş kuralını açıkla. Ayrı bir kanuni neden yoksa ziyaretçinin ayrılmasına engel olma.
+
+Riskli olabileceği bildirilen sahipsiz eşya var: Eşyaya temas etmeden güvenli noktaya uzaklaş. İnsanları güvenli yöne sevk et ve 112’ye bildir.
+
+Bir kişi yere düşmüş ve yardım gerekiyor: Güvenliği değerlendir, konumu ve gözlenen acil durumu 112’ye aktar.
+
+Teslimat onayı sistemde doğrulanamıyor: Yetkili alıcı birimden teyit iste, geçişi tamamlamadan onaylı yönlendirme usulünü uygula.
+
+5188 madde 7 ve 9, özel güvenlik görevlisi yetkilerinin dayanağı ile görev alanı ve görev süresine ilişkin genel sınırı gösterir. Örneğin giriş kontrolü reddi, Ceza Muhakemesi Kanunu madde 90/1 uyarınca tek başına geçici yakalama şartı oluşturmaz. Adli işlem gerektiğinde uygun yetkili birime zamanında bildirim yapılır.
+
+Örnek senaryo. Ziyaretçiye ait bir çantanın cihaz kontrolünden geçmediği aktarılıyor. Kişi ayrılacağını söylüyor. Görevli, giriş kuralını açıklıyor ve uzaklaşmasına engel olmuyor. Vardiya kaydına kişiyi suçlayan bir ifade yerine kontrol talebini, kişinin cevabını ve olayın saatini yazıyor.
+
+Önemli uyarı. Acil yardım ve güvenlik bildirimi gerektiğinde kayıt tamamlanana kadar bekleme. Durum güvenli hâle geldikten sonra neyi doğrudan gördüğünü, başkasından ne duyduğunu ve hangi birime ne zaman bilgi verdiğini ayrı ayrı kaydet.
+
+Sınav ipucu. Soruda yetki belirten ifade varsa dayandığı maddeyi kontrol et. Soruda ‘ilk adım’ soruluyorsa can güvenliği ve zamanında bildirimi olağan idari işlerden önce değerlendir.
+
+Ders özeti. Olguyu saptayıp risk ve yetkiyi kontrol et. Somut duruma uygun ilk işlemi seç, gereken bildirimi yap ve sonucu kaydet.

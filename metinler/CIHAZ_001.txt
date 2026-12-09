@@ -1,0 +1,53 @@
+Güvenlik Sistemlerine Giriş.
+
+Temel güvenlik cihazları, işlevleri ve güvenli, hukuka uygun kullanımın ilkeleri.
+
+Güvenlik sistemleri ne işe yarar?
+
+Bir iş merkezine girişte çantanız iks rey cihazına yönlendirilirken siz duyarlı kapıdan geçebilirsiniz. Bir kamera alanı izler; personel girişindeki kart okuyucu ise erişim yetkisini denetler. Bu cihazların ortak amacı güvenliği desteklemektir, ancak her biri farklı bir görevi yerine getirir.
+
+Güvenlik sistemi; kişileri, tesisleri ve varlıkları korumak amacıyla kullanılan fiziksel önlemler, elektronik cihazlar, eğitimli personel ve iş süreçlerinin birlikte çalışmasıdır.
+
+Altı temel işlev.
+
+Caydırma: Görünür güvenlik önlemleriyle ihlal girişimlerini azaltmayı amaçlar.
+
+Algılama: Nesne, hareket veya olağan dışı durumun fark edilmesine yardımcı olur.
+
+İzleme: Korunan alanın durumunun gözlenmesini sağlar.
+
+Geçiş kontrolü: Tanımlanmış erişim yetkilerine göre giriş ve çıkışları yönetir.
+
+Uyarı: Algılanan olay hakkında sesli, ışıklı veya elektronik bildirim üretir.
+
+Kayıt: Olay bilgilerini veya görüntüleri sonradan incelemek üzere saklar.
+
+Cihazları görevleriyle eşleştir.
+
+Kapı tipi metal dedektörü: Kişi üzerindeki metal nesneleri algılamaya yardımcı olur.
+
+El tipi metal dedektörü: Metal nesnenin bulunduğu bölgeyi belirlemeye yardımcı olur.
+
+iks rey eşya tarayıcısı: Çanta ve paketlerin içeriğine ilişkin görüntü üretir.
+
+kapalı devre kamera sistemi: Alanı görüntülü izler; kayıt özelliği varsa görüntüyü saklar.
+
+Kartlı geçiş / turnike: Tanımlanmış erişim yetkisini kontrol eder.
+
+Alarm ve sensör: Algılanan durum hakkında uyarı verir.
+
+Bir cihazın seçimi risk değerlendirmesine, tesisin kullanım amacına, personel ihtiyacına ve bakım olanaklarına dayanır. Örneğin kart okuyucu, personel girişini yönetmeye; kapalı devre kamera sistemi ise ortak alanların izlenmesine yardımcı olur. Cihazların birlikte çalışması tek bir cihazın sağlayamadığı bilgileri tamamlayabilir.
+
+Hukuki sınır ve görevlinin rolü.
+
+5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun madde 7/a, korunan alana girmek isteyen kişilerin duyarlı kapı ve dedektör ile, eşyalarının ise iks rey veya benzeri güvenlik sistemleri ile kontrolüne ilişkin yetkiyi düzenler. Bu hüküm tek başına sınırsız üst araması yetkisi vermez.
+
+Örnek senaryo. Bir ziyaretçi metal dedektöründen geçerken cihaz uyarı verir. Görevli, sakin ve saygılı iletişim kurar; uyarıyı görev talimatı ve yasal yetkisi çerçevesinde değerlendirir. Alarmın sebebi belirlenmeden ziyaretçiyi suçlu kabul etmez. Gerekli durumda ilgili yetkili birime bilgi verir.
+
+Önemli uyarı. Cihaz alarmı tek başına suç kanıtı değildir. Eşya için tasarlanmış iks rey cihazında insan veya hayvan taranmaz. Arızaları bildir; eğitim ve yetkin dışında teknik müdahale yapma. Görüntüleri yetkisiz kişilerle paylaşma.
+
+Sınav ipucu. Metal dedektörü metal algılar; iks rey eşya içeriğinin görüntüsünü üretir; kapalı devre kamera sistemi alanı izler; kartlı geçiş erişim yetkisini denetler. Alarm, değerlendirilmesi gereken uyarıdır.
+
+Akılda tutma notu. Cihaz algılar, görevli değerlendirir.
+
+Ders özeti. Güvenlik sistemleri görevlinin yerine geçmez. Doğru cihaz seçimi, eğitimli personel, bakım, kayıtların korunması ve hukuka uygun değerlendirme etkili güvenliğin temelini oluşturur.

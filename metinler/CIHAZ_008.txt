@@ -1,0 +1,49 @@
+Kartlı Geçiş ve Turnike Sistemleri.
+
+Kart teknolojileri, turnike çeşitleri, erişilebilir geçiş, ziyaretçi ve acil çıkış güvenliği.
+
+Kart ile turnike aynı cihaz değildir.
+
+Bir girişte personel kartını okuyucuya sunar ve uygun izin verilirse turnikeden geçer. Kart okuyucu erişim bilgisini alır. Turnike ise geçiş hareketini fiziksel olarak düzenler. Sistem bu iki parçayı kontrol ünitesi ve yönetim yazılımıyla birleştirebilir.
+
+Kart türleri.
+
+Manyetik şeritli kart: Bilgi manyetik şerit üzerinden okunur.
+
+Temaslı akıllı kart: Kartın çipi, uyumlu okuyucu ile fiziksel temas kurar.
+
+Temassız kart: Uyumlu okuyucuya yakınlaştırıldığında radyo frekansıyla iletişim kurar.
+
+RFID (Radio Frequency Identification), radyo frekansıyla tanımlama teknolojisidir. Temassız kartlar farklı RFID teknolojilerini kullanabilir. Her kart her okuyucuyla uyumlu değildir; kart türü ile sistemin yetki tanımı birlikte önemlidir.
+
+Turnike çeşitleri.
+
+Tripod: Bel hizasına yakın, üç kollu döner mekanizma.
+
+Tam boy: Yüksek gövdeli ve döner kollu geçiş elemanı.
+
+Kanatlı/hızlı geçiş: Açılıp kapanan kanatlarla geçişi düzenleyen sistem.
+
+Turnike türü seçilirken kişi akışı, tesisin koşulları ve erişilebilirlik ihtiyaçları değerlendirilir. Tekerlekli sandalye, yardımcı hareket aracı veya büyük eşya ile güvenli geçiş için uygun erişilebilir geçiş noktaları kullanılmalıdır. Turnike fiziksel geçişi yönetir; kişinin yetkisini belirleyen tek bileşen değildir.
+
+Güvenli kullanım ve acil durum.
+
+Kartı ve geçiş elemanını kurum prosedürüne göre kullan; turnikeyi zorlamadan geç.
+
+Kayıp veya arızalı kartı yetkili birime bildir; yeni yetkiyi kendiliğinden verme.
+
+Geçiş sorunu yaşayan kişiyi saygılı biçimde uygun ve erişilebilir alternatif noktaya yönlendir.
+
+Cihaz arızasını bildir; hareketli parçalara yetkisiz müdahale etme.
+
+Binaların Yangından Korunması Hakkında Yönetmelik madde 47/1, dönel kapıların ve turnikelerin çıkış kapısı olarak kullanılmasını yasaklar. M.47/2 kaçış yolu kapılarının elle açılabilmesini ve kilitli tutulmamasını gerektirir. Mevcut yapılar için madde 157/2 de turnikelerin çıkış kapısı olamayacağını belirtir.
+
+Önemli uyarı. Acil tahliyede turnikeye güvenerek kaçış yolu planlanmaz. Tesisin belirlenmiş güvenli kaçış yolları açık tutulur ve acil durum planı uygulanır.
+
+Örnek senaryo. Girişte turnike arızası nedeniyle bekleme oluştu. Görevli kalabalığı sakin biçimde yönlendirir, erişilebilir geçiş prosedürünü uygular ve arızayı bildirir; hareketli mekanizmayı zorlamaz.
+
+Sınav ipucu. Kart okuyucu bilgiyi okur, kontrol ünitesi kararı işler, turnike fiziksel geçişi düzenler. Turnike acil çıkış kapısı değildir.
+
+Akılda tutma notu. Kart tanımlar, sistem değerlendirir, turnike düzenler.
+
+Ders özeti. Kart ve turnike birlikte çalışabilir fakat farklı görevleri vardır. Geçiş yönetiminde yetki, güvenli kullanım, erişilebilirlik ve tahliye hükümleri birlikte gözetilir.

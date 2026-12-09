@@ -1,0 +1,21 @@
+Mevzuat ve Görev Sınırları Genel Tekrarı.
+
+İzin, görev sınırları, muhafaza ve acil bildirim konularının senaryo üzerinden tekrarı.
+
+Görevli yeni bir hizmet noktasına geçeceğini öğreniyor. Aynı vardiyada bir erişim talebi geliyor ve daha sonra girişte bir yaralanma bildiriliyor. Bu olayların her biri farklı bilgi gerektirir. Görevlendirmede yer ve zaman, erişim talebinde güncel yetki, acil çağrıda ise olayın konumu ve kişinin gözlenen durumu karar vermeyi sağlar.
+
+5188 sayılı Kanun’un 3. maddesi, kişilerin silahlı personelle korunmasında komisyon kararı üzerine valinin izin vermesini düzenler. 8. madde, hizmet için bulundurulabilecek miktar ve özelliklerin belirlenmesini komisyona bırakır. 9. maddeye göre 7. maddede sayılan yetkilerin genel kullanım sınırı görev alanı ve görev süresidir. Soruda hangi kararın kime ait olduğunu belirlemek için işlem türüne bak.
+
+Yeni görev noktası: İzin ve görevlendirmenin kapsadığı yer ve zaman.
+
+Muhafaza alanına erişim talebi: Kişinin ilgili işlem için güncel yetkisi.
+
+Yaralanma bildirimi: Olayın yeri, gözlenen durum ve güvenli giriş.
+
+Örnek senaryo. Bir çalışan muhafaza alanına girmek istiyor. Görevli kimliğini belirliyor ve işlem yetkisini sorumlu birimden doğruluyor. Vardiya sonunda bir teslim kaydının saati eksikse eksikliği ilgili sorumluya bildiriyor. Gerçekleşen işlem doğrulandığında kayda fiilî teslim saatini geçiriyor. Açık kalan işi, sonraki vardiyaya takip edecek kişiyle birlikte aktarıyor.
+
+Önemli uyarı. Uygulama Yönetmeliği’nin 25. maddesi muhafaza sorumluluğunu izin verilen kişi veya kuruluş yetkililerine verir. Acil olayda ise güvenli yerden 112’ye açık adresi, kişinin durumunu ve bilinen tehlikeyi bildir. Erişim yolu değişirse yeni bilgiyi çağrı görevlisine aktar. Tutanak hazırlanmasını beklemek acil çağrıyı geciktirebilir.
+
+Sınav ipucu. Bir soruda hem gözlem hem bildirim hem de teslim saati verilebilir. Gözlem saati durumun fark edildiği, teslim saati ise fiilî devrin gerçekleştiği andır. Tanık anlatımı kullanılıyorsa bilginin kimden geldiğini belirt.
+
+Ders özeti. İzin kapsamını ve görevlendirmeyi doğrula. Yetkili erişimi ve fiilî teslimi kayda geçir. Acil durumda can güvenliğini gözet ve güncel bilgiyi ekibe ulaştır.

@@ -1,0 +1,21 @@
+Noksanlık ve Kayıp Bildirimi.
+
+Envanter uyuşmazlığını, doğrulanmış kaybı ve bildirim zamanını ayırt etme.
+
+Vardiya başında görevli, envanterde görünen bir kalemin teslim kaydında karşılığını bulamıyor. O anda bildiği şey iki kaydın uyuşmadığıdır. Eşyanın nerede olduğu henüz doğrulanmamıştır. Bu durumda sorumluya haber vermek için uyuşmazlığın nedenini araştırıp kesinleştirmeyi bekleme. İlk bildirimde eksik bilgiyi ve uyuşmazlığın hangi kontrolde fark edildiğini söyle.
+
+Önemli uyarı. EGM’nin Özel Güvenlik Mevzuat Kitabı, silah sorumluluğu ve devir teslim kayıtlarına ilişkin uygulamaları açıklar. Bir noksanlık fark edildiğinde ilgili sorumluya kurumun belirlediği kanaldan haber ver. Kayıp veya çalıntıya ilişkin bilgi ortaya çıkarsa yetkili birimlerce yürütülecek bildirim sürecine doğrulanmış bilgileri aktar. Dış bildirim için kurumun geçerli prosedürü ve ilgili mevzuat esas alınır.
+
+Kayıtlar uyuşmuyor: İlgili kayıt, farkın niteliği ve gözlem zamanı.
+
+Kayıp doğrulandı: Doğrulamanın kaynağı ve bildirilen birim.
+
+Yeni bilgi geldi: Önceki bildirimin hangi kısmının güncellendiği.
+
+Örnek senaryo. Görevli saat 17.50’de teslim kaydındaki eksikliği görüyor ve 17.52’de sorumluya bildiriyor. Önceki vardiya daha sonra belgenin henüz işlenmediğini söylüyor. Görevli açıklamayı kaynağıyla not ediyor. Yetkili sorumlu işlem belgesini doğruladığında ilk bildirimi alan birime sonucu iletiyor. Böylece ilk gözlem, açıklama ve doğrulama birlikte izlenebiliyor.
+
+Bir kişinin kayıpla ilgisi olduğu yönünde doğrulanmamış yorumları tutanağa olgu olarak geçirme. Tarih, gözlem, bildirim ve sonraki kontrol bilgileri kendi başlıklarıyla yazıldığında ekibin hangi adımın tamamlandığını anlaması kolaylaşır. Bekleyen bir işlem varsa sonraki vardiyaya konunun kime bildirildiğini ve takibin kimde olduğunu açıkça belirt.
+
+Sınav ipucu. Noksanlık fark edildiği saat ile kayıp doğrulandığı saat farklı olabilir. Soruda ilk bildirim isteniyorsa fark edildiğinde yapılan işlemi seç. Sonuç kaydı isteniyorsa doğrulamayı yapan birimi ve yeni bilgiyi ara.
+
+Ders özeti. Uyuşmazlığı gecikmeden bildir, nedeni hakkında tahmin yürütme ve doğrulanan sonucu ilk kayıtla ilişkilendir.

@@ -1,0 +1,21 @@
+Ece: Merhaba Mert, bugün özel güvenlik görevlilerinin acil durum planlarındaki görev dağılımı ve sorumlulukları üzerine konuşacağız. Hazırsan başlayalım.
+
+Mert: Harika Ece, seni dinliyorum. Acil durumlarda görev paylaşımı neden bu kadar kritik?
+
+Ece: Hemen açıklayayım. Bir kütüphane tatbikatında iki görevli de ziyaretçi listesini toplanma yerine götürüyor. İkisi de diğerinin listeyi teslim ettiğini sanıyor. Oysa liste doğru yere ulaşsa bile sayım sorumlusu henüz almamış. Yani görev paylaşımında sadece ne yapılacağı değil, işi kimin üstlendiği ve sonucu kime bildireceği açık olmalıdır.
+
+Mert: Anladım, yani tam bir iletişim eksikliği yaşanmış. Peki bunun yasal dayanağı nedir?
+
+Ece: Altı yüz otuz bir sayılı İş Sağlığı ve Güvenliği Kanunu’nun madde on biri, işverene acil durumları değerlendirme sorumluluğu verir. İşyerinin büyüklüğü, tehlikeleri ve kişi sayısı dikkate alınarak eğitimli ve yeterli sayıda kişi görevlendirilir.
+
+Mert: Peki bu ekipler kimlerden oluşuyor ve bizim yerimiz neresi?
+
+Ece: İşyerlerinde Acil Durumlar Hakkında Yönetmelik’in madde on beşine göre, söndürme, kurtarma, koruma ve ilk yardım ekipleri kurulur. Özel güvenlik görevlisinin hangi işi üstleneceğini öğrenmek için güncel görevlendirmeye bakılmalıdır. Meslek unvanından hareketle her ekipte görevli olduğumuz çıkarılamaz. Benim görevim örneğin ziyaretçi listesini teslim etmekse, bunu kime ileteceğimi ve işin yapıldığını nasıl bileceğimi net bilmeliyim. Devralan kişi listenin ulaştığını bildirmelidir.
+
+Mert: Sınavlarda bu konular nasıl karşımıza çıkacak Ece?
+
+Ece: Sınav ipucu olarak şunu unutma Mert: Soru kökünde bilgilendirme, görevlendirme ve tamamlama ifadelerine çok dikkat etmelisin. Planı okuyan çalışan görevin varlığını bilir, belirli bir işi üstlendiğini gösteren bilgi görevlendirmedir, görevin yerine getirildiğini ise sonuç teyidi gösterir.
+
+Mert: Süper özetledin. O zaman son olarak ders özetini yapalım mı?
+
+Ece: Kesinlikle. Göreve başlamadan güncel planı, kendi sorumluluğunu ve bildirim yolunu mutlaka öğren. Tatbikatta ortaya çıkan görev çakışmasını sorumluya ilet ve düzeltmenin sonucunu izle Mert.

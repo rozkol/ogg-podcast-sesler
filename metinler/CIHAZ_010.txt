@@ -1,0 +1,49 @@
+Alarm Sistemleri ve Sensörler.
+
+Hırsızlık ve izinsiz giriş alarm sistemlerinde sensör, panel, siren, bildirim ve görevli sorumluluğu.
+
+Alarm, olayın kendisi değildir.
+
+Gece bir tesiste alarm sesi duyulduğunda güvenlik görevlisi için ilk önemli bilgi bir uyarının oluştuğudur. Uyarının gerçek bir olaydan mı, arızadan mı yoksa başka bir etkiden mi kaynaklandığı değerlendirilmelidir. Alarm sistemleri olağan dışı durumları fark etmeye ve ilgili kişilere bildirmeye yardım eder.
+
+Alarm sistemi, algılama cihazlarından veya manuel bildirimlerden gelen bilgiyi değerlendirip önceden tanımlanmış uyarı ve bildirimleri üreten düzenektir.
+
+Temel bileşenler.
+
+Sensör / dedektör: Belirli fiziksel değişimleri algılar.
+
+Kontrol paneli (merkez): Gelen olay bilgisini işleyerek sistem kurallarına göre uyarı oluşturur.
+
+Siren / ışıklı uyarıcı: Sesli veya görsel uyarı üretir.
+
+Bildirim birimi: Olay bilgisini uygun iletişim kanalıyla yetkili merkeze iletebilir.
+
+Güç kaynağı: Cihazların enerji ihtiyacını karşılar; sistemde yedek enerji bulunabilir.
+
+Sensörleri birbirinden ayır.
+
+PIR (pasif kızılötesi): Algılama alanındaki kızılötesi ışınım değişimi; hareketi algılamaya yardım eder.
+
+Manyetik kontak: Kapı veya pencerenin açılma/kapanma durumundaki değişim.
+
+Çift teknolojili hareket sensörü: Örneğin PIR ve mikrodalga algılamayı birlikte değerlendirir.
+
+Sınav ipucu. PIR ısı kaynaklı kızılötesi ışınımdaki değişimi algılar, kamera görüntüsü üretmez. Manyetik kontak açılma/kapanmayı algılar; siren ise algılama cihazı değil uyarı elemanıdır.
+
+Uyarıları doğru oku.
+
+Kurulu sistem, programlanan koşullar gerçekleştiğinde alarm oluşturabilir. Bazı sistemlerde pil azalması, iletişim kesintisi veya gövdeye müdahale gibi durumlar ayrıca bildirilir. Her uyarı türünün aynı anlama geldiği düşünülmemelidir. Bir alarm, tek başına izinsiz girişin kesinleştiği anlamına gelmez.
+
+Alarm: Algılanan olay için üretilen uyarı.
+
+Arıza: Sistemin sağlıklı çalışmasını etkileyebilecek teknik sorun.
+
+Müdahale (tamper) bildirimi: Cihazın gövdesi veya bağlantısıyla ilgili müdahale uyarısı; kapsam modele göre değişir.
+
+Örnek senaryo. Kontrol ekranında kapı sensörü uyarısı belirir. Görevli olayın yerini ve zamanını kaydeder, güvenli ve yetkili doğrulama yöntemlerini kullanır, gerektiğinde sorumlu birimlere haber verir. Gerçek olay ihtimali varsa görev talimatına uygun hareket eder.
+
+Önemli uyarı. Tekrarlanan alarmları otomatik olarak yanlış alarm sayma. Yetkisiz biçimde sensörü devre dışı bırakma, ayarları değiştirme veya olay kayıtlarını silme. Acil durumlarda can güvenliğini önceliklendir.
+
+Akılda tutma notu. Sensör algılar, panel değerlendirir, siren uyarır, görevli doğrular.
+
+Ders özeti. Alarm sistemi algılama ve uyarıyı birleştirir. Uyarı türünü doğru anlamak, olayın değerlendirilmesi ve teknik sorunların yetkili birime bildirilmesi için gereklidir.

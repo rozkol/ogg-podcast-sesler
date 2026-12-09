@@ -1,0 +1,13 @@
+Ece: Merhaba dinleyenler, bugün özel güvenlik görevlileri için hayati önem taşıyan görev içi haberleşme ve bildirim kurallarını konuşacağız, hazır mısın Mert?
+Mert: Hazırım Ece, özellikle telsiz konuşmalarında ve kriz anlarında nelere dikkat etmemiz gerektiği sınavda da çok soruluyor, hemen özetleyelim.
+Ece: Harika! İlk bildirimde alıcının durumu hemen anlaması şart. Mesela ortak alanda biri yere düştüğünde sadece "buraya biri gelsin" demek yetmez. Kim, nerede, ne oldu ve ne gerekiyor sorularının yanıtını net vermeliyiz.
+Mert: Yani görev noktasını, herkesin tanıyabileceği konumu ve gözlenen somut durumu söyleyeceğiz, değil mi? Sağlık konusunda kesinleşmemiş yorumlar yapmayacağız.
+Ece: Kesinlikle somut belirtiler aktarılmalı. Olağan görev veya arızalarda kurumun yetkili birimine bilgi verilirken, acil yardım gerektiğinde hemen yüz on iki aranmalı, açık adres verilerek çağrı görevlisinin soruları yanıtlanmalı.
+Mert: Burada hemen kanuni bir sorumluluk devreye giriyor galiba.
+Ece: Evet, Uygulama Yönetmeliği madde on üç uyarınca kamu düzeni bozulduysa yetkili genel kolluğa derhal bildirilmeli. Ayrıca beş bin yüz seksen sekiz sayılı kanunun madde dokuzuna göre zor kullanma veya yakalama gerektiren olaylar en hızlı yolla genel kolluğa bildirilmelidir.
+Mert: Madde yirmi bende ne diyordu Ece? Onu da unutmayalım.
+Ece: Beş bin yüz seksen sekiz sayılı kanunun madde yirmi / d bendi, görevle bağlantılı öğrenilen bir suçun yetkili genel kolluğa bildirilmemesinin yaptırımını düzenler, çok önemli bir detay!
+Mert: Sınavda kafamız karışmasın diye şu uyarıyı da ekleyelim: Acil bildirim gerekiyorsa kayıt tutmak asla bildirimin önüne geçmez. Kurum içi haberleşme ile genel kolluğa yapılacak bildirim ayrı ayrı yükümlülüklerdir.
+Ece: Ağzına sağlık Mert. Örnek senaryodaki gibi, "Bina giriş katı danışma yanı, bir ziyaretçi yerde, sağlık desteği gerekiyor" şeklinde net olmalıyız. Kurum içi mesajda kritik bilgilerin alındığını teyit etmeli ve saat, alıcı, verilen bilgiyi kayıt altına almalıyız.
+Mert: Ve unutmayalım, kişisel veriler altmış altı doksan sekiz sayılı kanunun madde dört ve on ikisine göre yalnızca gerekli ölçüde ve yetkili kanallardan paylaşılabilir.
+Ece: Aynen öyle! Açık konum, somut olay, hızlı bildirim ve teyit ile başarılı bir görev geçirmeniz dileğiyle, hoşça kalın.

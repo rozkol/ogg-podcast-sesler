@@ -1,0 +1,25 @@
+Ece: Herkese merhaba ÖGG Dostları podcastine hoş geldiniz Mert, bugün algılama, alarm ve uyarı sistemlerini konuşacağız hazır mısın?
+
+Mert: Hazırım Ece! Yangın belirtisinin algılanması, alarm bilgisinin gösterilmesi ve insanlara uyarı verilmesi arasındaki ilişkiyi çok merak ediyorum, hemen özetleyelim mi?
+
+Ece: Harika olur Mert. Diyelim ki bir kütüphanedesin; yangın alarm panelinde birinci kat okuma salonu bilgisi görünüyor ve girişteki ziyaretçiler uyarı sesini duyuyor. Görevli için bu yer bilgisi ekibe yapılacak bildirimin başlangıcıdır, ziyaretçi içinse bina planına göre ne yapacağının anlaşılır biçimde söylenmesi önemlidir.
+
+Mert: Kanunlar ne diyor peki Ece, sınavda çıkarsa kaçırmayalım?
+
+Ece: Binaların Yangından Korunması Hakkında Yönetmelik’in yetmiş beşinci maddesi, sistemin elle, otomatik algılama yoluyla veya bir söndürme sisteminden gelen sinyالتle devreye girebilmesini düzenler, bunlardan biri veya birkaçı kullanılabilir. Yetmiş altıncı madde ise alarm bilgisinin kontrol noktalarına, binadaki kişilere ve ilgili ekiplere iletilmesini ele alır.
+
+Mert: Bileşenleri de açalım o zaman, otomatik algılayıcı duman algılayıcısı bulunduğu yerdeki dumana tepki verir. Yangın ihbar butonu ise dumanı gören çalışanın bina planına uygun biçimde elle ihbar vermesini sağlar.
+
+Ece: Kesinlikle öyle! Kontrol paneli hangi bölümden sinyal geldiğini gösterir, görevli ekrandaki bölge bilgisini olduğu gibi aktarır. Sesli veya ışıklı uyarıcı ise sesli veya görsel işaretle insanlara ulaşır. Mesela örnek senaryoda görevli ekibe panel birinci kat okuma salonundan alarm gösteriyor der. Alarmın nedeni hakkında tahmin yürütmek ya da dumanı görmek için tehlikeli bölgeye yaklaşmak bildirimi geciktirebilir!
+
+Mert: Çok kritik bir uyarı bu! Peki dış yardım konusu nasıl?
+
+Ece: Çok önemli uyarıyı yineliyorum: Bina içindeki uyarı sesini duymak, dış yardım çağrısının alındığını tek başına göstermez. Yangın durumunda acil durum planını uygula ve güvenli bir yerden yüz on ikinin aranmasını sağla, aramayı başka biri üstlendiyse kimin aradığını ve ihbarın iletildiğini netleştir.
+
+Mert: Sınav ipucu zamanı geldi o halde!
+
+Ece: Sınav ipucu veriyorum arkadaşlar: Bir soru kökünde önce eylemi bul. Butona basılması elle ihbardır, panelin bir bölge göstermesi sinyalin yer bilgisidir, ışıklı uyarının görülmesi ise mesajın bir kişiye ulaştığını gösterir. Bu üç gözlemin her biri farklı bir aşamaya aittir.
+
+Mert: Özetle dersimiz: Algılayan, bilgiyi gösteren ve insanları uyaran bileşenleri işlevlerine göre ayır, ekibe yer ve kaynak bilgisi ver, ziyaretçilere geçerli talimatı aktar. Ağzına sağlık Ece!
+
+Ece: Görüşmek üzere arkadaşlar, hoşça kalın!

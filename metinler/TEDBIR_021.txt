@@ -1,0 +1,23 @@
+Acil Durumlarda Güvenli Yönlendirme.
+
+Acil durum türüne göre tahliye, güvenli geçiş, erişilebilir yönlendirme ve toplanma kontrolü.
+
+Önce olayın türünü ve güvenli yönü belirle.
+
+Bir tesiste acil durum bildirildiğinde görevliden insanları güvenli yöne sevk etmesi istenebilir. Önce olayın türünü ve kurum planına göre hangi geçişin kullanılabileceğini doğrula. Kısa, anlaşılır yönlendirme yap ve ekiplere açık bir geçiş bırak. Çıkışın engellendiği bilgisi gelirse bunu acil durum sorumlusuna ilet ve onaylı alternatif güzergâha ilişkin talimatı izle.
+
+Tahliye kararı verildi: Kullanılabilir güvenli çıkışları ve planın toplanma yerini göster.
+
+Bina içinde deprem sarsıntısı sürüyor: AFAD’ın Çök–Kapan–Tutun yönlendirmesini uygula. Çıkışa veya merdivenlere doğru koşma.
+
+Refakat desteği gerekiyor: Plan kapsamında görevlendirilen kişilerle iletişim kur ve erişilebilir yönlendirme yap.
+
+Tahliye tamamlanıyor: Planın sayım ve kontrol uygulamasına destek ol. Eksik veya yardım bekleyen kişi bilgisini yetkili ekibe bildir.
+
+İşyerlerinde Acil Durumlar Hakkında Yönetmelik madde 10, işverenin tahliye usullerini planda belirtmesini ve tahliye sonrası sayım dâhil gerekli kontrolleri yapmasını öngörür. Madde ayrıca yaşlı, engelli ve gebe çalışanlar ile kreşteki çocuklar için tahliye refakati tedbirlerini düzenler. 5188 Uygulama Yönetmeliği madde 15’e göre özel güvenlik görevlisi görev alanındaki afetlerde arama ve kurtarma görevlilerine yardımcı olur.
+
+Örnek senaryo. Sarsıntı bitmiş ve plan uyarınca tahliye başlıyor. Bir ziyaretçi hareket desteğine ihtiyaç duyduğunu bildiriyor. Görevli durumu refakat ekibine ve acil durum sorumlusuna iletir. Diğer kişileri belirlenmiş güvenli çıkışa yönlendirir ve tahliye sonrası eksik kişi bilgisini yetkili ekibe aktarır.
+
+Önemli uyarı. Gelen yardım ekibine açık adresi, olayın türünü, geçişi engelleyen durumu ve biliniyorsa yardım bekleyen kişinin son konumunu bildir. Kimseyi eşyasını almak için güvenli alanı terk edip tehlikeli bölgeye dönmeye yönlendirme.
+
+Ders özeti. Olay türünü doğrula, plan ve yetkili ekip yönlendirmesine uy, güvenli çıkışı açık tut ve tahliye sonrası kontrole destek ver.

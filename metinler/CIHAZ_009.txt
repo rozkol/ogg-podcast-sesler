@@ -1,0 +1,47 @@
+Biyometrik Güvenlik Sistemleri.
+
+Biyometrik tanıma yöntemleri, doğrulama ve tanımlama ayrımı, eşleşme hataları ve kişisel veri koruması.
+
+Kart yerine kişisel özellikler.
+
+Bir giriş kontrol sisteminde kart ya da şifre yerine kişinin parmak izi veya yüz özellikleri kullanılabilir. Sistem, ölçülen biyometrik özelliği önceden oluşturulan referansla karşılaştırır. Ancak teknoloji kullanılması, kişinin verilerinin her amaçla toplanabileceği anlamına gelmez. Güvenlik görevlisi hem teknik sonucu hem de mahremiyeti gözetir.
+
+Biyometrik tanıma, kişinin fiziksel veya davranışsal özelliklerinden yararlanarak otomatik kimlik doğrulama ya da tanımlama yapılmasıdır.
+
+Başlıca yöntemler.
+
+Parmak izi: Parmak derisindeki çizgi örüntüleri.
+
+Yüz tanıma: Yüzün teknik olarak çıkarılan ayırt edici özellikleri.
+
+İris tanıma: Gözün renkli bölümünün örüntüsü.
+
+Retina tanıma: Gözün arka kısmındaki damar örüntüsü.
+
+Damar tanıma: Örneğin avuç içi veya parmak damar örüntüsü.
+
+Sınav ipucu. İris gözün ön bölümündeki renkli yapıdır; retina gözün arka bölümündeki ışığa duyarlı tabakadır. Aynı tanıma yöntemi değildir.
+
+Sistem nasıl karar verir?
+
+Kayıt sırasında özelliklerden sayısal bir referans şablon oluşturulabilir. Sonraki ölçüm bu şablonla karşılaştırılır. Eşleşme bir benzerlik değerlendirmesidir, mutlak kesinlik değildir.
+
+Doğrulama (1:1): İddia edilen bir kimliğin referansıyla karşılaştırma.
+
+Tanımlama (1:N): Ölçümün birden fazla kayıtla karşılaştırılması.
+
+Farklı kişilerin özelliklerinin yanlışlıkla eşleşmesi hatalı eşleşmedir. Aynı kişiye ait iki ölçümün eşleşmemesi ise hatalı eşleşmemedir. Ölçüm koşulları, cihaz ve algoritma performansı sonucu etkileyebilir.
+
+Önemli uyarı. Biyometrik eşleşme kimlik doğrulamasına yardımcı olur; geçiş yetkisi ayrıca kontrol edilir. Eşleşmeme tek başına ihlal kanıtı değildir.
+
+Hukuki sınırlar.
+
+6698 sayılı Kanun madde 6 uyarınca biyometrik veri özel nitelikli kişisel veridir. İşleme şartı bulunmalı, madde 4 gereği amaçla sınırlı ve ölçülü hareket edilmeli, madde 12 uyarınca veri güvenliği sağlanmalıdır. Sayısal şablon da biyometrik niteliğini korur.
+
+Önemli uyarı. KVKK Kurulunun 29.04.2026 tarihli 2026/921 sayılı ilke kararı uyarınca yalnızca mesai takibi için biyometrik veri işlemek, açık rıza bulunsa bile ölçülülük şartını karşılamaz. Kart veya PIN gibi alternatifler kullanılmalıdır. Diğer güvenlik amaçları somut olay ve hukuki işleme şartlarına göre ayrıca değerlendirilir.
+
+Örnek senaryo. Yetkili bir ziyaretçinin kimlik doğrulaması başarısız olur. Görevli kişiyi suçlamaz; onaylı alternatif doğrulama sürecini uygular ve sonucu yetkili birime bildirir. Kendi telefonuna yüz veya parmak izi verisi kaydetmez.
+
+Akılda tutma notu. Kimlik: kim? Yetki: girebilir mi? Veri: hangi amaçla, hangi hukuki şartla?
+
+Ders özeti. Biyometrik yöntemler kimlik kontrolünü destekler. Yanılma olasılığı, yetkilendirme, veri güvenliği ve ölçülülük birlikte değerlendirilmelidir.

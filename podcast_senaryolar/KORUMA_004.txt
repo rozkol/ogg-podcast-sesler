@@ -1,0 +1,16 @@
+Ece: Herkese merhaba ÖGG podcastine hoş geldiniz Mert, bugün mesleki etik gizlilik ve kişisel verileri konuşacağız hazır mısın?
+Mert: Hazırım Ece, özellikle bu gizlilik kuralları ve kanun maddeleri sınavda çok çıkıyor, hemen özetleyelim derim.
+Ece: Harika, temel kuralımız şu Mert kişi koruma görevinde tarafsız iletişim kuracağız, bilgiyi amacına uygun kullanacağız. Görev nedeniyle gördüğümüz bilgiyi mutlaka koruyacağız.
+Mert: Diyelim ki bir ziyaretçi geldi, tanıdığı olduğunu söyleyip korunan kişinin telefonunu istiyor, ne yapacağız?
+Ece: Kimliğini ve talebin dayanağını doğrulayamadığımız için kesinlikle numarayı vermiyoruz Mert. Ziyaretçiyi kurumun yetkili iletişim birimine yönlendiriyoruz. Baskıya veya yakınlığa göre asla taviz vermiyoruz.
+Mert: Peki yasal dayanağımız nedir? Sınavda sorarlar bunu kesin.
+Ece: Altmış altı doksan sekiz sayılı kanun madde dörde göre kişisel veri, belirli ve meşru bir amaç için o amaçla bağlantılı ve ölçülü biçimde işlenir. Madde beş şartları, madde on iki ise veri güvenliği yükümlülüklerini düzenler.
+Mert: Unutmayalım, madde on iki bölü dörde göre öğrenilen kişisel veriyi hukuka aykırı biçimde açıklamama ve işleme amacı dışında kullanmama yükümlülüğü görevden ayrılınca da sürer.
+Ece: Kesinlikle öyle Mert. Kimliği doğrulanmamış biri kayıt isterse bilgi vermeden yetkili başvuru kanalını göstereceğiz. İlgili birime olay bilgisi iletilecekse alıcıyı doğrula ve yalnız görev için gereken bilgiyi kurumun yetkili kanalından gönder.
+Mert: Ya kayıt yanlış kişiye gönderilirse?
+Ece: Durumu gecikmeden kurumun veri güvenliği bildirim kanalına bildireceğiz ve belirtilen adımları izleyeceğiz. Tanıdık biri ayrıcalık isterse aynı kuralları uygulayıp varsa çıkar çatışmasını amire bildireceğiz.
+Mert: Burada çok önemli bir uyarı var değil mi Ece? Görev bilgisi kişisel sohbet gruplarına, sosyal medyaya veya kişisel depolama alanına taşınmamalıdır.
+Ece: Kesinlikle Mert. Erişim yetkimiz olması veriyi görev dışında kullanabileceğimiz anlamına gelmez. Olay kaydında varsayımı veya özel hayat ayrıntısını değil, görevin gerektirdiği olguyu belirteceğiz.
+Mert: Örnek senaryomuzu da verelim, bir ekip üyesine olay tutanağının tamamı yanlışlıkla gönderilirse ne yapacağız?
+Ece: Paylaşımı yaymadan durumu yetkili kanala bildireceğiz bildirimde yanlış alıcıyı, zamanı ve hangi kaydın etkilendiğini belirteceğiz, sonraki aktarım için alıcıyı kurum kayıtlarıyla doğrulayacağız.
+Mert: Harika özetledik Ece, dersin özeti olarak aktarım öncesi amacı, dayanağı, alıcıyı ve gerekli bilgi miktarını kontrol edeceğiz, şüpheli isteği yetkili kanala yönlendirip veri güvenliği olayını gecikmeden bildireceğiz. Ağzına sağlık!

@@ -1,0 +1,21 @@
+Tatbikat ve Olay Sonrası Değerlendirme.
+
+Bir tatbikatın sonucunu değerlendirme, somut gözlemi kaydetme ve düzeltmenin işe yaradığını doğrulama.
+
+Tahliye tatbikatında son kişi bahçeye üç dakikada çıktı. Aynı anda sayım görevlisi ziyaretçi listesini bulamadığını bildirdi. Tatbikat başarılı mı? Süre, çıkışın ne kadar sürdüğünü gösterir. İçeride kalmış olabilecek bir kişiyi belirleme adımının işlediğini göstermek için sayımın nasıl tamamlandığına da bakmak gerekir.
+
+İşyerlerinde Acil Durumlar Hakkında Yönetmelik’in 13. maddesine göre tatbikat formuna uygulama tarihi, belirlenen eksikler ve bunları gidermek için yapılacak düzenlemeler yazılır. Ek-2 örnek form sunar. Maden işyerleri kendi özel yönetmeliklerindeki süreye tabidir. Diğer işyerlerinde tatbikatlar arasındaki süre bir yılı geçemez. Deneyimler ışığında acil durum planı gözden geçirilir ve gereken düzeltmeler yapılır.
+
+Gözlem: Toplanma yerindeki görevli güncel listeye ulaşamadı.
+
+Düzeltme: Vardiya sorumlusu, listeye erişim görevini ve yedek görevliyi tanımlar.
+
+Doğrulama: Sonraki uygulamada asıl görevli yokken yedek görevlinin doğru listeyle sayım yapabildiği görülür.
+
+Örnek senaryo. Gerçek bir alarm sonrasında iki çalışan anonsu duymadığını söylüyor. Güvenlik görevlisi bu ifadeleri yer ve saat bilgisiyle kaydediyor. Hoparlörün arızalı olduğunu henüz bilmiyor. Teknik ekipten ilgili bölümde kontrol istiyor. Böylece tanık anlatımı, araştırılacak neden ve teknik kontrolün sonucu kayıtta birbirine karışmıyor.
+
+Önemli uyarı. Gerçek olay sürerken öncelik can güvenliği ve acil bildirimdir. Olay kontrol altına alındığında vardiya kayıtları, ekip bildirimleri ve tanık anlatımlarıyla zaman sırasını oluştur. Hangi adımın işe yaradığını da kaydet. Örneğin alternatif kapının zamanında açılması yığılmayı önlediyse bu uygulamanın sonraki vardiyada nasıl sürdürüleceğini belirt.
+
+Sınav ipucu. Düzeltme önerisinin yanına işi kimin, ne zamana kadar yapacağını ve sonucun nasıl kontrol edileceğini yazmak takibi kolaylaştırır. Bir ekipman için servis talebi açılması başlangıçtır. İlgili yerde yapılan kontrolün sonucu kayda geçtiğinde eksikliğin giderilip giderilmediği anlaşılır.
+
+Ders özeti. Tatbikatı hedeflenen görevler üzerinden değerlendir. Gözlemi kaydet, eksikliğe uygun düzenlemeyi belirle ve sonucu yeniden sınayarak planı güncelle.

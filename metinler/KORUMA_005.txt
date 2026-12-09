@@ -1,0 +1,25 @@
+Önleyici Risk Değerlendirmesinin Temelleri.
+
+Tehlike, risk ve ramak kala olay ayrımını öğren. Günlük güvenlik gözlemlerini yetkili birime somut ve öncelikli biçimde bildir.
+
+Zarara yol açabilecek koşulu tanımla.
+
+Yağmurlu bir günde toplantı alanının girişinde su birikiyor. Görevli ıslak zemini bir tehlike olarak not ediyor. İnsanların kayıp düşmesi ve yaralanması bu tehlikeyle ilişkili risktir. Bir ziyaretçi kayıp dengesini yakaladıysa ve yaralanmadıysa bu durum ramak kala olay olarak kaydedilebilir.
+
+İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği madde 4, tehlikeyi zarar verme potansiyeli, riski ise o tehlikenin zararlı bir sonuca yol açma ihtimali üzerinden tanımlar. Önceliği belirlerken olayın gerçekleşme olasılığı ile olası sonucun ciddiyetini birlikte düşün.
+
+Tehlikeyi ve etkilenenleri belirle: Yağmur suyu girişte birikiyor. Ziyaretçiler ve çalışanlar alandan geçiyor.
+
+Geçici uygulamayı ve sorumluyu belirle: Görev kapsamına uygun şekilde geçiş yapanları uyar ve teknik ekibe konumu bildir.
+
+Kaydet ve paylaş: Saat, gözlenen koşul, alınan önlem ve bildirilen görevliyi yaz.
+
+Gözden geçir: Temizlikten sonra zeminin kuruduğunu teyit et. Yağmur yeniden birikmeye yol açarsa yeniden bildir.
+
+Örnek senaryo. Bir ziyaretçi sıcak ortamda başının döndüğünü ve ayakta duramadığını söylüyor. Görevli sorunu bildirmekle yetinmeyip kurumun ilk yardım desteğini istiyor. Bilinç veya normal solunum değişirse 112’yi arıyor. Acil ihtiyaç, daha sonra yapılacak rutin risk kaydı için bekletilmiyor.
+
+Önemli uyarı. Gözlemde kişi hakkında varsayım yerine koşulu ve olguyu kaydet. Risk bildirimini, kurumun resmî risk değerlendirmesi ekibinin yapacağı çalışmayla karıştırma. Yönetmeliğin madde 5’i işverenin risk değerlendirmesi yapma veya yaptırma yükümlülüğünü düzenler. Görevli, somut bilgiyle bu sürece katkı sağlar.
+
+Bir önlem işe yaradıysa bunu gözlemle doğrula. Örneğin temizlik tamamlandı bilgisi geldiğinde geçişte su birikintisinin kalıp kalmadığına bak. Alandaki sorun sürüyorsa kayıt durumunu açık tut ve sorumlu ekibe haber ver.
+
+Ders özeti. Zarar kaynağını belirle, kimin nasıl etkilenebileceğini düşün, uygun önlemi ve sorumluyu kaydet. Koşullar değişirse önlemin işe yarayıp yaramadığını yeniden kontrol et.

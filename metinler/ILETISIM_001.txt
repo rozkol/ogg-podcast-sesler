@@ -1,0 +1,29 @@
+İletişimin Temel Unsurları ve Süreci.
+
+Kaynak, mesaj, kanal, alıcı, geri bildirim ve iletişim engellerinin güvenlik hizmetindeki karşılığı.
+
+Mesajın ulaştığını nasıl anlarsın?
+
+Bir güvenlik görevlisi, girişte bekleyen ziyaretçiyi danışmaya yönlendiriyor. Yakında bir anons başlayınca ziyaretçi cümlenin sonunu duymuyor ve ters yöne gidiyor. Görevli talimatı yeniden, daha açık biçimde verir. Bu kez ziyaretçinin hangi noktaya gideceğini kısaca doğrular. İletişimin başarı ölçütü, mesajın amacına uygun anlaşılmasıdır.
+
+İletişim, kişiler arasında bilgi, duygu veya düşüncenin aktarılması ve anlamlandırılması sürecidir. Gönderici ile alıcı konuşma ilerledikçe rol değiştirebilir. Ziyaretçi açıklama istediğinde bir mesaj da o gönderir.
+
+Kaynak: Yönlendirmeyi yapan görevli.
+
+Mesaj: Ziyaretçinin gideceği yer ve izleyeceği yön.
+
+Kanal: Yüz yüze konuşma, telefon, telsiz veya yazılı yönlendirme.
+
+Alıcı: Mesajı alan ve yorumlayan ziyaretçi.
+
+Geri bildirim: Ziyaretçinin anladığı yönü söylemesi veya açıklama istemesi.
+
+Gürültü veya engel: Anons sesi, kesilen telsiz iletisi veya anlamı bilinmeyen bir kısaltma.
+
+Gönderici, mesajı sözcükler ya da işaretlerle ifade eder. Alıcı ise bunları kendi bilgisi ve bulunduğu koşullar içinde yorumlar. Aynı kapıya iki farklı ad verilmesi yanlış anlamaya yol açabilir. Kurumda kullanılan kapı adını söylemek, gerekirse bilinen bir referans eklemek ve almayı doğrulamak bu riski azaltır. Mesaj bölünürse yalnızca eksik kısmı tahmin etme. Zaman veya yer gibi kritik bilgiyi yeniden söyle ve alıcının verdiği yanıtı ilk talimatla karşılaştır.
+
+Örnek senaryo. Telsizden ‘yan girişte bekleyin’ dendiğinde bir ekip üyesi hangi kapının kastedildiğini soruyor. Görevli ‘otoparka bakan personel girişi’ diyerek bilgiyi netleştiriyor. Alıcının aynı noktayı tekrar etmesi, talimatın doğru anlaşıldığını gösteren geri bildirimdir.
+
+Sınav ipucu. Kanal mesajın taşındığı yoldur. ‘Telsiz’ kanal, ‘personel girişinde bekle’ mesajdır. Gürültü, fiziksel sesin yanı sıra anlamı bozan kısaltma ve kesinti gibi engelleri de kapsar.
+
+Ders özeti. Kimin, neyi, hangi yolla ve kime aktardığını belirle. Önemli mesajlarda alıcıdan geri bildirim alarak anlamı doğrula.

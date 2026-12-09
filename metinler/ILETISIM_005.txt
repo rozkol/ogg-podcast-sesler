@@ -1,0 +1,25 @@
+İletişim Engelleri ve Yanlış Anlamaları Giderme.
+
+Fiziksel, teknik ve anlamsal engelleri fark etme; yeniden ifade ve teyitle yanlış anlamayı giderme.
+
+Tekrar etmeden önce engeli bul.
+
+Telsizden ‘kuzey servis kapısında bekleyin’ mesajı iletilirken ses kesiliyor. Alıcı ‘servis kapısı’ ifadesini duyuyor fakat hangi kapının kastedildiğini bilmiyor. Bu durumda aynı eksik bilgiyle hareket etmek yerine belirsiz kısmı yeniden soruyor. Gönderici açık konumu aktarıyor ve takım arkadaşının tekrarını kontrol ediyor.
+
+İletişim engeli, mesajın iletilmesini veya amaçlandığı biçimde anlaşılmasını zorlaştıran durumdur. Yüksek anons sesi fiziksel, bağlantı kesilmesi teknik, anlamı bilinmeyen kısaltma anlamsal bir engeldir. Dinlemeden sonucu varsaymak da mesajın anlamı üzerinde etkili olabilir.
+
+Ortam gürültüsü: Koşullar elveriyorsa daha sakin bir iletişim noktası seç veya okunabilir yönlendirme kullan.
+
+Telsiz kesintisi: Eksik bölümü yeniden iste. Gerekiyorsa kurumun yetkili alternatif kanalını kullan.
+
+Belirsiz kurum kısaltması: Açık ve ortak kullanılan adla değiştir.
+
+Farklı anlama: Kritik bilgiyi geri söyle, göndericiden doğrulama veya düzeltme al.
+
+Teyit döngüsünde gönderici kritik bilgiyi verir, alıcı anladığı bilgiyi geri aktarır, gönderici de doğrular veya düzeltir. Düzeltmeden sonra alıcı kritik bilgiyi yeniden teyit eder. Alıcının yalnızca ‘tamam’ demesi mesajı aldığını gösterebilir. Hangi yer veya saati anladığını kontrol etmek gerekiyorsa, o ayrıntıyı kendi sözleriyle iletmesini iste. Bu doğrulamayı, sonraki ekip aynı bilgiyle güvenli biçimde hareket edebilene kadar sürdür.
+
+Örnek senaryo. Yüksek anons sırasında bir ziyaretçi ‘doğu girişi’ ifadesini ‘doğru giriş’ olarak duyuyor. Görevli doğu girişinin avluya bakan kapı olduğunu söylüyor, yön levhasını gösteriyor ve ziyaretçinin gideceği noktayı teyit ediyor.
+
+Sınav ipucu. Engel fiziksel, teknik veya anlamsal olabilir. Soru hangi engelin oluştuğunu soruyorsa mesajı kimin yanlış söylediğine değil, bilginin nerede ve nasıl bozulduğuna bak.
+
+Ders özeti. Engeli belirle, mesajı açıklaştır veya kanalı değiştir. Kritik ayrıntıyı alıcının geri aktarımı ve göndericinin doğrulamasıyla kontrol et.

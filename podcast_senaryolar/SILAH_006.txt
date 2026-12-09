@@ -1,0 +1,27 @@
+Ece: Herkese merhaba ÖGG Dostları podcastine hoş geldiniz Mert, bugün envanter yönetimi, noksanlık ve kayıp bildirimini konuşacağız hazır mısın?
+
+Mert: Hazırım Ece, özellikle vardiya değişimlerindeki uyuşmazlıklar bazen kafamı karıştırıyor. Mesela envanter uyuşmazlığı ile doğrulanmış kayıp aynı şey mi?
+
+Ece: Kesinlikle değil Mert. Vardiya başında görevli, envanterde görünen bir kalemin teslim kaydında karşılığını bulamazsa, o anda bildiği şey iki kaydın uyuşmadığıdır, eşyanın nerede olduğu henüz doğrulanmamıştır.
+
+Mert: Peki bu durumda sorumluya haber vermek için uyuşmazlığın nedenini araştırıp kesinleştirmeyi beklememiz gerekir mi?
+
+Ece: Asla! Kesinlikle bekleme. İlk bildirimde eksik bilgiyi ve uyuşmazlığın hangi kontrolde fark edildiğini söylemelisin. Emniyet Genel Müdürlüğü Özel Güvenlik Mevzuat Kitabı da silah sorumluluğu ve devir teslim kayıtlarında bunu açıkça söyler.
+
+Mert: Anladım, peki bu süreci nasıl raporlayacağız?
+
+Ece: Kayıtlar uyuşmuyor sahasında ilgili kayıt, farkın niteliği ve gözlem zamanı yazılır. Kayıp doğrulandığında ise kaynağı ve bildirilen birim eklenir. Yeni bilgi geldiğinde önceki bildirimin hangi kısmı güncellendi belirtilir.
+
+Mert: Bir örnek senaryo versene Ece, tam otursun kafamda.
+
+Ece: Tabii ki. Görevli saat on yedi ellide teslim kaydındaki eksikliği görüyor ve on yedi elli ikide sorumluya bildiriyor. Önceki vardiya belgenin henüz işlenmediğini söylüyor. Görevli açıklamayı kaynağıyla not ediyor. Yetkili sorumlu işlem belgesini doğruladığında ilk bildirimi alan birime sonucu iletiyor.
+
+Mert: Çok mantıklı. Peki dikkat etmemiz gereken kritik bir uyarı var mı?
+
+Ece: Var! Bir kişinin kayıpla ilgisi olduğu yönündeki doğrulanmamış yorumları asla tutanağa olgu olarak geçirme. Tarih, gözlem, bildirim ve sonraki kontrol bilgileri kendi başlıklarıyla yazılmalı. Bekleyen bir işlem varsa sonraki vardiyaya konunun kime bildirildiği ve takibin kimde olduğu açıkça belirtilmeli.
+
+Mert: Sınav için de bir ipucu alabilir miyiz o zaman?
+
+Ece: Sınav ipucu tam da burası Mert! Noksanlık fark edildiği saat ile kayıp doğrulandığı saat farklı olabilir. Soruda ilk bildirim isteniyorsa fark edildiğinde yapılan işlemi seç. Sonuç kaydı isteniyorsa doğrulamayı yapan birimi ve yeni bilgiyi ara.
+
+Mert: Harika özetledin Ece, o zaman ders özetini de ben patlatayım: Uyuşmazlığı gecikmeden bildir, nedeni hakkında tahmin yürütme ve doğrulanan sonucu ilk kayıtla ilişkilendir. Ağzına sağlık!

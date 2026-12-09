@@ -1,0 +1,27 @@
+Nokta Hizmeti ve Vardiya Teslimi.
+
+Sabit görev noktasında gözlem, vardiya devri ve tamamlanmamış işlerin aktarılması.
+
+Yeni vardiya, önceki vardiyanın bildiklerini devralır.
+
+Bir binanın giriş noktasında görev değişiyor. Önceki vardiya, arızalı bir haberleşme cihazını teknik birime bildirmiş ve yanıt bekliyor. Yeni görevli bu bilgiye erişebilirse işlemi zamanında takip eder. Teslimin amacı, görevde süreklilik sağlamak ve açık işlerin kaybolmasını önlemektir.
+
+Nokta hizmeti, görevlendirilen belirli bir yerde gözlem ve güvenlik işlemlerinin sürdürülmesidir. Giriş noktası bu hizmetin bir örneğidir. Uygulanacak giriş kontrollerinin ayrıntısı, görev talimatı ve ilgili kanuni hükümlerden belirlenir. Örneğin, bir danışma noktasında yönlendirme yapılıyor olabilir. Aynı yerde güvenlik kontrolü de yürütülüyorsa görevli her işlem için ilgili kurala uyar.
+
+5188 madde 12 uyarınca özel güvenlik kimlik kartı, görev alanı ve süresi içinde görünür biçimde yakaya takılır. Kartı üzerinde bulunmayan görevli madde 7’deki yetkileri kullanamaz. M.9’daki görev alanı ve süresi sınırı da nokta hizmeti için geçerlidir.
+
+Açık işler: Bildirilmiş olan cihaz arızasının takip durumu.
+
+Güncel görev talimatı: Yetkili sorumlu tarafından duyurulan geçici yönlendirme bilgisi.
+
+Göreve tahsis edilenler: Teslim edilen malzemenin durumu ve kayıtla uyuşup uyuşmadığı.
+
+Yapılan bildirim: Kime, ne zaman ve hangi tespitin iletildiği.
+
+Örnek senaryo. Devraldığın kayıtta cihazın çalıştığı yazıyor ancak görev başında cihazın arıza uyarısı verdiğini görüyorsun. Gözlediğin durumu ve zamanı kaydet, uyuşmazlığı yetkili sorumluya bildir. Birinin hatası olduğu sonucuna varmadan doğrulanabilir bilgiyi aktar.
+
+Önemli uyarı. Olağan vardiya teslimi, acil bildirimin zamanını belirlemez. Görev alanında genel güvenlik ve kamu düzeni bozulduğunda Uygulama Yönetmeliği madde 13 uyarınca yetkili genel kolluğa derhal bildirim yapılır.
+
+Sınav ipucu. Nokta hizmetinde görevin yürütüldüğü yer sabittir. Vardiya tesliminde amaç, o noktadaki görev ve açık işlerin izlenebilir biçimde sürmesidir.
+
+Ders özeti. Güncel talimatı ve açık kayıtları kontrol et. Gözlediğin uyuşmazlıkları yetkili sorumluya bildir. Vardiya devrinde izlenmesi gereken bilgileri kısa ve somut aktar.

@@ -1,0 +1,53 @@
+El Tipi Metal Dedektörleri.
+
+El tipi metal dedektörünün temel çalışma ilkesi, göstergeleri ve güvenli kullanım sorumluluğu.
+
+El tipi dedektör nedir?
+
+Bir giriş noktasında görevli, metal algılamasına ilişkin ek bilgiye ihtiyaç duyabilir. El tipi dedektör, taşınabilir yapısı sayesinde bu değerlendirmeyi destekler. Duyarlı kapının yerine her durumda geçmez; kontrolün nasıl yapılacağı görev talimatı, eğitim ve ilgili mevzuata göre belirlenir.
+
+El tipi metal dedektörü (HHMD), metal nesnelerin elektromanyetik etkisini algılayan, elle taşınabilen ve operatöre uyarı veren güvenlik cihazıdır.
+
+Çalışma ilkesi ve parçaları.
+
+Algılama sistemi bir elektromanyetik alan oluşturur ve metalin etkisiyle meydana gelen değişimi değerlendirir. Cihaz görüntü oluşturmaz, kişinin kimliğini doğrulamaz ve algılanan nesnenin hukuki niteliğini belirlemez. Uyarılar cihazın modeline göre ses, ışık veya titreşim şeklinde olabilir.
+
+Algılama yüzeyi: Metal varlığına ilişkin sinyali algılayan bölümdür.
+
+Tutma sapı: Cihazın ergonomik biçimde tutulmasını sağlar.
+
+Durum ve alarm göstergeleri: Hazır olma, düşük pil veya algılama gibi farklı durumları bildirebilir.
+
+Pil veya şarj edilebilir batarya: Cihazın enerji kaynağıdır.
+
+Hangi cihaz, hangi bilgi?
+
+Kapı tipi dedektör: Geçiş sırasında metal algılama uyarısı.
+
+El tipi dedektör: Metal algılamasına ilişkin daha yerel uyarı.
+
+iks rey eşya tarayıcısı: Eşyanın içeriğine ilişkin görüntü.
+
+Önemli uyarı. Metal algılama uyarısı ile düşük pil uyarısı aynı şey değildir. Göstergelerin rengi ve anlamı modele bağlıdır; üretici kılavuzundan öğrenilmelidir.
+
+Güvenli ve saygılı kullanım.
+
+Göreve başlamadan pil, gövde ve durum göstergesini kurum prosedürüne göre kontrol et.
+
+Cihazı yalnızca eğitimini aldığın şekilde, kişinin mahremiyetine ve kişisel alanına saygı göstererek kullan.
+
+Uyarıyı nesnenin tehlikeli olduğuna ilişkin kesin kanıt sayma; görev talimatı ve yetki sınırında değerlendir.
+
+Arıza veya düşük pil uyarısını bildir; yetkisiz teknik ayar veya onarım yapma.
+
+5188 sayılı Kanun madde 7/a, korunan alana girmek isteyenlerin dedektörle kontrol edilmesine ilişkin yetkiyi düzenler. Bu hüküm, tek başına sınırsız elle üst araması yetkisi vermez.
+
+Önemli uyarı. Tıbbi implant veya özel sağlık durumu bildirildiğinde üretici ve hekim uyarılarına, kurumun hukuka uygun alternatif kontrol prosedürüne uy. Her cihaz için aynı güvenlik garantisi verilemez.
+
+Örnek senaryo. Görev sırasında düşük pil göstergesi belirir. Görevli bunu ziyaretçide metal bulunduğu şeklinde yorumlamaz. Durumu sorumluya bildirerek kurumun güvenli çalışma ve cihaz değişim prosedürünü uygular.
+
+Sınav ipucu. El tipi dedektörün temel işlevi metal algılamaktır. X ışınıyla görüntüleme, biyometrik tanıma veya kimyasal madde analizi yapmaz. EGM’nin 114. temel sınavında cihazın vücuda dik tutularak kontrol edilmesi yanlış seçenek olarak verilmiştir; uygulamada modelin eğitim talimatı esas alınır.
+
+Akılda tutma notu. Metal uyarısı başka, cihaz durum uyarısı başka.
+
+Ders özeti. El tipi dedektör taşınabilir elektromanyetik algılama aracıdır. Cihaz göstergelerinin doğru yorumlanması, sağlık uyarılarına dikkat edilmesi ve hukuki sınırların korunması görevlinin sorumluluğudur.

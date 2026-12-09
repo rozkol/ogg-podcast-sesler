@@ -1,0 +1,27 @@
+Ece: Herkese merhabası, ÖGG Eğitim Kulübü'ne hoş geldiniz Mert. Bugün yangın söndürme donanımını tanıma ve görev sınırlarını konuşuyoruz.
+
+Mert: Harika bir konu Ece. Hemen sorayım, devriyede sadece levhaya bakmak yeterli mi?
+
+Ece: Kesinlikle yetersiz Mert. Mesela teslimattan sonra koridorda levha görünüyor ama altına palet bırakılmışsa cihaz alınamaz. Ekipmanın yerini bulmak ile gerektiğinde ona ulaşabilmek iki ayrı kontroldür.
+
+Mert: Anladım. Peki taşınabilir söndürücü ile yangın dolabı arasındaki fark nedir?
+
+Ece: Taşınabilir cihaz, söndürücü maddeyi kendi gövdesinde taşır ve uygun olduğu yangın sınıfları etiketinden kontrol edilir. Yangın dolabı ise sabit su tesisatına bağlı hortum donanımı barındırır, kapağının açılabildiği alan da kontrol edilmelidir.
+
+Mert: Mevzuatta bunun yeri var mı?
+
+Ece: Var tabii ki Mert. Binaların Yangından Korunması Hakkında Yönetmelik’in doksan dördüncü maddesi yangın dolaplarını, doksan dokuzuncu maddesi ise taşınabilir söndürme cihazlarını düzenler. Cihaz tipi ve sayısı riske göre belirlenir.
+
+Mert: Sınav ipucu gelir mi buradan?
+
+Ece: Dikkat! Eksik cihaz gördüğünde başka bölümden rastgele cihaz taşıyarak boşluğu kapatma, diğer bölümü korumasız bırakırsın. Kontrolde yerini, etiket okunabilirliğini ve erişim yolunu incele. Eksikliği bildirirken katı, bölümü, donanım türünü ve sorunu belirt. Dış görünüşten cihazın çalışacağını kesin söyleyemezsin, teknik bakım ve dolum işlemlerini yetkili kişilere bırak.
+
+Mert: Ya yükleme kapısı yanında arabayla kapanan bir dolap görürsek?
+
+Ece: Sorumlu birime hangi dolabın açılamadığını bildirirsin. Araba kaldırılınca yeniden gidip erişimin sağlandığını kontrol eder, vardiya kaydına ilk gözlemi ve düzeltmenin sonucunu ayrı ayrı yazarsın.
+
+Mert: Gerçek yangın anında ne yapmalıyız peki?
+
+Ece: En önemli uyarı bu! Donanım aramak ihbarı geciktirmemeli. İnsanları uyar, güvenli yerden yüz on ikiyi ara ve acil durum planındaki görevini uygula. Altı bin üç yüz otuz bir sayılı Kanun’un on birinci maddesi uyarınca işveren, yangınla mücadele için eğitimli kişileri görevlendirir. Duman veya ısı güvenli çıkışı tehdit ediyorsa geri çekil ve durumu ekibe bildir.
+
+Mert: Özetle donanımı işlevinden tanı, erişimi kontrol et, eksikliği konumuyla bildir diyoruz. Ağzına sağlık Ece.

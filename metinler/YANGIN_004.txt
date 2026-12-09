@@ -1,0 +1,23 @@
+Algılama, Alarm ve Uyarı Sistemleri.
+
+Yangın belirtisinin algılanması, alarm bilgisinin gösterilmesi ve insanlara uyarı verilmesi arasındaki ilişkiyi öğren.
+
+Bir kütüphanede görevli, yangın alarm panelinde “Birinci kat, okuma salonu” bilgisini görüyor. Aynı sırada girişteki ziyaretçiler uyarı sesini duyuyor. Görevli için paneldeki yer bilgisi ekibe yapılacak bildirimin başlangıcıdır. Ziyaretçi içinse önemli olan, bina planına göre o anda ne yapacağının anlaşılır biçimde söylenmesidir.
+
+Binaların Yangından Korunması Hakkında Yönetmelik’in 75. maddesi, sistemin elle, otomatik algılama yoluyla veya bir söndürme sisteminden gelen sinyalle devreye girebilmesini düzenler. Bu yollardan biri veya birkaçı kullanılabilir. 76. madde ise alarm bilgisinin kontrol noktalarına, binadaki kişilere ve ilgili ekiplere iletilmesini ele alır.
+
+Otomatik algılayıcı: Hangi belirti algılandı?, Duman algılayıcısı bulunduğu yerdeki dumana tepki verir.
+
+Yangın ihbar butonu: Bir kişi uyarıyı nasıl başlattı?, Dumanı gören çalışan bina planına uygun biçimde elle ihbar verir.
+
+Kontrol paneli: Hangi bölümden sinyal geldi?, Görevli ekrandaki bölge bilgisini olduğu gibi aktarır.
+
+Sesli veya ışıklı uyarıcı: Uyarı insanlara nasıl ulaşıyor?, Ziyaretçiler sesli veya görsel bir işaret alır.
+
+Örnek senaryo. Görevli ekibe “Panel birinci kat okuma salonundan alarm gösteriyor” diye bildirir. Bu cümle bilginin kaynağını açık tutar. Daha sonra bir çalışan o katta duman gördüğünü söylerse görevli bu yeni bilgiyi çalışanın gözlemi olarak iletir. Alarmın nedeni hakkında tahmin yürütmek ya da dumanı görmek için tehlikeli bölgeye yaklaşmak bildirimi geciktirebilir.
+
+Önemli uyarı. Bina içindeki uyarı sesini duymak, dış yardım çağrısının alındığını tek başına göstermez. Yangın durumunda acil durum planını uygula ve güvenli bir yerden 112’ye haber verilmesini sağla. Aramayı başka biri üstlendiyse kimin aradığını ve ihbarın iletildiğini netleştir.
+
+Sınav ipucu. Bir soru kökünde önce eylemi bul. Butona basılması elle ihbardır. Panelin bir bölge göstermesi sinyalin yer bilgisidir. Işıklı uyarının görülmesi ise mesajın bir kişiye ulaştığını gösterir. Bu üç gözlemin her biri farklı bir aşamaya aittir.
+
+Ders özeti. Algılayan, bilgiyi gösteren ve insanları uyaran bileşenleri işlevlerine göre ayır. Ekibe yer ve kaynak bilgisi ver, ziyaretçilere geçerli talimatı aktar.

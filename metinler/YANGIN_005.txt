@@ -1,0 +1,21 @@
+Acil Durum Planı ve Görev Paylaşımı.
+
+İşyerindeki acil durum planından kendi görevini, iletişim kuracağın ekibi ve sonucun nasıl teyit edileceğini öğren.
+
+Bir kütüphanedeki tatbikatta iki görevli de ziyaretçi listesini toplanma yerine götürüyor. İkisi de diğerinin listeyi sayım sorumlusuna teslim ettiğini düşünüyor. Liste doğru yere ulaşmış olsa bile sorumlu henüz listeyi almamış. Görev paylaşımında yalnızca ne yapılacağı değil, işi kimin üstlendiği ve sonucu kime bildireceği de açık olmalıdır.
+
+6331 sayılı İş Sağlığı ve Güvenliği Kanunu’nun 11. maddesi, işverene acil durumları değerlendirme ve gerekli hazırlıkları yapma sorumluluğu verir. Görevlendirme yapılırken işyerinin büyüklüğü, tehlikeleri, yapılan iş ve işyerinde bulunan kişiler dikkate alınır. İşveren uygun donanıma sahip, eğitimli ve yeterli sayıda kişiyi görevlendirir; eğitim ve tatbikat yapılmasını sağlar.
+
+İşyerlerinde Acil Durumlar Hakkında Yönetmelik’in 15. maddesine göre bütün çalışanlar plan ve ekiplerdeki destek elemanları hakkında bilgilendirilir. Söndürme, kurtarma, koruma ve ilk yardım ekipleri bu kapsamda anılır. Özel güvenlik görevlisinin hangi işi üstleneceğini öğrenmek için kendi işyerindeki güncel görevlendirmeye bakılır. Meslek unvanından hareketle kişinin her ekipte görevli olduğu sonucu çıkarılamaz.
+
+Benim görevim hangisi?: Bu örnekte ziyaretçi listesini sayım sorumlusuna teslim etmek.
+
+Sonucu kime ileteceğim?: Listede adı veya görevi belirtilen sorumluya.
+
+İşin yapıldığını nasıl bileceğiz?: Devralan kişi listenin kendisine ulaştığını bildirir.
+
+Örnek senaryo. Tatbikat sonunda ekip, aynı işin iki kişiye nasıl kaldığını inceliyor. Görev tanımında yalnız “liste götürülecek” yazdığını görüyor. Sorumlu kişi ve listeyi teslim alacak görevli açıklığa kavuşturuluyor. Bir sonraki provada ekip, listenin teslim alındığı bilgisinin sayım başlamadan ulaşıp ulaşmadığını kontrol ediyor. Böylece değişikliğin uygulamada işe yarayıp yaramadığını görebiliyor.
+
+Sınav ipucu. Soru kökünde bilgilendirme, görevlendirme ve tamamlama ifadelerine dikkat et. Planı okuyan çalışan bir görevin varlığını bilir. Belirli bir işi üstlendiğini gösteren bilgi görevlendirmedir. Görevin yerine getirildiğini ise yapılan işlem ve sonuç teyidi gösterir.
+
+Ders özeti. Göreve başlamadan güncel planı, kendi sorumluluğunu ve bildirim yolunu öğren. Tatbikatta ortaya çıkan görev çakışmasını sorumluya ilet ve düzeltmenin sonucunu izle.

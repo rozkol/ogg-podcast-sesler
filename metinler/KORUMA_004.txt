@@ -1,0 +1,23 @@
+Mesleki Etik, Gizlilik ve Kişisel Veriler.
+
+Kişi koruma görevinde tarafsız iletişimi, bilgiyi amacına uygun kullanmayı ve yetkisiz taleplere verilecek yanıtı öğren.
+
+Görev nedeniyle gördüğün bilgiyi koru.
+
+Bir ziyaretçi, korunan kişinin telefonunu tanıdığı olduğunu söyleyerek istiyor. Görevli kişinin kimliğini ve talebin dayanağını doğrulayamadığı için numarayı vermiyor. Ziyaretçiyi kurumun yetkili iletişim birimine yönlendiriyor. Talebi, kişisel yakınlık veya baskıya göre değerlendirmeden aynı süreci uyguluyor.
+
+6698 sayılı Kanun madde 4’e göre kişisel veri, belirli ve meşru bir amaç için o amaçla bağlantılı ve ölçülü biçimde işlenir. M. 5 hangi şartlarda veri işlenebileceğini, madde 12 ise veri güvenliği yükümlülüklerini düzenler. M. 12/4 uyarınca öğrenilen kişisel veriyi hukuka aykırı biçimde açıklamama ve işleme amacı dışında kullanmama yükümlülüğü görevden ayrılınca da sürer.
+
+Kimliği doğrulanmamış kişi kayıt istiyor: Bilgi vermeden yetkili başvuru kanalını göster. Talebi kurumun usulüne göre aktar.
+
+İlgili birime olay bilgisi iletilecek: Alıcıyı doğrula. Yalnız görev için gereken bilgiyi kurumun yetkili kanalından gönder.
+
+Kayıt yanlış kişiye gönderildi: Durumu gecikmeden kurumun veri güvenliği bildirim kanalına bildir ve belirtilen adımları izle.
+
+Tanıdık bir kişi ayrıcalık istiyor: Aynı görev kurallarını uygula. Varsa çıkar çatışmasını amire ilet ve gözlemi tarafsız kaydet.
+
+Önemli uyarı. Görev bilgisi kişisel sohbet gruplarına, sosyal medyaya veya kişisel depolama alanına taşınmamalıdır. Görevlinin erişim yetkisi bulunması, veriyi görev dışında kullanmasına izin vermez. Olay kaydında varsayımı veya özel hayat ayrıntısını değil, görevin gerektirdiği olguyu belirt.
+
+Örnek senaryo. Bir ekip üyesine olay tutanağının tamamı yanlışlıkla gönderiliyor. Görevli paylaşımı yaymadan durumu yetkili kanala bildiriyor. Bildiriminde yanlış alıcıyı, zamanı ve hangi kaydın etkilendiğini belirtiyor. Sonraki aktarım için alıcıyı kurum kayıtlarıyla doğruluyor.
+
+Ders özeti. Aktarım öncesi amacı, dayanağı, alıcıyı ve gerekli bilgi miktarını kontrol et. Şüpheli isteği yetkili kanala yönlendir, veri güvenliği olayını gecikmeden bildir.

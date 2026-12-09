@@ -1,0 +1,35 @@
+Yakalama Emri ve Mahkûmiyet Kararı.
+
+5188 madde 7/d kapsamındaki yakalama ve arama yetkisinin dayanağı; yakalama emri, mahkûmiyet ve suçüstü ayrımı.
+
+Her yakalama aynı hukuki sebebe dayanmaz.
+
+Bir güvenlik görevlisi, görev alanına giren biri hakkında geçerli bir yakalama emri bulunduğu bilgisini alabilir. Bu durumda incelenmesi gereken konu, kişinin yeni bir suçu işlerken görülüp görülmediğinden farklıdır. Mevzuat, yetkili adli makamların kararlarına dayanan yakalamayı ayrıca düzenler.
+
+5188 sayılı Kanun madde 7/d, görev alanındaki ve hakkında yakalama emri veya mahkûmiyet kararı bulunan kişiye ilişkin yakalama ve arama yetkisini düzenler. Yetki madde 9 ve madde 12’nin ortak koşulları içinde değerlendirilir.
+
+Üç kavramı birbirinden ayır.
+
+Yakalama emri: Yetkili makamın kişinin yakalanmasını öngören işlemi; tek başına suçluluk hükmü değildir.
+
+Mahkûmiyet kararı: Ceza Muhakemesi Kanunu madde 223/5 uyarınca yüklenen suçu sanığın işlediğinin sabit görülmesine dayanan hüküm. Kararın infaza elverişliliğini yetkili makamlar değerlendirir.
+
+Suçüstü yakalaması: Ceza Muhakemesi Kanunu madde 90’da öngörülen koşullar oluştuğunda yapılan geçici yakalama.
+
+Ceza Muhakemesi Kanunu madde 98: Emri kim düzenler?
+
+Soruşturma evresinde çağrıldığı hâlde gelmeyen veya çağrı yapılamayan şüpheli için Cumhuriyet savcısının istemi üzerine sulh ceza hâkimi yakalama emri düzenleyebilir. Tutuklama talebinin reddine itiraz edilmesi hâlinde itiraz mercii de bu yetkiye sahiptir.
+
+Yakalandıktan sonra kolluktan kaçan şüpheli veya sanık ile tutukevi ya da ceza infaz kurumundan kaçan tutuklu veya hükümlü hakkında Cumhuriyet savcıları ve kolluk kuvvetleri de yakalama emri düzenleyebilir. Kovuşturma aşamasındaki kaçak sanık için hâkim veya mahkeme, kendiliğinden veya savcının talebiyle emir düzenler. Özel güvenlik görevlisi bu mercilerden biri değildir.
+
+Doğrulama ve sınırlar.
+
+Bir kişinin adı, fotoğrafı veya hakkında dolaşan söylenti, geçerli bir adli kararın varlığını tek başına kanıtlamaz. Kimlik eşleşmesi ve kararın uygulanabilirliği yetkili genel kollukla doğrulanmalıdır. Daha önce cezasını tamamlamış olmak tek başına yeniden yakalama sebebi değildir. M.7/d’deki arama yetkisi de belirli kişi ve hukuki sebebe bağlıdır; her ziyaretçiye yönelik bağımsız adli arama yetkisi değildir.
+
+Örnek senaryo. Görevli, bir ziyaretçinin arandığı yönünde doğrulanmamış bir mesaj alır. Mesaja dayanarak kişiyi suçlu ilan etmek yerine yetkili genel kolluğa bilgi verir. Yasal koşulların değerlendirilmesinden sonra gerekiyorsa madde 7/d ve madde 9 çerçevesinde hareket eder.
+
+Önemli uyarı. Yakalama emri düzenlemek, tutuklama kararı vermek, adli ifade almak ve cezanın infazına karar vermek özel güvenlik görevlisi’nin görevi değildir.
+
+Sınav ipucu. M.7/c: Ceza Muhakemesi Kanunu madde 90. M.7/d: Görev alanındaki kişi hakkında yakalama emri veya mahkûmiyet kararı. İki bendin koşullarını karıştırma.
+
+Ders özeti. Geçerli adli dayanak, görev alanı, haklara saygı ve yetkili kolluğa teslim bu yetkinin doğru anlaşılması için temel ayrımlardır.

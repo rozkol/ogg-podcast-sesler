@@ -1,0 +1,23 @@
+Acil Durumda Bilgilendirme.
+
+Bir etkinlikte acil bildirimin muhatabını seçmeyi, geçerli talimatı anlaşılır aktarmayı ve değişen bilgiyi güncellemeyi öğren.
+
+Bir sergide teknik bir arıza nedeniyle görevlilere bir salonun geçici olarak kullanıma kapatıldığı bildiriliyor. Fuayedeki ziyaretçilerden biri olayı görmüş, bir diğeri yalnız anonsun son birkaç kelimesini duymuş. İkisi de şimdi ne yapacağını bilmek istiyor. Görevlinin ilk işi, kendisine iletilen kararın hangi salonu ve hangi ziyaretçileri kapsadığını doğru anlamaktır.
+
+Mesajı kimin kullanacağını düşün.
+
+Ekip içindeki görevli, olayın yerini ve dışarıdan gözlenebilen durumu bilmek ister. Ziyaretçinin ise o anda kendisinden beklenen davranışı anlaması gerekir. Örneğin Salon 2’nin girişe kapatıldığı doğrulandıysa “Salon 2 geçici olarak kapalıdır. Lütfen bu salona girmeyin. Güncel bilgiyi danışma ekranından takip edebilirsiniz” denebilir. Ekranın gerçekten güncelleme kanalı olarak belirlendiğini kontrol et.
+
+Acil durum planında belirtilen sorumlu: Olayın yeri, gözlenen durum ve gereken destek.
+
+Etkilenen ziyaretçiler: Kendilerini ilgilendiren yer ve şu anda uygulayacakları talimat.
+
+Duyuruyu kaçıran kişi: Aynı güncel talimatın kişinin kullanabildiği biçimde tekrarı.
+
+Örnek senaryo. Bir ziyaretçi kapanmanın nedenini soruyor. Görevli teknik nedenin henüz açıklanmadığını, Salon 2 için giriş kısıtlamasının sürdüğünü söylüyor. Anonsu duyamayan başka bir ziyaretçiye aynı salon adını ve talimatı yazılı olarak gösteriyor. Ekranda eski programın kaldığını görünce sorumluya bildiriyor. Yalnızca düzeltme isteği göndermiş olmakla yetinmeyip yayımlanan mesajı da kontrol ediyor.
+
+Önemli uyarı. Acil tehlike gözlendiğinde planın öngördüğü alarmı ve gerekli acil yardım çağrısını geciktirme. Olayın kesin nedenini veya duyuru metninin son biçimini beklemek yardım talebini aksatabilir. Tahliye, bekleme veya yeniden giriş gibi kararları olay için geçerli plan ve yetkili talimat doğrultusunda aktar.
+
+Sınav ipucu. İlk uyarının sona ermesiyle alanın yeniden açıldığının duyurulması farklı olaylardır. Yeniden giriş sorusunda yetkili birimin güncel kararını ara.
+
+Ders özeti. Ekip bildiriminde gözlemi, ziyaretçi duyurusunda uygulanacak adımı açıkla. Bilgi değiştiğinde etkilenen kişilere güncel talimatın ulaşmasını sağla.

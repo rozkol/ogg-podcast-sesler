@@ -1,0 +1,23 @@
+Mert: Merhaba Ece, bugün ÖGG ilk yardım dersinde çocuk ve bebeklerde temel yaşam desteğini işliyoruz ama kurallar kafa karıştırıcı gibi. Özetleyebilir misin?
+
+Ece: Merhaba Mert, tabii ki. Çocuklarda kalp durmasından önce genelde solunum veya dolaşım yetersizliği gelişir. Çocuk ya da bebek yanıtsızsa, güvenli konumda yüz on ikiyi gecikmeden arayoruz veya arattırıyoruz. Eğer tek başınaysan ve telefonun yanındaysa hemen hoparlörü açmalısın. Solunumu en çok on saniyede değerlendirip yüz on ikinin yönlendirmesini izliyoruz.
+
+Mert: Peki solunum yoksa ne yapacağız? Nefesle mi başlıyoruz?
+
+Ece: Çok önemli bir uyarı geliyor, dikkat et. Avrupa Resüsitasyon Konseyi, yani ERC yirmi yirmi beş pediatrik temel yaşam desteğinde, normal solunum yoksa önce beş başlangıç kurtarıcı nefes verilir ve ardından göğüs basısına başlanır. ERC düzeyinde pediatrik eğitim alanlar on beş bası ve iki solunum uygular. Bu eğitimi almayanlar içinse yüz on ikinin yönlendirmesinde otuza iki kullanılır. Solunum verilemiyorsa vakit kaybetmeden göğüs basısına başla.
+
+Mert: Anladım. Peki hava yolu ve nefes verme işlemi nasıl yapılıyor?
+
+Ece: Çocukta hava yolunu açıp burnu kapatıyoruz, yaklaşık bir saniyede göğsü yükseltecek kadar ağızdan nefes veriyoruz. Bebekte ise başı nötr konumda tutuyoruz, kendi ağzınla bebeğin ağzını ve burnunu birlikte kapatarak yine göğsü yükseltecek kadar nefes veriyoruz. Bası tekniğinde göğüs kemiğinin alt yarısına çocuğun boyutuna göre bir veya iki el kullanıyoruz. ERC yirmi yirmi beş, göğsü iki elle sarıp göğüs kemiğinin alt yarısına iki başparmakla basmayı öneriyor.
+
+Mert: Bası derinliği ve hızı ne kadar olmalı?
+
+Ece: Göğsün önden arkaya kalınlığının en az üçte biri kadar olmalı ve dakikada yüz ile yüz yirmi bası uygulanmalı. Şimdi sıkı dur, önemli bir sınav ipucu veriyorum. Milli Eğitim Bakanlığının ilk yardım anlatımı çocuk ve bebek için iki başlangıç solunumu verirken, ERC yirmi yirmi beş pediatrik algoritması beş başlangıç nefesi tarif eder. Sınavda soru bir kaynağı açıkça belirtiyorsa o kaynağın sırasını kullanmalısın, olay yerinde ise yüz on ikinin talimatlarını izle.
+
+Mert: Harika bir detay. Örnek bir senaryo var mı peki?
+
+Ece: Var tabii. Bir spor tesisinde çocuğun yanıtsız ve normal solumadığını düşün. Bir görevli yüz on ikilerle iletişimi kuruyor, diğeri ise aldığı eğitimle temel yaşam desteğine başlıyor. Otomatik eksternal defibrilatör geldiğinde cihazın çocuk modu ve elektrot talimatı mutlaka kontrol ediliyor.
+
+Mert: Özetle yüz on ikiyi geciktirmiyoruz, yaşa uygun solunum ve göğüs basısını uyguluyoruz, cihaz geldiğinde de çağrı görevlisinin yönlendirmesini izliyoruz, değil mi?
+
+Ece: Kesinlikle özetin özeti bu, ağzına sağlık Mert.

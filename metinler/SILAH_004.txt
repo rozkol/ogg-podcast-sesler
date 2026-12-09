@@ -1,0 +1,21 @@
+Kurumsal Muhafaza ve Yetkili Erişim.
+
+Kurumsal muhafaza sorumluluğu ve erişim yetkisinin doğrulanması.
+
+Vardiya değişiminde bir çalışan, sorumlu görevlinin kendisini gönderdiğini söyleyerek muhafaza alanına erişim istiyor. Yeni görevli çalışanı tanıyor fakat bu işlem için yetkilendirildiğini gösteren güncel bir bilgiye sahip değil. Önce yetkiyi kurumun belirlediği kanaldan doğruluyor. Böylece erişim kararı kişinin tanıdık olmasına veya talebin aceleyle iletilmesine dayanmıyor.
+
+Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’in 25. maddesi, ateşli silahların, fişeklerin ve ilgili tesisatın uygun özel oda, kasa veya yönetmelikte tarif edilen takviyeli dolaplarda muhafaza edilmesini öngörür. Muhafaza sorumluluğu, özel güvenlik izni verilen kişi veya kuruluş yetkililerine aittir. Kurumdaki erişim düzeni bu sorumluluğun uygulanmasını destekler.
+
+Erişim talebi: Kişinin bu işlem için yetkisini güncel kayıttan doğrula.
+
+Kayıt uyuşmazlığı: Durumu sorumluya bildir ve teyit bekleyen bilgiyi kaydet.
+
+Muhafaza aksaklığı: Gözlenen sorunu ve fark edildiği zamanı bildir.
+
+Örnek senaryo. Bir görevli vardiya başında bir erişim kaydının boş bırakıldığını fark ediyor. İşlemin gerçekleşip gerçekleşmediği hakkında tahmin yürütmeden eksik alanı ve kontrol saatini sorumluya bildiriyor. Önceki vardiya işlem hakkında bilgi verirse açıklamanın kimden geldiğini kayda ekliyor. Yeni vardiyaya da hangi ayrıntının doğrulandığını ve hangi işlemin takibinin sürdüğünü aktarıyor.
+
+Önemli uyarı. Erişim yetkisini görev değişikliklerinde güncel bilgilerle kontrol et. Eski bir görev listesi, o sırada geçerli yetkilendirmeyi tek başına göstermeyebilir. Açık bir yetki kaydı bulunmadığında sorumlu birimle teyit sağla. Erişime ait bilgileri yalnız ilgili görevlilerle, kurumun belirlediği kanaldan paylaş. Muhafaza güvenliğini etkileyen bir sorun görülürse bildirimi sonraki vardiyaya erteleme.
+
+Sınav ipucu. Soru muhafazadan kimin sorumlu olduğunu soruyorsa iznin verildiği kişi veya kuruluş yetkililerini düşün. Somut bir erişim talebi anlatılıyorsa kişinin ilgili işlem için güncel yetkilendirmesini kontrol eden seçeneği ara.
+
+Ders özeti. Muhafaza sorumluluğunu bil, erişim yetkisini doğrula ve aksaklığı somut bilgilerle bildir.
