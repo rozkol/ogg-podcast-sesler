@@ -1,15 +1,23 @@
-import os, glob, json, time, wave, shutil, subprocess
+import os, json, time, wave, shutil, subprocess
 from google import genai
 from google.genai import types
 
-API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-if not API_KEY:
-    raise ValueError("GEMINI_API_KEY ortam değişkeni tanımlı değil.")
+from collections import deque
+from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
+from pathlib import Path
 
-AUTO_GIT_PUSH = True
-GIT_PUSH_EVERY = 3  # Her 3 MP3'te bir güvenli push yapar
+GIT_PUSH_EVERY = 6
 
-client = genai.Client(api_key=API_KEY, http_options={"api_version": "v1beta"})
+def read_keys():
+    raw = os.environ.pop("GEMINI_API_KEY", "")
+    keys = list(dict.fromkeys(k.strip() for k in raw.replace("\n", ",").split(",") if k.strip()))
+    if not keys:
+        raise ValueError("GEMINI_API_KEY boş.")
+    if os.getenv("GITHUB_ACTIONS"):
+        for key in keys:
+            print("::add-mask::" + key.replace("%", "%25").replace("\r", "%0D"))
+    return keys
+
 os.makedirs("podcast_senaryolar", exist_ok=True)
 os.makedirs("podcast_sesler", exist_ok=True)
 os.makedirs("podcast_mp3", exist_ok=True)
@@ -21,7 +29,7 @@ if not HAS_FFMPEG:
     raise RuntimeError("ffmpeg bulunamadı. Lütfen ffmpeg kurun.")
 
 PRIMARY_TTS_MODEL = "gemini-3.8-flash-tts"
-FALLBACK_TTS_MODEL = "gemini-3.8-flash-lite-tts"
+
 
 DIALOGUE_PROMPT = """Sen bir Özel Güvenlik Görevlisi (ÖGG) eğitim podcasti yazarısın.
 Aşağıdaki ders notundaki TÜM önemli bilgileri, kanun/madde numaralarını, sınav ipuçlarını ve uyarıları eksiksiz koruyarak
@@ -61,12 +69,12 @@ def call_with_retry(fn, retries=3):
         try:
             return fn()
         except Exception as e:
-            if is_quota_error(e):
+            if is_quota_error(e) or getattr(e, "code", None) in (400, 401, 403, 404):
                 raise
             if attempt == retries - 1:
                 raise
             wait = 10 * (attempt + 1)
-            print(f"Geçici hata ({e}), {wait} sn bekleniyor...")
+            print(f"Geçici hata ({type(e).__name__}), {wait} sn bekleniyor...")
             time.sleep(wait)
 
 def parse_dialogue_parts(dialogue_text: str):
@@ -86,7 +94,7 @@ def parse_dialogue_parts(dialogue_text: str):
                 parts.append({"text": txt, "speech_metadata": {"speaker": "Mert", "style": style}})
     return parts
 
-def get_or_create_dialogue(stem: str, lesson_text: str) -> str:
+def get_or_create_dialogue(client, stem: str, lesson_text: str) -> str:
     script_path = os.path.join("podcast_senaryolar", f"{stem}.txt")
     if os.path.exists(script_path):
         with open(script_path, "r", encoding="utf-8") as sf:
@@ -102,7 +110,7 @@ def get_or_create_dialogue(stem: str, lesson_text: str) -> str:
     time.sleep(1.5)
     return dialogue
 
-def synthesize_to_mp3(stem: str, lesson_text: str, model_name: str):
+def synthesize_to_mp3(client, stem: str, lesson_text: str):
     wav_path = os.path.join("podcast_sesler", f"{stem}.wav")
     tmp_mp3_path = os.path.join("podcast_sesler", f"{stem}_tmp.mp3")
     final_mp3_path = os.path.join("podcast_mp3", f"{stem}.mp3")
@@ -111,13 +119,13 @@ def synthesize_to_mp3(stem: str, lesson_text: str, model_name: str):
     remove_if_exists(tmp_mp3_path)
 
     try:
-        dialogue = get_or_create_dialogue(stem, lesson_text)
+        dialogue = get_or_create_dialogue(client, stem, lesson_text)
         turn_parts = parse_dialogue_parts(dialogue)
         if not turn_parts:
             raise ValueError("Geçerli Ece/Mert diyalog satırı üretilemedi.")
 
         resp_audio = call_with_retry(lambda: client.models.generate_content(
-            model=model_name,
+            model=PRIMARY_TTS_MODEL,
             contents=[{"role": "user", "parts": turn_parts}],
             config=types.GenerateContentConfig(
                 response_modalities=["AUDIO"],
@@ -165,84 +173,81 @@ def synthesize_to_mp3(stem: str, lesson_text: str, model_name: str):
         remove_if_exists(tmp_mp3_path)
         raise
 
-def git_push_updates():
-    if not AUTO_GIT_PUSH or not os.path.isdir(".git"):
+def git_push_updates(paths):
+    if not paths:
         return
-    try:
-        subprocess.run(["git", "add", "podcast_mp3", "podcast_senaryolar", STATUS_FILE], check=True)
-        diff = subprocess.run(["git", "diff", "--cached", "--quiet"])
-        if diff.returncode == 0:
-            return
-        subprocess.run(["git", "commit", "-m", "OGG podcast MP3 ve durum guncellemesi"], check=True)
-        subprocess.run(["git", "push"], check=True)
-        print("GitHub'a güvenli push tamamlandı.")
-    except Exception as e:
-        print(f"GitHub push uyarısı: {e}")
+    subprocess.run(["git", "add", STATUS_FILE, *paths], check=True)
+    subprocess.run(["git", "commit", "-m", "OGG podcast 3.8 ve durum guncellemesi"], check=True)
+    call_with_retry(lambda: subprocess.run(["git", "push"], check=True))
+    paths.clear()
+
+
+def produce(client, stem):
+    lesson = Path("metinler", stem + ".txt").read_text(encoding="utf-8").strip()
+    synthesize_to_mp3(client, stem, lesson)
+
 
 def main():
+    keys = read_keys()
     status = load_status()
-    txt_files = sorted(glob.glob("metinler/*.txt"))
+    stems = sorted(p.stem for p in Path("metinler").glob("*.txt"))
+    existing = {p.stem for p in Path("podcast_mp3").glob("*.mp3") if p.stat().st_size}
+    done = {s for s in stems if s in existing and status.get(s) == "3.8"}
+    queue = deque(s for s in stems if s not in done)
+    print(f"Anahtar: {len(keys)}, hazır: {len(done)}, sıra: {len(queue)}")
+    idle = deque(enumerate(keys, 1))
+    pending = {}
+    paths = []
+    counts = [0] * len(keys)
+    new = failed = 0
+    with ThreadPoolExecutor(max_workers=len(keys)) as pool:
+        while pending or (idle and queue):
+            while idle and queue:
+                index, key = idle.popleft()
+                stem = queue.popleft()
+                future = pool.submit(run_one, key, stem)
+                pending[future] = (index, key, stem)
+            completed, _ = wait(pending, return_when=FIRST_COMPLETED)
+            for future in completed:
+                index, key, stem = pending.pop(future)
+                try:
+                    future.result()
+                except Exception as exc:
+                    code = getattr(exc, "code", None)
+                    if is_quota_error(exc) or code in (401, 403, 404) or "API_KEY_INVALID" in str(exc):
+                        print(f"Anahtar {index} durdu ({code or 'kota'}), {stem} yeniden sırada.")
+                        queue.appendleft(stem)
+                        continue
+                    print(f"{stem} başarısız: {type(exc).__name__} ({code})")
+                    failed += 1
+                else:
+                    status[stem] = "3.8"
+                    counts[index-1] += 1
+                    new += int(stem not in existing)
+                    paths.extend([f"podcast_mp3/{stem}.mp3", f"podcast_senaryolar/{stem}.txt"])
+                    print(f"[3.8] {stem} hazır, anahtar {index}, toplam {sum(counts)}")
+                idle.append((index, key))
+            if len(paths) >= 2 * GIT_PUSH_EVERY:
+                save_status(status)
+                git_push_updates(paths)
+    if paths:
+        save_status(status)
+        git_push_updates(paths)
+    total = sum(counts)
+    report = (f"3.8 üretim: {total} | Yeni: {new} | Yenilenen: {total-new} | "
+              f"Hazır: {len(done)+total}/{len(stems)} | Hata: {failed} | Anahtar başına: {counts}")
+    print(report)
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+            print(report, file=out)
+    if failed or (queue and not total):
+        raise SystemExit(1)
 
-    for txt_path in txt_files:
-        stem = os.path.splitext(os.path.basename(txt_path))[0]
-        mp3_path = os.path.join("podcast_mp3", f"{stem}.mp3")
-        if stem not in status:
-            status[stem] = "3.5" if os.path.exists(mp3_path) else "yok"
-    save_status(status)
 
-    produced_in_session = 0
+def run_one(key, stem):
+    with genai.Client(api_key=key, http_options={"api_version": "v1beta", "timeout": 240000}) as client:
+        produce(client, stem)
 
-    for txt_path in txt_files:
-        stem = os.path.splitext(os.path.basename(txt_path))[0]
-        mp3_path = os.path.join("podcast_mp3", f"{stem}.mp3")
-        if status.get(stem) == "3.8" and os.path.exists(mp3_path):
-            continue
-
-        with open(txt_path, "r", encoding="utf-8") as f:
-            lesson_text = f.read().strip()
-
-        try:
-            synthesize_to_mp3(stem, lesson_text, PRIMARY_TTS_MODEL)
-            status[stem] = "3.8"
-            save_status(status)
-            produced_in_session += 1
-            print(f"[3.8 KALICI] Hazır: {mp3_path}")
-            if produced_in_session % GIT_PUSH_EVERY == 0:
-                git_push_updates()
-        except Exception as e:
-            if is_quota_error(e):
-                print("3.8 Flash günlük kotası doldu.")
-                break
-            print(f"Hata ({stem}): {e} — sonraki dosyaya geçiliyor.")
-
-    git_push_updates()
-
-    for txt_path in txt_files:
-        stem = os.path.splitext(os.path.basename(txt_path))[0]
-        mp3_path = os.path.join("podcast_mp3", f"{stem}.mp3")
-        if os.path.exists(mp3_path):
-            continue
-
-        with open(txt_path, "r", encoding="utf-8") as f:
-            lesson_text = f.read().strip()
-
-        try:
-            synthesize_to_mp3(stem, lesson_text, FALLBACK_TTS_MODEL)
-            status[stem] = "3.5"
-            save_status(status)
-            produced_in_session += 1
-            print(f"[3.5 GEÇİCİ] Hazır: {mp3_path}")
-            if produced_in_session % GIT_PUSH_EVERY == 0:
-                git_push_updates()
-        except Exception as e:
-            if is_quota_error(e):
-                print("Yedek model günlük kotası da doldu.")
-                break
-            print(f"Hata ({stem}): {e} — sonraki dosyaya geçiliyor.")
-
-    git_push_updates()
-    total_38 = sum(1 for v in status.values() if v == "3.8")
-    print(f"Oturum tamamlandı. 3.8 Kalıcı MP3 sayısı: {total_38} / {len(txt_files)}")
 
 if __name__ == "__main__":
     main()

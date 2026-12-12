@@ -5,6 +5,10 @@ on:
     - cron: '30 7 * * *' # UTC 07:30 = Türkiye 10:30
   workflow_dispatch:      # İstediğin an GitHub'dan elle başlatabilmen için
 
+concurrency:
+  group: ogg-podcast-production
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -36,4 +40,4 @@ jobs:
       - name: Podcast uret ve guncelle
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python podcast_uret.py
+        run: python -u podcast_uret.py
